@@ -506,6 +506,7 @@ const SUBJECTS = [
   { name: 'КИС фарма',        category: 'Med', file: 'КИС фарма.txt',                 icon: '💊',  desc: 'Фармакология', parser: 'txt_mixed' },
   { name: 'Патфиз КИС',       category: 'Med', file: 'Патфиз КИС.txt',                icon: '🧬',  desc: 'Патологическая физиология', parser: 'txt_mixed' },
   { name: 'Там от души люди живут', category: 'Med', file: 'ЦТЭ_ПАТФИЗ_КИС (2).docx', icon: '🫀',  desc: 'ЦТЭ Патфиз КИС', parser: 'docx_first_correct' },
+  { name: 'Общая хирургия',         category: 'Med', file: 'Общ хир3.txt',                 icon: '🏥',  desc: 'Тест по Общей хирургии', parser: 'txt_bracket' },
 ];
 
 // ====== STATE ======
@@ -656,6 +657,8 @@ async function loadQuestionsFromFile(subject){
       return parseTxtFirstCorrect(await resp.text());
     } else if (s.parser === 'txt_mixed') {
       return parseTxtMixed(await resp.text());
+    } else if (s.parser === 'txt_bracket') {
+      return parseTxtBracket(await resp.text());
     } else if (s.file.endsWith('.docx')) {
       const arrayBuffer = await resp.arrayBuffer();
       const result = await mammoth.convertToHtml({arrayBuffer: arrayBuffer});
@@ -728,6 +731,56 @@ function parseTxtMixed(text) {
     }
   }
   if (currentQuestion && currentQuestion.options.length > 0) questions.push(currentQuestion);
+  return questions.filter(q => q.options.length >= 2 && q.correctAnswers.length > 0);
+}
+
+// ====== BRACKET TXT PARSER ======
+function parseTxtBracket(text) {
+  const questions = [];
+  const lines = text.split('\n');
+  let currentQuestion = null;
+  let qNum = 1;
+
+  for (let i = 0; i < lines.length; i++) {
+    let line = lines[i].trim();
+    if (!line) continue;
+
+    let qMatch = line.match(/^(\d+)\.\s*(.*)/);
+    let oMatch = line.match(/^\[\s*([xX]?)\s*\]\s*(.*)/);
+
+    if (qMatch) {
+      if (currentQuestion && currentQuestion.options.length >= 2 && currentQuestion.correctAnswers.length > 0) {
+        questions.push(currentQuestion);
+      }
+      currentQuestion = {
+        question: qMatch[2].trim(),
+        questionNumber: qNum++,
+        options: [],
+        correctAnswers: [],
+        explanation: ''
+      };
+    } else if (oMatch && currentQuestion) {
+      const isCorrect = oMatch[1].toLowerCase() === 'x';
+      const optText = oMatch[2].trim();
+      currentQuestion.options.push(optText);
+      if (isCorrect) {
+        currentQuestion.correctAnswers.push(currentQuestion.options.length - 1);
+      }
+    } else {
+      if (currentQuestion) {
+        if (currentQuestion.options.length === 0) {
+          currentQuestion.question += '<br>' + line;
+        } else {
+          currentQuestion.options[currentQuestion.options.length - 1] += ' ' + line;
+        }
+      }
+    }
+  }
+
+  if (currentQuestion && currentQuestion.options.length >= 2 && currentQuestion.correctAnswers.length > 0) {
+    questions.push(currentQuestion);
+  }
+
   return questions.filter(q => q.options.length >= 2 && q.correctAnswers.length > 0);
 }
 
