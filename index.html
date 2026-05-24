@@ -508,9 +508,9 @@ const SUBJECTS = [
   { name: 'Там от души люди живут', category: 'Med', file: 'ЦТЭ_ПАТФИЗ_КИС (2).docx', icon: '🫀',  desc: 'ЦТЭ Патфиз КИС', parser: 'docx_first_correct' },
   { name: 'Общая хирургия',         category: 'Med', file: 'Общ хир3.txt',                 icon: '🏥',  desc: 'Тест по Общей хирургии', parser: 'txt_bracket' },
   { name: 'ПГК Мед',          category: 'Med', file: 'Пробный тест ПГК (1)-1.docx',   icon: '📝',  desc: 'Пробный тест ПГК (микс)', parser: 'docx_pgk' },
-  { name: 'МВС Патологическая анатомия', category: 'Med', file: 'Тесты МВС.docx',     icon: '🔬',  desc: 'МВС: Патологическая анатомия', parser: 'docx_mvs_patan' },
-  { name: 'МВС Патологическая физиология', category: 'Med', file: 'Тесты МВС.docx',   icon: '🧬',  desc: 'МВС: Патологическая физиология', parser: 'docx_mvs_patfiz' },
-  { name: 'МВС Фармакология', category: 'Med', file: 'Тесты МВС.docx',                icon: '💊',  desc: 'МВС: Фармакология', parser: 'docx_mvs_farma' },
+  { name: 'МВС Патологическая анатомия', category: 'Med', file: 'МВС Патан.txt',       icon: '🔬',  desc: 'МВС: Патологическая анатомия', parser: 'txt_mvs_patan' },
+  { name: 'МВС Патологическая физиология', category: 'Med', file: 'МВС Патфиз.txt',     icon: '🧬',  desc: 'МВС: Патологическая физиология', parser: 'txt_mvs_patfiz' },
+  { name: 'МВС Фармакология', category: 'Med', file: 'МВС Фарма.txt',                  icon: '💊',  desc: 'МВС: Фармакология', parser: 'txt_mvs_farma' },
 ];
 
 // ====== STATE ======
@@ -667,18 +667,12 @@ async function loadQuestionsFromFile(subject){
       const arrayBuffer = await resp.arrayBuffer();
       const result = await mammoth.convertToHtml({arrayBuffer: arrayBuffer});
       return parseDocxPgk(result.value);
-    } else if (s.parser === 'docx_mvs_patan') {
-      const arrayBuffer = await resp.arrayBuffer();
-      const result = await mammoth.convertToHtml({arrayBuffer: arrayBuffer});
-      return parseDocxMvsSection(result.value, 'ПАТАН');
-    } else if (s.parser === 'docx_mvs_patfiz') {
-      const arrayBuffer = await resp.arrayBuffer();
-      const result = await mammoth.convertToHtml({arrayBuffer: arrayBuffer});
-      return parseDocxMvsSection(result.value, 'ПАТФИЗ');
-    } else if (s.parser === 'docx_mvs_farma') {
-      const arrayBuffer = await resp.arrayBuffer();
-      const result = await mammoth.convertToHtml({arrayBuffer: arrayBuffer});
-      return parseDocxMvsSection(result.value, 'ФАРМА');
+    } else if (s.parser === 'txt_mvs_patan') {
+      return parseTxtMvsPatan(await resp.text());
+    } else if (s.parser === 'txt_mvs_patfiz') {
+      return parseTxtMvsPatfiz(await resp.text());
+    } else if (s.parser === 'txt_mvs_farma') {
+      return parseTxtMvsFarma(await resp.text());
     } else if (s.file.endsWith('.docx')) {
       const arrayBuffer = await resp.arrayBuffer();
       const result = await mammoth.convertToHtml({arrayBuffer: arrayBuffer});
@@ -816,23 +810,26 @@ function parseDocxPgk(html) {
     let rawText = (node.textContent || '').trim();
     if (!rawText) continue;
 
-    // Check if paragraph is a question, e.g. "1. ..." or "2. ..."
-    let qMatch = rawText.match(/^(\d+)\.\s*(.*)/);
+    // Check if paragraph is an option: starts with A. B. C. etc.
+    let isOpt = rawText.match(/^[A-EА-Д]\s*[\.\)]/i);
 
-    if (qMatch) {
+    if (!isOpt) {
+      // It is a question!
       if (currentQuestion) {
         finalizePgkQuestion(currentQuestion, questions);
       }
+      // Clean up leading numbers like "119. " if they exist
+      let qText = rawText.replace(/^\d+\.\s*/, '').trim();
       currentQuestion = {
-        question: qMatch[2].trim(),
+        question: qText,
         questionNumber: qNum++,
         options: [],
         correctAnswers: [],
         explanation: ''
       };
     } else if (currentQuestion) {
-      // Check if this paragraph contains multiple options combined, e.g. "A. Option A B. Option B..."
-      // Look for multiple option letters (A-E or Russian А-Д) followed by dot/parenthesis
+      // It is an option!
+      // Check if it's combined, e.g. "A. Option A B. Option B..."
       const combinedMatch = rawText.match(/[A-EА-Д]\s*[\.\)]\s+/g);
       if (combinedMatch && combinedMatch.length >= 2) {
         const parts = rawText.split(/\s*([A-EА-Д])\s*[\.\)]\s+/);
@@ -880,126 +877,107 @@ function finalizePgkQuestion(q, list) {
   }
 }
 
-// ====== DOCX MVS SECTION PARSER ======
-function parseDocxMvsSection(html, section) {
-  const parser = new DOMParser();
-  const doc = parser.parseFromString(html, 'text/html');
-  const paragraphs = [];
-  
-  for (let node of doc.body.childNodes) {
-    let txt = (node.textContent || '').trim();
-    if (txt) {
-      paragraphs.push(txt);
+// ====== TXT MVS PATAN PARSER ======
+function parseTxtMvsPatan(text) {
+  const lines = text.split('\n').map(l => l.trim()).filter(l => l);
+  const questions = [];
+  let curQ = null;
+  let qNum = 1;
+
+  const isPatanQuestion = (t) => {
+    if (t.endsWith(':') || t.endsWith('?')) return true;
+    const prefixes = [
+      "Поражения почек", 
+      "Стенка мочеточника", 
+      "Наиболее характерный морфологический признак подострого",
+      "Назовите морфологический тип интракапиллярного"
+    ];
+    for (let pref of prefixes) {
+      if (t.startsWith(pref)) return true;
+    }
+    return false;
+  };
+
+  for (let p of lines) {
+    if (isPatanQuestion(p)) {
+      if (curQ && curQ.options.length >= 2) {
+        questions.push(curQ);
+      }
+      curQ = {
+        question: p,
+        questionNumber: qNum++,
+        options: [],
+        correctAnswers: [0],
+        explanation: ''
+      };
+    } else if (curQ) {
+      curQ.options.push(p);
     }
   }
-
-  // Segment paragraphs into sections
-  const sections = { 'ПАТАН': [], 'ПАТФИЗ': [], 'ФАРМА': [] };
-  let currentSec = null;
-
-  for (let p of paragraphs) {
-    let clean = p.toUpperCase().trim();
-    if (clean === 'ПАТАН' || clean === 'ПАТФИЗ' || clean === 'ФАРМА') {
-      currentSec = clean;
-    } else if (currentSec) {
-      sections[currentSec].push(p);
-    }
+  if (curQ && curQ.options.length >= 2) {
+    questions.push(curQ);
   }
+  console.log('[MVS Patan] Parsed questions:', questions.length);
+  return questions;
+}
 
-  const sectionParagraphs = sections[section] || [];
+// ====== TXT MVS PATFIZ PARSER ======
+function parseTxtMvsPatfiz(text) {
+  const lines = text.split('\n').map(l => l.trim()).filter(l => l);
   const questions = [];
   let qNum = 1;
 
-  if (section === 'ПАТАН') {
-    let curQ = null;
-    
-    const isPatanQuestion = (text) => {
-      let t = text.trim();
-      if (t.endsWith(':') || t.endsWith('?')) return true;
-      
-      const prefixes = [
-        "Поражения почек", 
-        "Стенка мочеточника", 
-        "Наиболее характерный морфологический признак подострого",
-        "Назовите морфологический тип интракапиллярного"
-      ];
-      for (let pref of prefixes) {
-        if (t.startsWith(pref)) return true;
-      }
-      return false;
-    };
-
-    for (let p of sectionParagraphs) {
-      if (isPatanQuestion(p)) {
-        if (curQ && curQ.options.length >= 2) {
-          questions.push(curQ);
-        }
-        curQ = {
-          question: p,
-          questionNumber: qNum++,
-          options: [],
-          correctAnswers: [0], // first option is always correct
-          explanation: ''
-        };
-      } else if (curQ) {
-        curQ.options.push(p);
-      }
-    }
-    if (curQ && curQ.options.length >= 2) {
-      questions.push(curQ);
-    }
-  } 
-  
-  else if (section === 'ПАТФИЗ') {
-    // Exactly 6 paragraphs per question (1 question + 5 options)
-    for (let i = 0; i < sectionParagraphs.length; i += 6) {
-      if (i + 5 < sectionParagraphs.length) {
-        const qText = sectionParagraphs[i];
-        const opts = sectionParagraphs.slice(i + 1, i + 6);
-        questions.push({
-          question: qText,
-          questionNumber: qNum++,
-          options: opts,
-          correctAnswers: [0], // first option is always correct
-          explanation: ''
-        });
-      }
-    }
-  } 
-  
-  else if (section === 'ФАРМА') {
-    // Questions start with <question> or similar, options start with <variant>
-    let curQ = null;
-    for (let p of sectionParagraphs) {
-      let qMatch = p.match(/^<\s*question\s*>(.*)/i);
-      let vMatch = p.match(/^<\s*variant\s*>(.*)/i);
-      
-      if (qMatch) {
-        if (curQ && curQ.options.length >= 2) {
-          questions.push(curQ);
-        }
-        curQ = {
-          question: qMatch[1].trim(),
-          questionNumber: qNum++,
-          options: [],
-          correctAnswers: [0], // first option is always correct
-          explanation: ''
-        };
-      } else if (vMatch && curQ) {
-        let optText = vMatch[1].trim();
-        // Clean trailing "!" or spaces if present
-        if (optText.endsWith('!')) {
-          optText = optText.slice(0, -1).trim();
-        }
-        curQ.options.push(optText);
-      }
-    }
-    if (curQ && curQ.options.length >= 2) {
-      questions.push(curQ);
+  for (let i = 0; i < lines.length; i += 6) {
+    if (i + 5 < lines.length) {
+      const qText = lines[i];
+      const opts = lines.slice(i + 1, i + 6);
+      questions.push({
+        question: qText,
+        questionNumber: qNum++,
+        options: opts,
+        correctAnswers: [0],
+        explanation: ''
+      });
     }
   }
+  console.log('[MVS Patfiz] Parsed questions:', questions.length);
+  return questions;
+}
 
-  console.log(`[MVS ${section}] Parsed questions:`, questions.length);
+// ====== TXT MVS FARMA PARSER ======
+function parseTxtMvsFarma(text) {
+  const lines = text.split('\n').map(l => l.trim()).filter(l => l);
+  const questions = [];
+  let curQ = null;
+  let qNum = 1;
+
+  for (let p of lines) {
+    let qMatch = p.match(/^<\s*question\s*>(.*)/i);
+    let vMatch = p.match(/^<\s*variant\s*>(.*)/i);
+
+    if (qMatch) {
+      if (curQ && curQ.options.length >= 2) {
+        questions.push(curQ);
+      }
+      curQ = {
+        question: qMatch[1].trim(),
+        questionNumber: qNum++,
+        options: [],
+        correctAnswers: [0],
+        explanation: ''
+      };
+    } else if (vMatch && curQ) {
+      let optText = vMatch[1].trim();
+      if (optText.endsWith('!')) {
+        optText = optText.slice(0, -1).trim();
+      }
+      curQ.options.push(optText);
+    }
+  }
+  if (curQ && curQ.options.length >= 2) {
+    questions.push(curQ);
+  }
+  console.log('[MVS Farma] Parsed questions:', questions.length);
   return questions;
 }
 
