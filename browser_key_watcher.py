@@ -952,7 +952,7 @@ def find_text_match(needle, haystack, threshold, min_length=MIN_KEY_LENGTH, cont
     if len(needle_normal) < min_length:
         return False, ""
 
-    if needle_normal in haystack_normal:
+    if f" {needle_normal} " in f" {haystack_normal} ":
         return True, needle
 
     if not FUZZY_MATCH or len(needle_normal) < MIN_FUZZY_TEXT_LENGTH:
@@ -1229,23 +1229,47 @@ HIGHLIGHT_JS_TEMPLATE = r"""
         return false;
     }
 
+    const WORD_CHAR_REGEXP = /[a-z0-9а-яё]/i;
+
+    function isWordBoundary(text, index, length) {
+        if (index > 0 && WORD_CHAR_REGEXP.test(text[index])) {
+            const charBefore = text[index - 1];
+            if (WORD_CHAR_REGEXP.test(charBefore)) {
+                return false;
+            }
+        }
+        if (index + length < text.length && WORD_CHAR_REGEXP.test(text[index + length - 1])) {
+            const charAfter = text[index + length];
+            if (WORD_CHAR_REGEXP.test(charAfter)) {
+                return false;
+            }
+        }
+        return true;
+    }
+
     function findNext(textLower, start, terms) {
         let best = null;
 
         for (const term of terms) {
-            const index = textLower.indexOf(term.lower, start);
+            let index = start;
+            while (true) {
+                index = textLower.indexOf(term.lower, index);
+                if (index === -1) break;
 
-            if (index === -1) continue;
-
-            if (
-                !best ||
-                index < best.index ||
-                (index === best.index && term.text.length > best.term.text.length)
-            ) {
-                best = {
-                    index,
-                    term
-                };
+                if (isWordBoundary(textLower, index, term.lower.length)) {
+                    if (
+                        !best ||
+                        index < best.index ||
+                        (index === best.index && term.text.length > best.term.text.length)
+                    ) {
+                        best = {
+                            index,
+                            term
+                        };
+                    }
+                    break;
+                }
+                index += 1;
             }
         }
 
