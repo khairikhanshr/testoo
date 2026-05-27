@@ -950,13 +950,13 @@ def find_text_match(needle, haystack, threshold, min_length=MIN_KEY_LENGTH, cont
     haystack_normal = context["normal"] if context else normalize(haystack)
 
     if len(needle_normal) < min_length:
-        return False, ""
+        return False, "", 0.0
 
     if f" {needle_normal} " in f" {haystack_normal} ":
-        return True, needle
+        return True, needle, 1.0
 
     if not FUZZY_MATCH or len(needle_normal) < MIN_FUZZY_TEXT_LENGTH:
-        return False, ""
+        return False, "", 0.0
 
     needle_tokens = set(needle_normal.split())
 
@@ -964,7 +964,7 @@ def find_text_match(needle, haystack, threshold, min_length=MIN_KEY_LENGTH, cont
         page_recall = len(needle_tokens & context["tokens"]) / len(needle_tokens)
 
         if page_recall < FUZZY_PREFILTER_RECALL:
-            return False, ""
+            return False, "", 0.0
 
     best_text = ""
     best_score = 0.0
@@ -993,16 +993,14 @@ def find_text_match(needle, haystack, threshold, min_length=MIN_KEY_LENGTH, cont
             best_text = candidate["text"]
 
     if best_score >= threshold:
-        return True, best_text or needle
+        return True, best_text or needle, best_score
 
-    return False, ""
+    return False, "", 0.0
 
 
 def find_matches(page_text, database):
     page_text = page_text if isinstance(page_text, str) else ""
     context = make_page_context(page_text)
-
-    matches = []
 
     if isinstance(database, dict):
         records = [
@@ -1013,7 +1011,7 @@ def find_matches(page_text, database):
         records = database
 
     seen_record_keys = set()
-    seen_match_keys = set()
+    best_matches = {}
 
     for record in records:
         if not record:
@@ -1034,7 +1032,7 @@ def find_matches(page_text, database):
 
         seen_record_keys.add(record_key)
 
-        key_found, matched_key = find_text_match(
+        key_found, matched_key, key_score = find_text_match(
             key,
             page_text,
             QUESTION_MATCH_THRESHOLD,
@@ -1045,17 +1043,17 @@ def find_matches(page_text, database):
         if not key_found:
             continue
 
-        match_key = normalize(matched_key or key)
+        matched_key_normal = normalize(matched_key or key)
 
-        if match_key in seen_match_keys:
-            continue
-
-        seen_match_keys.add(match_key)
+        if matched_key_normal in best_matches:
+            existing_score, _ = best_matches[matched_key_normal]
+            if key_score <= existing_score:
+                continue
 
         found_values = []
 
         for value, value_normal in zip(values, values_normal):
-            value_found, matched_value = find_text_match(
+            value_found, matched_value, _ = find_text_match(
                 value,
                 page_text,
                 ANSWER_MATCH_THRESHOLD,
@@ -1072,18 +1070,18 @@ def find_matches(page_text, database):
         if ONLY_FULL_MATCH and values and not value_found:
             continue
 
-        matches.append({
+        match_data = {
             "key": matched_key or key,
             "value": " | ".join(values),
             "values": found_values,
             "value_found": value_found,
             "mark_key": record.get("mark_key", True)
-        })
+        }
 
-        if len(matches) >= MAX_MATCHES:
-            break
+        best_matches[matched_key_normal] = (key_score, match_data)
 
-    return matches
+    matches = [data for score, data in sorted(best_matches.values(), key=lambda x: x[0], reverse=True)]
+    return matches[:MAX_MATCHES]
 
 
 # ============================================================
