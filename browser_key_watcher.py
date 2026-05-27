@@ -1141,9 +1141,9 @@ HIGHLIGHT_JS_TEMPLATE = r"""
             span.style.boxShadow = "none";
             span.style.fontWeight = "inherit";
             span.style.textDecorationLine = "underline";
-            span.style.textDecorationStyle = "dotted";
+            span.style.textDecorationStyle = "dashed";
             span.style.textDecorationThickness = "1.2px";
-            span.style.textDecorationColor = "rgba(100, 100, 100, 0.58)";
+            span.style.textDecorationColor = "rgba(90, 90, 90, 0.75)";
             span.style.textUnderlineOffset = "2px";
         } else if (MARK_MODE === "dot") {
             span.style.position = "relative";
