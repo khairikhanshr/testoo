@@ -1121,6 +1121,12 @@ HIGHLIGHT_JS_TEMPLATE = r"""
             el.style.borderBottom = "";
             el.removeAttribute(ATTR + "-input");
         });
+
+        document.querySelectorAll("[" + ATTR + "-container='1']").forEach(el => {
+            el.style.borderBottom = "";
+            el.style.textDecoration = "";
+            el.removeAttribute(ATTR + "-container");
+        });
     }
 
     function styleSpan(span, kind) {
@@ -1181,7 +1187,7 @@ HIGHLIGHT_JS_TEMPLATE = r"""
             if ((kind || "key") !== "answer" && text.length < 2) return;
             if ((kind || "key") === "answer" && text.length < 1) return;
 
-            const lower = text.toLocaleLowerCase();
+            const lower = text.toLocaleLowerCase().replace(/[\s\u00a0]/g, " ");
             const dedupeKey = (kind || "key") + "\n" + (choiceOnly ? "1" : "0") + "\n" + lower;
 
             if (seen.has(dedupeKey)) return;
@@ -1308,7 +1314,7 @@ HIGHLIGHT_JS_TEMPLATE = r"""
             if (count >= MAX_HIGHLIGHTS) break;
 
             const text = node.nodeValue;
-            const lower = text.toLocaleLowerCase();
+            const lower = text.toLocaleLowerCase().replace(/[\s\u00a0]/g, " ");
             const parent = node.parentElement;
             const inChoice = parent && parent.closest && parent.closest(".option, label, li, button, [role='option'], [role='radio'], [role='checkbox']");
             const usableTerms = inChoice ? terms : generalTerms;
@@ -1377,6 +1383,35 @@ HIGHLIGHT_JS_TEMPLATE = r"""
         return count;
     }
 
+    function markContainers(terms) {
+        let count = 0;
+        const selectors = "label, li, button, [role='option'], [role='radio'], [role='checkbox'], .option, .variant, td";
+        
+        document.querySelectorAll(selectors).forEach(el => {
+            if (el.querySelector("span[" + ATTR + "='1']")) return;
+
+            const text = String(el.textContent || el.innerText || "").toLocaleLowerCase().replace(/[\s\u00a0]/g, " ").trim();
+            if (!text) return;
+
+            for (const term of terms) {
+                if (term.kind === "answer") {
+                    const index = text.indexOf(term.lower);
+                    if (index !== -1 && isWordBoundary(text, index, term.lower.length)) {
+                        if (el.getAttribute(ATTR + "-container") === "1") continue;
+
+                        el.setAttribute(ATTR + "-container", "1");
+                        el.style.borderBottom = "1.2px dashed rgba(90, 90, 90, 0.75)";
+                        el.style.textDecoration = "none";
+                        count += 1;
+                        break;
+                    }
+                }
+            }
+        });
+
+        return count;
+    }
+
     clean();
     window.__pyKeyWatcherSignature = SIGNATURE;
 
@@ -1394,6 +1429,7 @@ HIGHLIGHT_JS_TEMPLATE = r"""
 
     marked += markTextNodes(terms);
     marked += markInputs(terms);
+    marked += markContainers(terms);
 
     return {
         ok: true,
