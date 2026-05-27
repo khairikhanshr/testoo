@@ -416,7 +416,7 @@
 - 0.80
 - 0.82
 - 0.83
-Правильный ответ: 5
+Правильный ответ: 2
 
 **58. What is wrong in this multi-class code?**
 - predict_proba cannot be used
@@ -530,7 +530,7 @@
 - Features removed
 - Noise added
 - Using future/test data
-Правильный ответ: 5, 10
+Правильный ответ: 5
 
 **72. What happens if recall is low?**
 - More false positives
@@ -764,7 +764,7 @@
 - The value of the intercept parameter
 - None of these
 - The values of the slope AND the intercept parameters
-Правильный ответ: 3
+Правильный ответ: 1
 
 **102. You obtain that standard deviation equals to zero, it means that ...**
 - all values are the same
@@ -807,7 +807,7 @@
 - 4
 - 32
 - 57
-Правильный ответ: 4
+Правильный ответ: 1
 
 **108. Which attribute would the decision tree building algorithm choose to use for the root of the tree?**
 - Color
@@ -899,7 +899,7 @@
 - Not affected at all. k-NN is robust to any values of k
 - Majority class dominate predictions
 - Small values of k produce the best results
-Правильный ответ: 4
+Правильный ответ: 1
 
 **121. In confusion matrix for cancer detection if We predicted yes, but they don't have the disease**
 - false positives (FP)
@@ -1838,7 +1838,7 @@
 - Relationship between predictor and arbitrary constant
 - Two variables relationship
 - Relationship between two predictors and one response variable
-Правильный ответ: 1
+Правильный ответ: 3
 
 **257. The following dataset will be used to learn a decision tree for predicting whether a person is**
 - happy (H) or sad(S) based on the colour of their shoes, whether they wear a wig and the number of
@@ -1864,7 +1864,7 @@
 - Anomaly detection task
 - Clustering problem
 - None of these
-Правильный ответ: 1
+Правильный ответ: 4
 
 **261. What does the least squares method do?**
 - Finds the best values for intercept and slope that provide us the smallest residual sum of squares

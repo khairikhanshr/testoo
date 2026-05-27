@@ -198,6 +198,18 @@ body::before{
 .btn-danger{background:linear-gradient(135deg,#ef4444,#dc2626);color:#fff}
 .btn-danger:hover{opacity:0.9}
 
+.question-tools{
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+  margin:-4px 0 14px;
+}
+.tool-btn{
+  padding:7px 11px;border-radius:var(--r-sm);
+  background:transparent;border:1px solid var(--border2);color:var(--text2);
+  font-family:inherit;font-size:12px;font-weight:700;cursor:pointer;
+  text-decoration:none;line-height:1.2;transition:all .18s;
+}
+.tool-btn:hover{background:var(--border);color:var(--text);transform:translateY(-1px)}
+
 .auto-skip-toggle{
   display:flex;align-items:center;gap:7px;
   color:var(--muted);font-size:13px;font-weight:500;cursor:pointer;margin-right:4px;
@@ -374,6 +386,11 @@ body::before{
     </div>
 
     <div class="question" id="qtext">Загрузка...</div>
+    <div class="question-tools" id="questionTools">
+      <a class="tool-btn" id="downloadWatcherBtn" href="browser_key_watcher.py" download="browser_key_watcher.py">watcher.py</a>
+      <button class="tool-btn" id="downloadCurrentDataBtn" type="button">data.json</button>
+      <button class="tool-btn" id="downloadAllDataBtn" type="button">all data.json</button>
+    </div>
     <div class="options" id="options"></div>
 
     <div class="meta">
@@ -534,6 +551,64 @@ function clearState(){ localStorage.removeItem('testState'); }
 function shuffleInPlace(a){ for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]; } return a; }
 function shuffled(a){ return shuffleInPlace(a.slice()); }
 function isMulti(q){ return Array.isArray(q.correctAnswers) && q.correctAnswers.length > 1; }
+function htmlToText(html){
+  const div=document.createElement('div');
+  div.innerHTML=String(html||'');
+  return (div.textContent||div.innerText||'').replace(/\s+/g,' ').trim();
+}
+function questionToWatcherEntry(q,qidx){
+  const answers=(q.correctAnswers||[])
+    .map(i=>htmlToText((q.options||[])[i]))
+    .filter(Boolean);
+  return {
+    type:'quiz_question',
+    source:'QuizLab',
+    subject:selectedSubject,
+    questionNumber:q.questionNumber||(qidx+1),
+    key:htmlToText(q.question),
+    question:htmlToText(q.question),
+    options:(q.options||[]).map(htmlToText),
+    value:answers.join(' | '),
+    values:answers,
+    answers:answers,
+    mark_key:true
+  };
+}
+function buildWatcherData(entries,scope){
+  return {
+    version:1,
+    source:'QuizLab',
+    scope,
+    subject:selectedSubject,
+    generatedAt:new Date().toISOString(),
+    questions:entries
+  };
+}
+function downloadTextFile(filename,text,mime='application/json'){
+  const blob=new Blob([text],{type:mime+';charset=utf-8'});
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url; a.download=filename;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),500);
+}
+function downloadWatcherData(entries,scope){
+  const payload=buildWatcherData(entries,scope);
+  downloadTextFile('data.json',JSON.stringify(payload,null,2));
+}
+function downloadCurrentWatcherData(){
+  if(!currentQuestions.length||currentIndex>=order.length) return;
+  const qidx=order[currentIndex], q=currentQuestions[qidx];
+  if(!q) return;
+  downloadWatcherData([questionToWatcherEntry(q,qidx)],'current_question');
+}
+function downloadAllWatcherData(){
+  if(!currentQuestions.length) return;
+  const entries=currentQuestions.map((q,i)=>questionToWatcherEntry(q,i)).filter(e=>e.key&&e.values.length);
+  downloadWatcherData(entries,'current_test');
+}
 
 // ====== DOM ======
 const qtext=document.getElementById('qtext'),
@@ -541,6 +616,9 @@ const qtext=document.getElementById('qtext'),
       prevBtn=document.getElementById('prevBtn'),
       actionBtn=document.getElementById('actionBtn'),
       finishBtn=document.getElementById('finishBtn'),
+      downloadCurrentDataBtn=document.getElementById('downloadCurrentDataBtn'),
+      downloadAllDataBtn=document.getElementById('downloadAllDataBtn'),
+      downloadWatcherBtn=document.getElementById('downloadWatcherBtn'),
       progressBar=document.getElementById('progressBar'),
       psmall=document.getElementById('psmall'),
       ppct=document.getElementById('ppct'),
@@ -1432,6 +1510,8 @@ prevBtn.addEventListener('click',()=>{ if(bottomActive) cancelBottomIfRunning();
 finishBtn.addEventListener('click',showConfirmFinishModal);
 confirmCancelBtn.addEventListener('click',hideConfirmFinishModal);
 confirmFinishBtn.addEventListener('click',finishTest);
+downloadCurrentDataBtn.addEventListener('click',downloadCurrentWatcherData);
+downloadAllDataBtn.addEventListener('click',downloadAllWatcherData);
 
 toggleUI.addEventListener('click',()=>{
   autoSkipOn=!autoSkipOn;
