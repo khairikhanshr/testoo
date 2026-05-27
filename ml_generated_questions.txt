@@ -1,0 +1,1181 @@
+**1. The training error of 1-NN classifier is 0.**
+- True
+- False
+Правильный ответ: 1
+
+**2. What is the time complexity of K-NN prediction for a single test point against n training points with d features?**
+- O(log n)
+- O(d)
+- O(n)
+- O(n·d)
+Правильный ответ: 4
+
+**3. What does a negative R² value indicate?**
+- Perfect prediction
+- Model fits as well as random guessing
+- All predictions are negative
+- Model performs worse than simply predicting the mean
+Правильный ответ: 4
+
+**4. What does adding more training data typically do to a model?**
+- Always reduces training accuracy
+- Increases model complexity
+- Has no effect on performance
+- Reduces variance and improves generalization
+Правильный ответ: 4
+
+**5. Which statement about model interpretability is true for LASSO?**
+- LASSO makes all coefficients equal
+- LASSO increases the number of predictors
+- LASSO never changes the sign of coefficients
+- LASSO improves interpretability by zeroing out irrelevant predictors
+Правильный ответ: 4
+
+**6. What is the purpose of the holdout (test) set?**
+- To tune hyperparameters
+- To train the final model
+- To measure cross-validation error
+- To provide a final unbiased estimate of model performance
+Правильный ответ: 4
+
+**7. What is the main advantage of RandomizedSearchCV over GridSearchCV?**
+- It always finds the global optimum
+- It requires no cross-validation
+- It uses gradient-based optimization
+- It is faster by sampling only a fixed number of random combinations
+Правильный ответ: 4
+
+**8. What is entropy in the context of Decision Trees?**
+- Mean squared error of the node
+- Depth of the current node
+- Number of samples in a node
+- Measure of disorder or impurity: -Σ p·log(p)
+Правильный ответ: 4
+
+**9. What is the effect of limiting max_depth in a Decision Tree?**
+- Always increases accuracy
+- Removes all leaves
+- Causes the tree to ignore all features
+- Prevents overfitting by limiting tree complexity
+Правильный ответ: 4
+
+**10. What is the advantage of Decision Trees over linear models?**
+- They always have lower variance
+- They cannot overfit
+- They require feature scaling
+- They can capture non-linear relationships without feature engineering
+Правильный ответ: 4
+
+**11. What does a high recall but low precision indicate?**
+- Model is conservative in predicting positives
+- Model has many false negatives
+- Model ignores the minority class
+- Model predicts many positives but many of them are false positives
+Правильный ответ: 4
+
+**12. What is the effect of poor initial centroid placement?**
+- Algorithm cannot run
+- Clusters always improve after one iteration
+- Results are always globally optimal
+- K-means may converge to a suboptimal local minimum
+Правильный ответ: 4
+
+**13. What does a dendrogram visualize?**
+- Feature importance across clusters
+- Distribution of cluster sizes
+- Silhouette scores per cluster
+- The hierarchical merging structure of clusters and distances between them
+Правильный ответ: 4
+
+**14. What does a larger y-axis value in a dendrogram indicate?**
+- Clusters are very similar
+- The clusters were merged early
+- The number of features used
+- Clusters were merged at a greater distance (less similar)
+Правильный ответ: 4
+
+**15. What is the Silhouette Coefficient of -1?**
+- Point is perfectly clustered
+- Point is equidistant from two clusters
+- Point has no neighbors
+- Point is likely assigned to the wrong cluster
+Правильный ответ: 4
+
+**16. What does a Bayesian Information Criterion (BIC) value help you determine in clustering?**
+- Which distance metric to use
+- Which linkage method is fastest
+- How to normalize the data
+- The optimal number of clusters by balancing model fit and complexity
+Правильный ответ: 4
+
+**17. What does a positive covariance between two variables indicate?**
+- They are independent
+- One increases while the other decreases
+- They have the same variance
+- Both variables tend to increase or decrease together
+Правильный ответ: 4
+
+**18. What is the curse of dimensionality?**
+- Overfitting caused by too few samples
+- Underfitting caused by too many clusters
+- Slow convergence of K-means with many clusters
+- With too many features, distance measures break down and model performance degrades
+Правильный ответ: 4
+
+**19. What is the key advantage of Truncated SVD over PCA for text data?**
+- It uses class labels for better reduction
+- It produces orthogonal components always
+- It cannot handle negative values
+- Truncated SVD works directly on sparse matrices without centering
+Правильный ответ: 4
+
+**20. What does 'dimensionality reduction' do to a dataset?**
+- Adds synthetic features
+- Increases the number of samples
+- Trains a classification model
+- Transforms data into fewer dimensions while minimizing information loss
+Правильный ответ: 4
+
+**21. What does a projection onto a principal component represent?**
+- A cluster assignment
+- A class probability
+- A regularization penalty
+- The coordinate of a data point along that principal component axis
+Правильный ответ: 4
+
+**22. What is the key constraint of NMF?**
+- All matrix values must be binary
+- The matrices must be square
+- The components must be orthogonal
+- All values in the input data and factorized matrices must be non-negative
+Правильный ответ: 4
+
+**23. What is Latent Semantic Analysis (LSA) in the context of NMF?**
+- A supervised text classification method
+- An image compression technique
+- A distance metric for documents
+- Using matrix factorization (NMF or SVD) to reveal latent topic structure in document-term matrices
+Правильный ответ: 4
+
+**24. What is the main advantage of LightGBM over standard Gradient Boosting?**
+- LightGBM always achieves higher accuracy
+- LightGBM uses bagging instead of boosting
+- LightGBM requires no hyperparameter tuning
+- LightGBM is faster and uses less memory by growing trees leaf-wise
+Правильный ответ: 4
+
+**25. What type of task does K-Nearest Neighbors (K-NN) primarily solve?**
+- Dimensionality reduction
+- Unsupervised clustering
+- Density estimation
+- Supervised classification
+Правильный ответ: 4
+
+**26. Why should the test set NOT be used during model development?**
+- Because it is too small
+- Because it contains wrong labels
+- Because it slows down training
+- To avoid biasing the final evaluation with development decisions
+Правильный ответ: 4
+
+**27. Which set is used only once at the very end of the ML development process?**
+- Training set
+- Validation set
+- Development set
+- Test (holdout) set
+Правильный ответ: 4
+
+**28. Arthur Samuel defined machine learning as the ability of computers to:**
+- Execute logical rules written by experts
+- Memorize all training examples
+- Simulate human brain neurons
+- Learn without being explicitly programmed
+Правильный ответ: 4
+
+**29. You have salary (0–100,000) and age (0–60) as features. Without scaling, which feature dominates K-NN distance?**
+- Age dominates
+- Both contribute equally
+- Neither dominates
+- Salary dominates due to its larger numerical range
+Правильный ответ: 4
+
+**30. In linear regression, what are the model parameters learned during training?**
+- Number of folds for cross-validation
+- Learning rate and epochs
+- Type of distance metric
+- Intercept and feature coefficients (weights)
+Правильный ответ: 4
+
+**31. What is the difference between training error and test error?**
+- Training error is always smaller only for linear models
+- Test error is computed during model fitting
+- They are always identical if the dataset is large
+- Training error measures fit on seen data; test error measures generalization
+Правильный ответ: 4
+
+**32. What does cross_val_score with cv=5 return?**
+- A single trained model
+- The average weight of each feature
+- A confusion matrix
+- Five scores, one for each fold
+Правильный ответ: 4
+
+**33. When a model has very low training error but high test error, this is called:**
+- Underfitting
+- Regularization
+- Bias
+- Overfitting
+Правильный ответ: 4
+
+**34. What happens to variance of OLS estimates when number of features p approaches n (number of samples)?**
+- Variance decreases
+- Variance stays constant
+- Variance becomes negative
+- Variance increases dramatically, risking overfitting
+Правильный ответ: 4
+
+**35. What does increasing the number of folds from 5 to 10 in cross-validation affect?**
+- Model accuracy always increases
+- Training data is permanently removed
+- Feature importance changes
+- Computational cost increases and variance of the estimate decreases
+Правильный ответ: 4
+
+**36. Predicting a customer's next month spending is best modeled as:**
+- Classification problem
+- Clustering problem
+- Anomaly detection
+- Regression problem
+Правильный ответ: 4
+
+**37. What metric would you use to evaluate a regression model on the same scale as the target variable?**
+- R²
+- MSE
+- Precision
+- RMSE (Root Mean Squared Error)
+Правильный ответ: 4
+
+**38. Selecting the model that fits best on training data alone will likely:**
+- Generalize perfectly to new data
+- Reduce the number of features automatically
+- Minimize both bias and variance
+- Lead to overfitting and poor generalization
+Правильный ответ: 4
+
+**39. Which model comparison approach is considered most reliable for small datasets?**
+- Simple train-test split
+- Using only training accuracy
+- Using validation on a fixed subset
+- Leave-one-out cross-validation (LOOCV)
+Правильный ответ: 4
+
+**40. What penalty does Ridge regression add to the loss function?**
+- Sum of absolute values of coefficients (L1)
+- Sum of cubed coefficients
+- Square root of coefficients
+- Sum of squared coefficients (L2 norm)
+Правильный ответ: 4
+
+**41. What penalty does LASSO regression add to the loss function?**
+- Sum of squared coefficients (L2)
+- Square root of sum of squares
+- Inverse of coefficients
+- Sum of absolute values of coefficients (L1 norm)
+Правильный ответ: 4
+
+**42. Which regularization method can shrink coefficients exactly to zero?**
+- Ridge regression
+- Elastic Net only
+- Ordinary Least Squares
+- LASSO regression
+Правильный ответ: 4
+
+**43. Why is LASSO useful for feature selection?**
+- It adds more features automatically
+- It increases variance
+- It speeds up distance computation
+- It sets some coefficients exactly to zero, removing irrelevant features
+Правильный ответ: 4
+
+**44. What happens when λ = 0 in LASSO or Ridge regression?**
+- All coefficients are set to zero
+- Regularization is maximized
+- Model fails to converge
+- The solution reduces to ordinary least squares (OLS)
+Правильный ответ: 4
+
+**45. How should the regularization parameter λ be selected?**
+- Always set λ = 1
+- Pick the largest value possible
+- Set λ to the number of features
+- Using cross-validation to minimize test error
+Правильный ответ: 4
+
+**46. What code applies L1 regularization in scikit-learn?**
+- Ridge(alpha=0.1)
+- ElasticNet(alpha=0)
+- LinearRegression(penalty='l1')
+- Lasso(alpha=0.1)
+Правильный ответ: 4
+
+**47. Geometrically, why does LASSO produce sparse solutions?**
+- Its constraint region is circular
+- Its loss function has no gradient
+- Its constraint region is a sphere
+- Its diamond-shaped constraint region intersects the loss ellipse at axes corners
+Правильный ответ: 4
+
+**48. Ridge regression can be used when p > n (more features than samples). Why?**
+- It automatically removes features until p < n
+- It doesn't use matrix inversion
+- It selects only positive features
+- The L2 penalty makes the matrix invertible even when p > n
+Правильный ответ: 4
+
+**49. What is the LASSO loss function formula?**
+- MSE + λ Σw²
+- MSE − λ Σ|w|
+- MSE × Σ|w|
+- MSE + λ Σ|w|
+Правильный ответ: 4
+
+**50. What is the Ridge loss function formula?**
+- MSE + λ Σ|w|
+- MSE − λ Σw²
+- MSE / Σw²
+- MSE + λ Σw²
+Правильный ответ: 4
+
+**51. What is one advantage of Ridge over LASSO when predictors are correlated?**
+- Ridge removes all correlated features
+- Ridge always produces sparser models
+- Ridge zeroes out correlated features randomly
+- Ridge shrinks correlated predictors together rather than arbitrarily selecting one
+Правильный ответ: 4
+
+**52. What does the regularization path show in Ridge or LASSO?**
+- Training loss over epochs
+- Feature correlation matrix
+- Number of clusters
+- How coefficients change as λ varies
+Правильный ответ: 4
+
+**53. What is Elastic Net regularization?**
+- Only L1 penalty
+- Only L2 penalty
+- An alternative to cross-validation
+- A combination of L1 and L2 penalties
+Правильный ответ: 4
+
+**54. What is the irreducible error in a model?**
+- Error caused by a bad choice of λ
+- Error that regularization eliminates
+- Error from using too few training samples
+- Error that cannot be reduced regardless of the algorithm chosen
+Правильный ответ: 4
+
+**55. Given TP=80, TN=60, FP=20, FN=10, what is accuracy?**
+- 0.80
+- 0.82
+- 0.88
+- 0.83
+Правильный ответ: 4
+
+**56. Given TP=80, FP=20, what is precision?**
+- 0.75
+- 0.85
+- 0.90
+- 0.80
+Правильный ответ: 4
+
+**57. Given TP=80, FN=20, what is recall?**
+- 0.75
+- 0.85
+- 0.90
+- 0.80
+Правильный ответ: 4
+
+**58. When should recall be prioritized over precision?**
+- When false positives are very costly
+- When all errors are equally costly
+- When the dataset is balanced
+- When false negatives are more costly (e.g., cancer screening)
+Правильный ответ: 4
+
+**59. When should precision be prioritized over recall?**
+- When missing positives is the main risk
+- In fraud detection where missing fraud is costly
+- When the dataset is highly imbalanced toward negatives
+- When false positives are very costly (e.g., spam filter)
+Правильный ответ: 4
+
+**60. What does AUC (Area Under ROC Curve) close to 1.0 indicate?**
+- Model performs randomly
+- Model only predicts negatives
+- Model has low recall
+- Model has excellent discrimination between classes
+Правильный ответ: 4
+
+**61. What is the confusion matrix for a binary classifier?**
+- A plot of the sigmoid function
+- A grid showing precision vs. recall
+- A table of feature correlations
+- A 2×2 table showing TP, TN, FP, FN counts
+Правильный ответ: 4
+
+**62. In multinomial logistic regression, how many class probability outputs are produced?**
+- Always 1
+- Always 2
+- Depends on the threshold
+- One probability per class, summing to 1
+Правильный ответ: 4
+
+**63. Lowering the classification threshold from 0.5 to 0.3 will:**
+- Increase precision and decrease recall
+- Not change any metric
+- Reduce the number of positives predicted
+- Increase recall and potentially decrease precision
+Правильный ответ: 4
+
+**64. What is the difference between model parameters and hyperparameters?**
+- Parameters are set before training; hyperparameters are learned
+- They are the same thing
+- Hyperparameters are only relevant for neural networks
+- Parameters are learned during training; hyperparameters are set before training
+Правильный ответ: 4
+
+**65. What does Grid Search do?**
+- Randomly samples hyperparameter combinations
+- Uses gradient descent to optimize hyperparameters
+- Selects hyperparameters using Bayesian inference
+- Exhaustively evaluates every combination in a predefined hyperparameter grid
+Правильный ответ: 4
+
+**66. An entropy of 0 in a node means:**
+- The node is a root node
+- All samples have the same feature value
+- The node is empty
+- All samples in the node belong to the same class (pure node)
+Правильный ответ: 4
+
+**67. What is the Gini impurity?**
+- Probability that a node contains outliers
+- Measure of how sorted the target is
+- Sum of errors across all leaves
+- Probability of incorrectly classifying a randomly chosen sample at a node
+Правильный ответ: 4
+
+**68. What is Bayesian Optimization for hyperparameter tuning?**
+- Random search with replacement
+- Exhaustive grid over parameters
+- Using gradient descent on parameters
+- Using a probabilistic surrogate model to guide the hyperparameter search
+Правильный ответ: 4
+
+**69. What is the surrogate model typically used in Bayesian Optimization?**
+- Decision Tree
+- Linear Regression
+- K-Nearest Neighbors
+- Gaussian Process
+Правильный ответ: 4
+
+**70. What does the acquisition function do in Bayesian Optimization?**
+- Computes cross-validation accuracy
+- Trains the final model
+- Selects features
+- Determines the next hyperparameter point to evaluate
+Правильный ответ: 4
+
+**71. An unpruned Decision Tree trained until all leaves are pure will most likely:**
+- Underfit the training data
+- Have high bias
+- Reduce variance
+- Overfit the training data
+Правильный ответ: 4
+
+**72. Which hyperparameter tuning method explores the search space most efficiently for large grids?**
+- GridSearchCV
+- Manual tuning
+- Leave-one-out cross-validation
+- BayesSearchCV (Bayesian Optimization)
+Правильный ответ: 4
+
+**73. Why must categorical variables be encoded before training most ML models?**
+- Categorical data always has outliers
+- Encoding reduces model training time
+- Categorical columns cause data leakage
+- Most ML algorithms require numerical inputs to compute distances or gradients
+Правильный ответ: 4
+
+**74. What is the 'dummy variable trap' in one-hot encoding?**
+- Too many categories per column
+- Missing values introduced
+- Ordinal ordering assigned to nominal data
+- Perfect multicollinearity caused by keeping all binary columns (drop one)
+Правильный ответ: 4
+
+**75. Why is label encoding problematic for nominal data in distance-based models?**
+- It creates too many columns
+- It is computationally expensive
+- It does not work with sklearn
+- It implies a false ordinal relationship between unordered categories
+Правильный ответ: 4
+
+**76. What does ordinal encoding preserve?**
+- Equal distances between all categories
+- Binary representation of categories
+- Frequency of each category
+- The natural ordering of ordinal categories (e.g., Low=1, Medium=2, High=3)
+Правильный ответ: 4
+
+**77. Which encoding technique is best for high-cardinality nominal features (many categories)?**
+- One-hot encoding
+- Label encoding
+- Ordinal encoding
+- Binary encoding or target encoding to reduce dimensionality
+Правильный ответ: 4
+
+**78. Which chi-square test is used for nominal unmatched category data with expected frequency ≥ 5?**
+- McNemar Test
+- Cochran's Q Test
+- Wilcoxon rank-sum test
+- Chi-Square Test of Independence
+Правильный ответ: 4
+
+**79. What does pd.get_dummies() do in pandas?**
+- Removes all categorical columns
+- Computes summary statistics for categories
+- Scales categorical values
+- Creates one-hot encoded binary columns from categorical features
+Правильный ответ: 4
+
+**80. What is a Likert scale an example of?**
+- Nominal data
+- Continuous numerical data
+- Binary data
+- Ordinal categorical data
+Правильный ответ: 4
+
+**81. What is target (mean) encoding?**
+- Replacing categories with their frequency count
+- Ranking categories by count
+- Using one binary column per category
+- Replacing each category with the mean of the target variable for that category
+Правильный ответ: 4
+
+**82. Why can mean encoding cause data leakage if not done properly?**
+- It adds too many new features
+- It only works on binary targets
+- It fails on large datasets
+- Computing the mean target on the full data before splitting leaks test information
+Правильный ответ: 4
+
+**83. What does the category_encoders library provide?**
+- Only one-hot and label encoding
+- Only ordinal encoding
+- Automatic model selection for categorical data
+- 15 different encoding schemes including binary, frequency, and target encoding
+Правильный ответ: 4
+
+**84. What is listwise deletion?**
+- Removing only the columns with missing values
+- Filling missing values with the mean
+- Removing rows based on which column is analyzed
+- Removing all rows that contain any missing value
+Правильный ответ: 4
+
+**85. What is pairwise deletion?**
+- Removing all rows with at least one missing value
+- Filling missing values using KNN
+- Imputing using linear regression
+- Using all available data for each analysis, only excluding rows where the analyzed variable is missing
+Правильный ответ: 4
+
+**86. What is simple mean imputation?**
+- Using KNN to estimate missing values
+- Removing rows with missing values
+- Fitting a regression model to predict missing values
+- Replacing missing values with the column mean
+Правильный ответ: 4
+
+**87. What is a disadvantage of mean imputation?**
+- It introduces negative values
+- It is computationally very expensive
+- It cannot handle numerical data
+- It reduces variance in the dataset and distorts correlations
+Правильный ответ: 4
+
+**88. What is MICE (Multiple Imputation by Chained Equations)?**
+- A simple mean imputation method
+- A method for removing missing rows
+- An oversampling technique for imbalanced data
+- Iteratively imputing each feature as a function of all others using regression
+Правильный ответ: 4
+
+**89. What is data leakage in imputation?**
+- Including outliers in the imputed values
+- Removing too many rows
+- Using KNN with too many neighbors
+- Using test set information (e.g., its mean) when imputing training data
+Правильный ответ: 4
+
+**90. When is dropping an entire column (variable) appropriate?**
+- When any value is missing
+- When the column is numeric
+- When there are fewer than 10 missing values
+- When more than ~60% of values are missing and the variable is insignificant
+Правильный ответ: 4
+
+**91. What is an imbalanced dataset?**
+- A dataset with equal class proportions
+- A dataset with missing values
+- A dataset with only continuous features
+- A dataset where one class heavily dominates the other (e.g., 90% vs. 10%)
+Правильный ответ: 4
+
+**92. What is undersampling?**
+- Generating synthetic minority samples
+- Adding noise to the majority class
+- Removing minority class samples
+- Removing majority class samples to balance the class distribution
+Правильный ответ: 4
+
+**93. What is oversampling?**
+- Removing majority class samples
+- Using only a subset of minority class
+- Deleting rows with missing values
+- Duplicating or generating new minority class samples to balance classes
+Правильный ответ: 4
+
+**94. How does SMOTE generate new samples?**
+- By duplicating existing minority samples
+- By computing the mean of all minority samples
+- By adding Gaussian noise to minority samples
+- By interpolating between existing minority samples in feature space
+Правильный ответ: 4
+
+**95. What metric is most appropriate for evaluating classifiers on imbalanced datasets?**
+- Accuracy
+- R²
+- Mean Squared Error
+- F1-score or AUC-ROC
+Правильный ответ: 4
+
+**96. Why is accuracy a misleading metric for imbalanced datasets?**
+- It cannot be computed for binary classification
+- It changes with every random seed
+- It requires equal class sizes to be valid
+- A model predicting only the majority class achieves high accuracy without learning
+Правильный ответ: 4
+
+**97. What does the missingno library help with?**
+- Imputing missing values automatically
+- Training models on incomplete datasets
+- Balancing class distributions
+- Visualizing patterns and distributions of missing values in a dataset
+Правильный ответ: 4
+
+**98. What is a cluster prototype?**
+- A labeled example used for training
+- A visualization of the cluster boundary
+- A regularization parameter
+- A representative data point (centroid or medoid) that characterizes a cluster
+Правильный ответ: 4
+
+**99. What is a centroid-based cluster?**
+- A cluster defined by pairwise distances only
+- A cluster with no defined center
+- A cluster formed by hierarchical merging
+- A cluster where each point is closer to its own centroid than any other
+Правильный ответ: 4
+
+**100. What is the difference between exclusive and overlapping clustering?**
+- Exclusive uses labels; overlapping does not
+- Overlapping requires more data
+- Exclusive is always hierarchical
+- Exclusive assigns each point to exactly one cluster; overlapping allows multiple memberships
+Правильный ответ: 4
+
+**101. What is a well-separated cluster?**
+- A cluster with exactly one point
+- A cluster sharing points with others
+- A cluster defined by a probability threshold
+- A cluster where every point is closer to its cluster members than to any other cluster point
+Правильный ответ: 4
+
+**102. Clustering is used in marketing to:**
+- Predict customer lifetime value exactly
+- Classify customers into spam or not
+- Regress sales figures
+- Segment customers by similarity for targeted campaigns
+Правильный ответ: 4
+
+**103. What is a partial clustering?**
+- A clustering with only one cluster
+- A clustering where all points are noise
+- A fuzzy clustering with low membership
+- A clustering where not all points are assigned to clusters (some treated as noise)
+Правильный ответ: 4
+
+**104. In biology, clustering has been used to:**
+- Predict protein sequences directly
+- Replace supervised classification
+- Remove outlier genomes
+- Find groups of genes with similar functions
+Правильный ответ: 4
+
+**105. Association rule mining is considered unsupervised because:**
+- It requires cluster labels
+- It uses a regression model
+- It needs a validation set
+- It discovers patterns in unlabeled transaction data without a target variable
+Правильный ответ: 4
+
+**106. Why is it important to scale features before clustering?**
+- To remove irrelevant features
+- To make cluster centroids equal
+- To convert categorical to numerical data
+- To ensure all features contribute equally to distance calculations
+Правильный ответ: 4
+
+**107. In a complete clustering, every data point:**
+- Belongs to multiple clusters
+- Is treated as noise
+- Has a membership weight of 0 or 1 only
+- Is assigned to exactly one cluster
+Правильный ответ: 4
+
+**108. Clustering of web pages returned by a search engine is useful because:**
+- It removes duplicate pages
+- It predicts click-through rates
+- It filters spam content
+- It organizes results into topic groups for easier exploration
+Правильный ответ: 4
+
+**109. What is the Silhouette score?**
+- The average within-cluster sum of squares
+- The ratio of between-cluster to within-cluster variance
+- A measure of cluster purity based on labels
+- A measure of how similar a point is to its own cluster vs. neighboring clusters
+Правильный ответ: 4
+
+**110. A Silhouette score close to 1 means:**
+- The point is between two clusters
+- The point should be assigned to another cluster
+- The cluster is empty
+- The point is well-matched to its cluster and far from neighboring clusters
+Правильный ответ: 4
+
+**111. When all points are labeled as noise in DBSCAN (which appeared in this lecture context), eps is likely:**
+- Too large
+- Correct
+- Not relevant
+- Too small — no point has enough neighbors within eps
+Правильный ответ: 4
+
+**112. DBSCAN with very large eps produces:**
+- All points as noise
+- Many small clusters
+- Infinite clusters
+- One large cluster containing all points
+Правильный ответ: 4
+
+**113. What is divisive hierarchical clustering?**
+- Starting with each point as its own cluster
+- Merging all clusters into one
+- Using centroids to split data
+- Top-down clustering: starting with one cluster and recursively splitting it
+Правильный ответ: 4
+
+**114. What does Ward's linkage method minimize?**
+- Maximum cluster diameter
+- Average inter-cluster distance
+- Number of singleton clusters
+- The total within-cluster sum of squared distances after merging
+Правильный ответ: 4
+
+**115. How do you determine the number of clusters from a dendrogram?**
+- By counting all leaves
+- By choosing the smallest branch
+- By finding the longest distance in the tree
+- By cutting the dendrogram at a chosen height (distance threshold)
+Правильный ответ: 4
+
+**116. What is the Calinski-Harabasz Index?**
+- Ratio of within-cluster to between-cluster distances
+- Sum of silhouette scores
+- Total inertia divided by number of clusters
+- Ratio of between-cluster to within-cluster dispersion (higher is better)
+Правильный ответ: 4
+
+**117. Compared to agglomerative clustering, divisive clustering is generally:**
+- Faster
+- Less accurate at top-level partitions
+- Simpler to implement
+- More accurate at top-level partitions but more complex to implement
+Правильный ответ: 4
+
+**118. What is the default linkage method in sklearn's AgglomerativeClustering?**
+- single
+- complete
+- average
+- ward
+Правильный ответ: 4
+
+**119. What is the agglomerative clustering algorithm's key operation at each step?**
+- Computing cluster entropy
+- Splitting the largest cluster
+- Updating centroid positions
+- Merging the two closest clusters and updating the proximity matrix
+Правильный ответ: 4
+
+**120. Why should features be normalized before hierarchical clustering?**
+- To produce integer cluster labels
+- To reduce computation to O(n)
+- To ensure dendrograms are symmetric
+- To prevent features with larger scales from dominating the distance calculations
+Правильный ответ: 4
+
+**121. When comparing Ward vs. complete linkage, the main difference is:**
+- Ward requires k specified upfront
+- Complete linkage always produces more clusters
+- Ward is limited to two clusters
+- Ward tends to produce compact, similarly-sized clusters; complete linkage produces tighter but possibly unequal clusters
+Правильный ответ: 4
+
+**122. What does the first principal component represent?**
+- The direction of minimum variance
+- The original feature with highest variance
+- The cluster centroid
+- The direction of maximum variance in the data
+Правильный ответ: 4
+
+**123. What are eigenvectors of the covariance matrix in PCA?**
+- The mean values of each feature
+- The cluster assignments
+- The regularization penalties
+- The principal component directions (axes of maximum variance)
+Правильный ответ: 4
+
+**124. What do eigenvalues represent in PCA?**
+- The number of data points in each component
+- The correlation between features
+- The distance between principal components
+- The amount of variance explained by each principal component
+Правильный ответ: 4
+
+**125. Why must data be standardized before PCA?**
+- To make eigenvalues non-negative
+- To guarantee orthogonal components
+- To reduce the number of features to 1
+- To ensure features with larger scales do not dominate the principal components
+Правильный ответ: 4
+
+**126. What is the covariance between two variables that are independent?**
+- Equal to the variance of each variable
+- Equal to 1
+- Equal to -1
+- Zero
+Правильный ответ: 4
+
+**127. What is the covariance matrix for a d-dimensional dataset?**
+- A d×1 vector of means
+- A d×d diagonal matrix of variances
+- A 1×1 scalar of total variance
+- A d×d symmetric matrix where entry (i,j) is the covariance between features i and j
+Правильный ответ: 4
+
+**128. What is the feature vector in PCA?**
+- The mean vector of the training data
+- The set of original input features
+- The cluster assignments after PCA
+- The matrix of selected eigenvectors used to project data to lower dimensions
+Правильный ответ: 4
+
+**129. PCA is an unsupervised technique because:**
+- It uses Euclidean distances only
+- It requires many more samples than features
+- It relies on cluster labels
+- It finds structure in data without using any class labels
+Правильный ответ: 4
+
+**130. What is the 'eps' parameter in DBSCAN?**
+- Minimum number of clusters
+- Learning rate
+- Maximum number of iterations
+- The maximum distance between two points for them to be considered neighbors
+Правильный ответ: 4
+
+**131. What is the 'MinPts' parameter in DBSCAN?**
+- Minimum cluster size allowed
+- Maximum number of clusters
+- Target variance for stopping
+- Minimum number of points within eps to classify a point as a core point
+Правильный ответ: 4
+
+**132. What is the label assigned to noise points in sklearn DBSCAN?**
+- 0
+- None
+- NaN
+- -1
+Правильный ответ: 4
+
+**133. If PCA is applied before train-test split, what is the problem?**
+- PCA cannot be fitted more than once
+- PCA requires labels during fitting
+- n_components must be an integer
+- Information from test data leaks into the PCA transformation
+Правильный ответ: 4
+
+**134. What is SVD (Singular Value Decomposition)?**
+- A clustering technique for sparse data
+- A regularization technique for regression
+- A supervised classification method
+- A matrix factorization decomposing a matrix into U, Σ, and Vᵀ
+Правильный ответ: 4
+
+**135. What does the first principal component in PCA capture?**
+- The least variable direction
+- The average of all features
+- The direction perpendicular to variance
+- The direction of maximum variance in the data
+Правильный ответ: 4
+
+**136. What does the second principal component capture?**
+- The same direction as the first
+- The direction of minimum variance
+- A direction correlated with the first component
+- The direction of maximum remaining variance, orthogonal to the first component
+Правильный ответ: 4
+
+**137. What are the three matrices produced by SVD of a matrix A?**
+- A, B, C matrices of equal size
+- Left matrix, mean matrix, right matrix
+- Covariance, diagonal, inverse matrices
+- U (left singular vectors), Σ (diagonal of singular values), Vᵀ (right singular vectors)
+Правильный ответ: 4
+
+**138. Why is dimensionality reduction often applied before clustering?**
+- To assign cluster labels automatically
+- To remove the need for distance metrics
+- To convert data to categorical type
+- To reduce noise and computational cost, improving cluster quality
+Правильный ответ: 4
+
+**139. What is the difference between Feature Elimination and Feature Extraction in dimensionality reduction?**
+- Elimination creates new features; extraction removes original ones
+- Both produce the same transformed features
+- Neither reduces dimensionality
+- Elimination selects a subset of original features; extraction creates new combinations
+Правильный ответ: 4
+
+**140. What does ordination (dimensionality reduction) aim to achieve?**
+- Cluster data into predefined groups
+- Add polynomial features
+- Label unlabeled data
+- Transform high-dimensional data to lower dimensions with minimal information loss
+Правильный ответ: 4
+
+**141. For a dataset with 100 features, how many principal components can PCA produce?**
+- Depends on the number of classes
+- Always 2
+- Depends on the dataset size
+- Up to 100 principal components (same as number of original features)
+Правильный ответ: 4
+
+**142. Why might PCA harm classification accuracy?**
+- PCA introduces data leakage
+- PCA cannot handle binary features
+- PCA always removes the most important features
+- PCA may discard low-variance components that are highly discriminative for the target
+Правильный ответ: 4
+
+**143. What does the percentage of explained variance in PCA tell you?**
+- How many samples can be removed
+- How correlated features are with each other
+- How much of the total variance each class contains
+- What proportion of the data's variability is captured by a given set of components
+Правильный ответ: 4
+
+**144. In which scenario is PCA most appropriate?**
+- When class labels are needed for reduction
+- When features are all categorical
+- When the dataset has fewer than 3 features
+- When features are correlated and dimensionality needs to be reduced without supervision
+Правильный ответ: 4
+
+**145. What does NMF approximate?**
+- The inverse of the input matrix
+- The eigendecomposition of the covariance matrix
+- The sorted singular values
+- The original matrix X as a product of two non-negative matrices W and H
+Правильный ответ: 4
+
+**146. Why is NMF considered more interpretable than PCA?**
+- NMF uses class labels for decomposition
+- NMF always produces orthogonal components
+- NMF requires fewer components
+- NMF produces additive, non-negative parts that can be interpreted as meaningful building blocks
+Правильный ответ: 4
+
+**147. What happens when n_components is increased in NMF?**
+- Reconstruction error increases
+- Training becomes impossible
+- Negative values appear
+- The reconstruction error decreases as the factorization better approximates X
+Правильный ответ: 4
+
+**148. Why can't NMF be applied directly to StandardScaler-scaled data?**
+- StandardScaler changes the data type
+- StandardScaler removes all features
+- NMF requires integer values
+- StandardScaler introduces negative values, violating the non-negativity constraint
+Правильный ответ: 4
+
+**149. How does NMF differ from PCA in terms of component orthogonality?**
+- Both guarantee orthogonal components
+- Neither produces orthogonal components
+- PCA never produces orthogonal components
+- PCA produces orthogonal components; NMF does not require orthogonality
+Правильный ответ: 4
+
+**150. Why is NMF preferred over SVD for document clustering interpretability?**
+- SVD is too slow for text data
+- SVD always produces more components
+- SVD cannot handle sparse matrices
+- NMF's non-negative components are easier to interpret as topics than SVD's negative values
+Правильный ответ: 4
+
+**151. What does the W matrix in NMF represent when applied to documents?**
+- Word frequencies in each topic
+- Distance between documents
+- Singular values of the term matrix
+- The encoding of each document in terms of the latent topics (topic loadings)
+Правильный ответ: 4
+
+**152. What does the H matrix in NMF represent?**
+- Document-level cluster assignments
+- Eigenvalues of the data matrix
+- Pairwise distances between topics
+- The learned topic-feature matrix showing how each topic relates to input features
+Правильный ответ: 4
+
+**153. What is the sklearn syntax for applying NMF with 5 components?**
+- NMF(components=5)
+- NMF().fit(X, n=5)
+- NMF(n_topics=5)
+- NMF(n_components=5)
+Правильный ответ: 4
+
+**154. Because NMF only allows additive combinations, it is 'careful' about what it adds. This means:**
+- NMF removes more information than PCA always
+- NMF always gives sparser results than SVD
+- NMF is faster than PCA on all datasets
+- NMF tends to learn parts-based representations rather than holistic ones
+Правильный ответ: 4
+
+**155. What type of data is NMF especially well-suited for?**
+- Negative-valued time series
+- Binary classification targets
+- Integer-coded ordinal features
+- Non-negative data such as pixel intensities, word counts, or frequency matrices
+Правильный ответ: 4
+
+**156. How is cluster membership determined from NMF results?**
+- By the largest eigenvalue
+- By the smallest reconstruction error
+- By the sign of the component value
+- By finding the topic (component) with the highest loading for each document
+Правильный ответ: 4
+
+**157. How does NMF relate to document clustering?**
+- NMF replaces K-means after the clustering step
+- NMF assigns documents to topics before K-means
+- NMF cannot be used for document clustering
+- NMF results can directly serve as soft cluster assignments by choosing the dominant topic
+Правильный ответ: 4
+
+**158. NMF is minimized using:**
+- Gradient descent on a convex function
+- Eigenvalue decomposition
+- Singular value decomposition directly
+- Alternating minimization of W and H iteratively
+Правильный ответ: 4
+
+**159. What is the reconstruction error in NMF?**
+- Silhouette score of the factorized components
+- Cross-entropy between W and H
+- Ratio of variance explained
+- The difference (e.g., Frobenius norm) between the original matrix X and its approximation W·H
+Правильный ответ: 4
+
+**160. Compared to SVD, NMF tends to lose more information when truncating because:**
+- NMF uses more components
+- NMF maximizes variance in each component
+- NMF requires orthogonal components
+- The non-negativity constraint makes NMF less flexible, forcing a stricter approximation
+Правильный ответ: 4
+
+**161. What is a bootstrap sample?**
+- A stratified sample that preserves class ratios
+- A random sample without any replacement
+- A sample from the test set
+- A random sample drawn with replacement from the training data
+Правильный ответ: 4
+
+**162. How does Random Forest differ from simple bagging of decision trees?**
+- Random Forest uses boosting instead
+- Random Forest uses only one tree
+- Random Forest does not use bootstrap samples
+- Random Forest also randomly selects a subset of features at each split, adding extra diversity
+Правильный ответ: 4
+
+**163. What is CatBoost designed for?**
+- Only regression tasks
+- Only image classification
+- Only very large datasets
+- Handling categorical features natively without manual encoding
+Правильный ответ: 4
+
+**164. What is stacking (stacked generalization)?**
+- Training multiple copies of the same model
+- Using all models to vote equally
+- Training models with different random seeds
+- Training a meta-model to combine the predictions of multiple base models
+Правильный ответ: 4
+
+**165. What is soft voting?**
+- Each model votes once with equal weight
+- The minimum probability across models is used
+- The class with the fewest votes is selected
+- Averaging the predicted probabilities across all models and choosing the highest
+Правильный ответ: 4
+
+**166. Why is boosting sensitive to noise?**
+- Boosting ignores outliers by design
+- Boosting trains all models on the same data
+- Boosting averages predictions only
+- Boosting increases weights of misclassified points, which amplifies the effect of noisy labels
+Правильный ответ: 4
+
+**167. For which type of data does boosting typically NOT outperform linear models?**
+- Tabular data with mixed types
+- Structured data with numeric features
+- Data with categorical features
+- Very high-dimensional sparse data such as TF-IDF text representations
+Правильный ответ: 4
+
+**168. What is the 'weak learner' in boosting?**
+- A model with very high complexity
+- A random classifier that always guesses
+- A model trained on test data
+- A model that performs only slightly better than random chance (e.g., a shallow decision tree)
+Правильный ответ: 4
+
+**169. Why is boosting considered the strongest classical ML method for structured/tabular data?**
+- It uses deep learning internally
+- It requires no training data preprocessing
+- It always uses linear models
+- It builds trees sequentially to correct errors, capturing complex non-linear patterns with regularization
+Правильный ответ: 4
+
