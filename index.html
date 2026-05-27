@@ -594,20 +594,33 @@ function downloadTextFile(filename,text,mime='application/json'){
   a.remove();
   setTimeout(()=>URL.revokeObjectURL(url),500);
 }
-function downloadWatcherData(entries,scope){
-  const payload=buildWatcherData(entries,scope);
-  downloadTextFile('data.json',JSON.stringify(payload,null,2));
-}
 function downloadCurrentWatcherData(){
   if(!currentQuestions.length||currentIndex>=order.length) return;
   const qidx=order[currentIndex], q=currentQuestions[qidx];
   if(!q) return;
-  downloadWatcherData([questionToWatcherEntry(q,qidx)],'current_question');
+  const key = htmlToText(q.question);
+  const answers = (q.correctAnswers||[])
+    .map(idx => htmlToText((q.options||[])[idx]))
+    .filter(Boolean);
+  if (key && answers.length) {
+    const payload = {};
+    payload[key] = answers.join(' | ');
+    downloadTextFile('data.json', JSON.stringify(payload, null, 2));
+  }
 }
 function downloadAllWatcherData(){
   if(!currentQuestions.length) return;
-  const entries=currentQuestions.map((q,i)=>questionToWatcherEntry(q,i)).filter(e=>e.key&&e.values.length);
-  downloadWatcherData(entries,'current_test');
+  const payload = {};
+  currentQuestions.forEach((q, i) => {
+    const key = htmlToText(q.question);
+    const answers = (q.correctAnswers||[])
+      .map(idx => htmlToText((q.options||[])[idx]))
+      .filter(Boolean);
+    if (key && answers.length) {
+      payload[key] = answers.join(' | ');
+    }
+  });
+  downloadTextFile('data.json', JSON.stringify(payload, null, 2));
 }
 
 // ====== DOM ======
