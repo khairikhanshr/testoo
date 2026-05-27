@@ -33,7 +33,7 @@ else:
 PORT = 9222
 START_URL = "https://google.com"
 
-SCAN_INTERVAL = 3
+SCAN_INTERVAL = 1
 
 DATA_FILE = os.path.join(BASE_DIR, "data.json")
 CHROME_PROFILE_DIR = os.path.join(BASE_DIR, "chrome_debug_profile")
@@ -45,8 +45,12 @@ QUESTION_MATCH_THRESHOLD = 0.70
 ANSWER_MATCH_THRESHOLD = 0.78
 MIN_FUZZY_TEXT_LENGTH = 8
 
-MAX_MATCHES = 100
-MAX_HIGHLIGHTS = 1000
+MAX_MATCHES = 60
+MAX_HIGHLIGHTS = 300
+FUZZY_PREFILTER_RECALL = 0.30
+
+_DB_CACHE_MTIME = None
+_DB_CACHE_RECORDS = []
 
 # Очень незаметная пометка:
 # underline - тонкая линия снизу
@@ -143,11 +147,16 @@ def make_record(key, values=None, mark_key=True):
         return None
 
     values = unique_texts(values or [])
+    key_normal = normalize(key)
+    values_normal = [normalize(value) for value in values]
 
     return {
         "key": key,
         "value": " | ".join(values),
         "values": values,
+        "key_normal": key_normal,
+        "key_tokens": set(key_normal.split()),
+        "values_normal": values_normal,
         "mark_key": bool(mark_key)
     }
 
@@ -226,11 +235,22 @@ def records_from_raw(raw):
 
 
 def load_database():
+    global _DB_CACHE_MTIME
+    global _DB_CACHE_RECORDS
+
     try:
+        mtime = os.path.getmtime(DATA_FILE)
+
+        if _DB_CACHE_MTIME == mtime:
+            return _DB_CACHE_RECORDS
+
         with open(DATA_FILE, "r", encoding="utf-8") as f:
             raw = json.load(f)
 
-        return records_from_raw(raw)
+        _DB_CACHE_RECORDS = records_from_raw(raw)
+        _DB_CACHE_MTIME = mtime
+
+        return _DB_CACHE_RECORDS
 
     except Exception as e:
         print("РћС€РёР±РєР° С‡С‚РµРЅРёСЏ data.json:", repr(e))
@@ -869,6 +889,31 @@ def get_text_candidates(text):
     return candidates
 
 
+def make_page_context(page_text):
+    page_text = page_text if isinstance(page_text, str) else ""
+    page_normal = normalize(page_text)
+    candidates = []
+
+    for candidate in get_text_candidates(page_text):
+        candidate_normal = normalize(candidate)
+
+        if not candidate_normal:
+            continue
+
+        candidates.append({
+            "text": candidate,
+            "normal": candidate_normal,
+            "tokens": set(candidate_normal.split())
+        })
+
+    return {
+        "text": page_text,
+        "normal": page_normal,
+        "tokens": set(page_normal.split()),
+        "candidates": candidates
+    }
+
+
 def token_recall(needle_normal, candidate_normal):
     needle_tokens = [token for token in needle_normal.split() if len(token) > 2]
 
@@ -899,10 +944,10 @@ def candidate_similarity(needle_normal, candidate_normal):
     return max(sequence, tokens, sorted_sequence)
 
 
-def find_text_match(needle, haystack, threshold, min_length=MIN_KEY_LENGTH):
+def find_text_match(needle, haystack, threshold, min_length=MIN_KEY_LENGTH, context=None, needle_normal=None):
     needle = clean_text(needle)
-    needle_normal = normalize(needle)
-    haystack_normal = normalize(haystack)
+    needle_normal = needle_normal or normalize(needle)
+    haystack_normal = context["normal"] if context else normalize(haystack)
 
     if len(needle_normal) < min_length:
         return False, ""
@@ -913,20 +958,39 @@ def find_text_match(needle, haystack, threshold, min_length=MIN_KEY_LENGTH):
     if not FUZZY_MATCH or len(needle_normal) < MIN_FUZZY_TEXT_LENGTH:
         return False, ""
 
+    needle_tokens = set(needle_normal.split())
+
+    if needle_tokens and context:
+        page_recall = len(needle_tokens & context["tokens"]) / len(needle_tokens)
+
+        if page_recall < FUZZY_PREFILTER_RECALL:
+            return False, ""
+
     best_text = ""
     best_score = 0.0
 
-    for candidate in get_text_candidates(haystack):
-        candidate_normal = normalize(candidate)
+    candidates = context["candidates"] if context else [
+        {"text": candidate, "normal": normalize(candidate), "tokens": set(normalize(candidate).split())}
+        for candidate in get_text_candidates(haystack)
+    ]
+
+    for candidate in candidates:
+        candidate_normal = candidate["normal"]
 
         if not candidate_normal:
             continue
+
+        if needle_tokens:
+            candidate_recall = len(needle_tokens & candidate["tokens"]) / len(needle_tokens)
+
+            if candidate_recall < FUZZY_PREFILTER_RECALL:
+                continue
 
         score = candidate_similarity(needle_normal, candidate_normal)
 
         if score > best_score:
             best_score = score
-            best_text = candidate
+            best_text = candidate["text"]
 
     if best_score >= threshold:
         return True, best_text or needle
@@ -936,6 +1000,7 @@ def find_text_match(needle, haystack, threshold, min_length=MIN_KEY_LENGTH):
 
 def find_matches(page_text, database):
     page_text = page_text if isinstance(page_text, str) else ""
+    context = make_page_context(page_text)
 
     matches = []
 
@@ -947,25 +1012,57 @@ def find_matches(page_text, database):
     else:
         records = database
 
+    seen_record_keys = set()
+    seen_match_keys = set()
+
     for record in records:
         if not record:
             continue
 
         key = clean_text(record.get("key"))
         values = unique_texts(record.get("values") or [record.get("value", "")])
+        key_normal = record.get("key_normal") or normalize(key)
+        values_normal = record.get("values_normal") or [normalize(value) for value in values]
 
         if len(key) < MIN_KEY_LENGTH:
             continue
 
-        key_found, matched_key = find_text_match(key, page_text, QUESTION_MATCH_THRESHOLD)
+        record_key = key_normal
+
+        if record_key in seen_record_keys:
+            continue
+
+        seen_record_keys.add(record_key)
+
+        key_found, matched_key = find_text_match(
+            key,
+            page_text,
+            QUESTION_MATCH_THRESHOLD,
+            context=context,
+            needle_normal=record_key
+        )
 
         if not key_found:
             continue
 
+        match_key = normalize(matched_key or key)
+
+        if match_key in seen_match_keys:
+            continue
+
+        seen_match_keys.add(match_key)
+
         found_values = []
 
-        for value in values:
-            value_found, matched_value = find_text_match(value, page_text, ANSWER_MATCH_THRESHOLD, min_length=1)
+        for value, value_normal in zip(values, values_normal):
+            value_found, matched_value = find_text_match(
+                value,
+                page_text,
+                ANSWER_MATCH_THRESHOLD,
+                min_length=1,
+                context=context,
+                needle_normal=value_normal
+            )
 
             if value_found:
                 found_values.append(matched_value or value)
@@ -978,7 +1075,7 @@ def find_matches(page_text, database):
         matches.append({
             "key": matched_key or key,
             "value": " | ".join(values),
-            "values": found_values or values,
+            "values": found_values,
             "value_found": value_found,
             "mark_key": record.get("mark_key", True)
         })
@@ -998,8 +1095,18 @@ HIGHLIGHT_JS_TEMPLATE = r"""
     const PAIRS = __PAIRS__;
     const MAX_HIGHLIGHTS = __MAX_HIGHLIGHTS__;
     const MARK_MODE = "__MARK_MODE__";
+    const SIGNATURE = "__SIGNATURE__";
 
     const ATTR = "data-py-key-watcher";
+
+    if (window.__pyKeyWatcherSignature === SIGNATURE) {
+        return {
+            ok: true,
+            pairs: PAIRS.length,
+            marked: 0,
+            skipped: true
+        };
+    }
 
     function clean() {
         document.querySelectorAll("span[" + ATTR + "='1']").forEach(span => {
@@ -1036,8 +1143,8 @@ HIGHLIGHT_JS_TEMPLATE = r"""
             span.style.textDecorationLine = "underline";
             span.style.textDecorationStyle = "dotted";
             span.style.textDecorationThickness = "1px";
-            span.style.textDecorationColor = "rgba(16, 217, 160, 0.38)";
-            span.style.textUnderlineOffset = "2px";
+            span.style.textDecorationColor = "rgba(90, 150, 130, 0.20)";
+            span.style.textUnderlineOffset = "1px";
         } else if (MARK_MODE === "dot") {
             span.style.position = "relative";
             span.style.textDecoration = "none";
@@ -1059,8 +1166,8 @@ HIGHLIGHT_JS_TEMPLATE = r"""
             span.style.textDecorationLine = "underline";
             span.style.textDecorationStyle = "dotted";
             span.style.textDecorationThickness = "1px";
-            span.style.textDecorationColor = "rgba(120, 120, 120, 0.45)";
-            span.style.textUnderlineOffset = "2px";
+            span.style.textDecorationColor = "rgba(120, 120, 120, 0.22)";
+            span.style.textUnderlineOffset = "1px";
         }
     }
 
@@ -1150,6 +1257,7 @@ HIGHLIGHT_JS_TEMPLATE = r"""
 
         if (!root) return 0;
 
+        const generalTerms = terms.filter(term => !term.choiceOnly);
         const nodes = [];
 
         const walker = document.createTreeWalker(
@@ -1181,7 +1289,9 @@ HIGHLIGHT_JS_TEMPLATE = r"""
             const lower = text.toLocaleLowerCase();
             const parent = node.parentElement;
             const inChoice = parent && parent.closest && parent.closest(".option, label, li, button, [role='option'], [role='radio'], [role='checkbox']");
-            const usableTerms = inChoice ? terms : terms.filter(term => !term.choiceOnly);
+            const usableTerms = inChoice ? terms : generalTerms;
+
+            if (!usableTerms.length) continue;
 
             let pos = 0;
             let changed = false;
@@ -1246,6 +1356,7 @@ HIGHLIGHT_JS_TEMPLATE = r"""
     }
 
     clean();
+    window.__pyKeyWatcherSignature = SIGNATURE;
 
     if (!PAIRS.length) {
         return {
@@ -1272,11 +1383,16 @@ HIGHLIGHT_JS_TEMPLATE = r"""
 
 
 def build_highlight_js(matches):
+    signature = hashlib.sha1(
+        json.dumps(matches, ensure_ascii=False, sort_keys=True).encode("utf-8")
+    ).hexdigest()
+
     return (
         HIGHLIGHT_JS_TEMPLATE
         .replace("__PAIRS__", json.dumps(matches, ensure_ascii=False))
         .replace("__MAX_HIGHLIGHTS__", str(MAX_HIGHLIGHTS))
         .replace("__MARK_MODE__", MARK_MODE)
+        .replace("__SIGNATURE__", signature)
     )
 
 
