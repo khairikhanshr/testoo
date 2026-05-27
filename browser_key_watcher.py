@@ -1142,8 +1142,8 @@ HIGHLIGHT_JS_TEMPLATE = r"""
             span.style.fontWeight = "inherit";
             span.style.textDecorationLine = "underline";
             span.style.textDecorationStyle = "dotted";
-            span.style.textDecorationThickness = "1px";
-            span.style.textDecorationColor = "rgba(130, 130, 130, 0.38)";
+            span.style.textDecorationThickness = "1.2px";
+            span.style.textDecorationColor = "rgba(100, 100, 100, 0.58)";
             span.style.textUnderlineOffset = "2px";
         } else if (MARK_MODE === "dot") {
             span.style.position = "relative";
@@ -1157,7 +1157,7 @@ HIGHLIGHT_JS_TEMPLATE = r"""
             span.style.letterSpacing = "inherit";
             span.style.opacity = "1";
         } else if (MARK_MODE === "soft") {
-            span.style.background = "rgba(180, 180, 180, 0.15)";
+            span.style.background = "rgba(160, 160, 160, 0.28)";
             span.style.borderRadius = "2px";
             span.style.padding = "0 2px";
             span.style.boxShadow = "none";
@@ -1165,8 +1165,8 @@ HIGHLIGHT_JS_TEMPLATE = r"""
             span.style.background = "transparent";
             span.style.textDecorationLine = "underline";
             span.style.textDecorationStyle = "dotted";
-            span.style.textDecorationThickness = "1px";
-            span.style.textDecorationColor = "rgba(160, 160, 160, 0.22)";
+            span.style.textDecorationThickness = "1.2px";
+            span.style.textDecorationColor = "rgba(130, 130, 130, 0.38)";
             span.style.textUnderlineOffset = "2px";
         }
     }
