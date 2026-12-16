@@ -1,0 +1,1103 @@
+?What is the main consequence of having low quality software modules according to the concept of technical debt?
+-It always leads to complete system failure
++It reduces the time available for developing new features
+-It guarantees faster development in the short term
+-It increases the cost of hiring new developers
+
+?What is a key characteristic of a mature discipline according to the passage?
++It focuses on improving efficiency through standardization
+-It relies entirely on individual craftsmanship
+-It avoids automation to maintain quality
+-It requires only highly skilled individuals
+
+?What is a key challenge in planning the evolution of information systems over time?
+-Business needs are always predictable for long time frames
+-Information systems are always designed for a single use case
++Planning for more than 2 to 3 years is often not useful due to uncertainty
+-Information systems can always be completely redesigned in a short time
+
+?What is a key challenge in fully industrializing software production according to the text?
++The amount of creativity required makes full industrialization difficult
+-There is no demand for industrialized software
+-Software production is already fully industrialized
+-Software engineers lack the necessary skills
+
+?What is a major drawback of using the Big Bang approach when replacing an existing information system?
+-It is the least risky method
+-It is the most cost-effective solution
++It may not meet current business needs due to changes over time
+-It reduces the risk of new bugs appearing
+
+?What is the main advantage of an industrialized approach to software development compared to craftsmanship in terms of technical debt?
+-It focuses only on short-term gains without considering long-term consequences
+-It completely avoids technical debt
++It treats technical debt like financial capital and makes controlled decisions about when to take it on
+-It always prioritizes quality over time-to-market
+
+?What is a common way to evaluate the efficiency of an information system according to the text?
++The percentage of cost used for maintenance
+-The number of users accessing the system
+-The number of features available
+-The speed of data processing
+
+?What is a common reason for the high maintenance costs of information systems according to the text?
++Poor design of information systems
+-High hardware prices
+-Too many users accessing the system
+-Lack of user training
+
+?What type of complexity is the folding of the absorbing paper in an oil filter considered according to the content?
+-Accidental complexity
+-Functional complexity
+-Design complexity
++Intrinsic complexity
+
+?What is the main idea behind the concept of accidental complexity in software development?
++Non-value-adding features that increase complexity without improving functionality
+-Operations that improve performance in handling business-oriented complexity
+-Features that add functional value to business software
+-Features that directly reduce the cost of software development
+
+?What are the two main concepts that support the process of industrialization in software according to the text?
+-Automation and optimization
+-Scalability and flexibility
+-Design and testing
++Modularization and standardization
+
+?What is the main purpose of modularization in the context of industrializing software development?
+-To make the system more difficult to understand
+-To increase the cost of development
++To reduce complexity by breaking problems into smaller parts
+-To limit the use of standardized approaches
+
+?What is the main idea behind the transition from craftsmanship to industrialization according to the text?
+-Artisans always remain the most important part of an industry
+-Training has no impact on skill development
+-Industrialization replaces craftsmanship completely
++Skills become more controlled and repeatable over time
+
+?What is the main benefit of using a locally approved standard for functionality in a software system according to the text?
+-It guarantees international recognition
+-It eliminates the need for testing
+-It reduces the need for documentation
++It provides the same benefits as internationally approved standards within the system
+
+?What is the main reason companies should focus on creating unexpected and delightful features?
+-To ensure the product meets all initial specifications
+-To follow industry standards and norms
+-To make the product more complex
++To create value that customers did not expect
+
+?What is the main reason the design of the vehicle evolved into a bike and then a motorbike according to the content?
+-The customer specifically requested an open roof for wind and rain protection
+-The design was forced to be a bike due to manufacturing limitations
++Stability and feedback showed that the vehicle being uncovered was not an issue
+-The design team preferred the look of a bike over a car
+
+?What is the primary goal of business alignment in an organization?
+-To create more job positions in the company
++To ensure all parts of the organization work toward common goals
+-To increase the number of departments in the company
+-To reduce the budget for all departments
+
+?What is the main purpose of comparing a BPMN schema with the corresponding data stream diagram?
++To check if the IT system supports the business process
+-To count the number of tasks in the process
+-To identify the most expensive tasks in the process
+-To determine the language used in the diagram
+
+?What is a key benefit of grouping software applications and data by functional domains according to the content?
++It ensures software supports the functions it is meant to serve
+-It makes software more expensive to purchase
+-It reduces the need for technical teams to manage software
+-It limits the ability to operate technologies internally
+
+?What is the main difference digital transformation makes to how we operate according to the content?
++It makes the human operator less important in business operations
+-It makes business operations more complex and harder to manage
+-It removes the need for any business planning
+-It increases the use of paper-based systems in business operations
+
+?What is a key risk associated with shadow IT in a company?
+-It is always approved by the company leadership
+-It reduces the need for IT support
++It can lead to loss of critical functions if the user leaves
+-It always improves company efficiency
+
+?What factor determines whether information systems become a single system after a company acquisition?
+-The availability of internet access
+-The number of employees in each company
++The strategy of the companies involved
+-The size of the companies involved
+
+?Why is it important for a business model to accommodate time?
+-Because businesses are static and do not change
+-Because time has no impact on business operations
+-Because time is not important in business decisions
++Because businesses must be able to handle change and evolving rules
+
+?What is the main purpose of using Conway's Law according to the content provided?
++To structure teams in a way that influences the system's design
+-To predict the exact structure of a system based on team size
+-To prevent any collaboration between different parts of a system
+-To ensure teams work independently without any communication
+
+?What is a key challenge when technical debt accumulates over time in information systems?
+-Technical debt has no impact on system performance
++System evolution and functioning can slow down
+-Systems are easier to modify and update
+-Systems become faster and more efficient
+
+?What is a major consequence of constantly changing requirements in software development according to the text?
+-Improved code quality and easier maintenance
+-Faster development cycles with no trade-offs
+-Simpler code structure and fewer bugs
++Increased risk of code complexity and poor documentation
+
+?Why is contract-first API design considered important according to the content?
+-It ensures code architecture is always complex
+-It reduces the need for business alignment architecture
++It allows for stable contracts based on functional knowledge without technical details
+-It focuses only on the implementation of APIs
+
+?What problem arises when a system's components are highly dependent on each other making changes difficult and error-prone?
++Strong coupling
+-Scalability
+-Modular design
+-Low coupling
+
+?What is a common cause of technical debt that happens when people use a familiar technology even if a different one would be more suitable?
+-Lack of training
++Using a well-known technology for all problems
+-Lack of time
+-Laziness
+
+?What determines whether a dependency between modules is considered synchronous or asynchronous?
+-The number of functions in each module
+-Whether the modules are located on the same server
++Whether the module must wait for the other to complete before proceeding
+-The type of programming language used
+
+?What is the main characteristic of intrinsic complexity according to the text?
+-It is the complexity that can be reduced by doing less than the client expects
+-It is the complexity that is always reduced by using Agile methods
+-It can be completely avoided by changing the project scope
++It is the complexity that comes with the functional business domain and cannot be avoided
+
+?What was a major factor that contributed to the failure of the Louvois project according to the content?
+-The project had clear and detailed requirements from the start
+-The project was completed on time and within budget
++There was a lack of functional feature descriptions and no cutting down of the project
+-The project was too small and easy to manage
+
+?What is the main purpose of having a long-term ideal vision for an information system?
+-To replace all current system processes
+-To guarantee immediate practical results
++To help make choices between different directions of the system
+-To ensure the system reaches the perfect state immediately
+
+?What is the main challenge in data management according to the text?
+-Limited data availability
++Organizational responsibilities and decision making
+-Lack of technical tools
+-High cost of data storage
+
+?What was the main idea behind the meta-system described in the chapter?
++To develop a system with a few generic modules that could be customized for different businesses
+-To create a system with many specific modules for different businesses
+-To make a system that contained a lot of specific business information
+-To build a system that could only be used for one specific business
+
+?What are the three main modules that can serve any business needs according to the chapter?
+-Algorithms data and networks
+-Users data and processes
++Data business rules and business processes
+-Data hardware and software
+
+?What is the main reason for implementing business rules server-side instead of client-side?
++To ensure business logic is applied the same way everywhere
+-To make the client faster by avoiding server communication
+-To reduce the amount of code on the server
+-To make the system more secure by hiding logic from the client
+
+?What is the main point of the analogy comparing an Agile team to a person who ignores the vision of the final software?
+-Agile teams should only focus on what is needed for the current sprint
++Understanding the vision helps teams work more effectively even if the ideal system is not yet available
+-The vision of the final software is not important for Agile teams
+-Ignoring the vision helps teams focus better on current tasks
+
+?Why do many business people prefer using Excel spreadsheets even though they have limitations?
+-Because Excel is easier to learn than other software
++Because they have full control and do not depend on the IT department
+-Because Excel is the most powerful software available
+-Because Excel is free to use
+
+?Why is it considered a bad habit to refer to a software application by the name of the technology it uses?
+-It makes the system more secure
+-It prevents the system from being updated
++It couples functional and technical concepts that may evolve separately
+-It makes the system slower
+
+?What principle states that a class or module should have only one business reason to change?
+-Open Closed Principle
++Single Responsibility Principle
+-Liskov Substitution Principle
+-Dependency Inversion Principle
+
+?What is the main benefit of separating interfaces in software design according to the content provided?
+-It increases the complexity of the codebase
++It makes it easier to introduce versions and maintain backward compatibility
+-It limits the number of clients that can use the system
+-It reduces the number of classes in the system
+
+?What is the main purpose of applying SOLID principles when designing an information system?
+-To make the code run faster
++To ensure the system is easy to maintain and extend
+-To make the system more secure
+-To reduce the number of lines of code
+
+?What approach can help reduce coupling in a service that provides functions like indexing and dynamic aggregation?
+-Using a single data source for all operations
++Keeping a local cache and using a subscribe approach
+-Increasing the frequency of data updates
+-Avoiding all data changes
+
+?What does the principle of encapsulation in information systems ensure about data access and modification?
+-Data is always publicly available for all systems to use
++Only the service that owns the data can modify it
+-Data modifications are handled entirely by the client systems
+-Data can be modified by any external system without restrictions
+
+?What is the main reason an information system is important for a company?
+-To create entertainment for employees
+-To improve communication between employees
+-To store employee personal details
++To support business operations and decision making
+
+?What is a key point of the debate between monolith and microservices approaches according to the content?
+-The debate is not important for software architects
++Both approaches have value depending on the situation
+-Microservices are always better than monoliths
+-Monoliths are always better than microservices
+
+?What factor determines whether an author's name on a course should change if the author gets married between editions?
+-The number of copies sold
+-The date the course was published
+-The edition number of the course
++The business rules defined for the system
+
+?What is the most important factor in the approaches discussed in Chapter 7?
+-The use of specific shapes like hexagonal
++The business domain having no dependencies
+-The number of methods available
+-The technical details being the main focus
+
+?What is the main rule about dependencies in onion architecture?
+-Dependencies should be bidirectional between layers
+-Dependencies should go from the inner layers to the outer layers
++Dependencies should go from the outer layers to the inner layers
+-There are no rules about dependencies in onion architecture
+
+?What is the main purpose of using a component diagram in the C4 approach?
+-To show the physical hardware layout of a system
++To represent the structure and interactions of software components
+-To outline the steps of a continuous integration pipeline
+-To describe the life cycle of a software application
+
+?What is a major issue with how many old applications interact with each other?
+-They communicate using the visual interface layer
++They interoperate at the database level
+-They use a single shared codebase
+-They use the application layer to communicate
+
+?What does the container level in the C4 architecture represent?
+-The code implementation details of each component
++The individual services or processes that make up the system
+-The network connections between different parts of the system
+-The overall structure of the system including all components
+
+?What is located at the center of the onion architecture model?
+-Persistence services
+-Presentation layer
++Domain model
+-External interfaces
+
+?What is a key recommendation when considering different software architectures according to the content provided?
+-Prioritize using only one specific architecture
+-Ignore the similarities between different architectures
+-Avoid using clean architecture due to its lack of guidance
++Focus on inversion of dependency and separation of concerns
+
+?What is the main reason for using diagrams according to the C4 method and the CIGREF approach?
+-To show the code structure at every stage
+-To show every detail of the system
+-To make the system look complex
++To help achieve a specific goal
+
+?What is the main purpose of service orientation in IT according to the content provided?
+-To create isolated systems that do not interact with each other
+-To eliminate the need for software development
++To provide reusable and interoperable components in IT systems
+-To replace all traditional software development methods
+
+?What is the main purpose of a webhook in the context of an application's API?
+-To manage user authentication
+-To store data in a database
+-To improve the speed of data retrieval
++To allow external systems to receive event notifications
+
+?What was identified as the most critical and complex part of achieving interoperability according to the content?
+-Middleware solutions
++Semantic and functional interoperability
+-Technical interoperability
+-SOA tools
+
+?What is a key factor in ensuring that one API can replace another API effectively?
+-The API must be developed by the same team
+-The API must have the same name and structure
++The API must produce the same results for the same input parameters
+-The API must have the same number of functions
+
+?What is the main purpose of Enterprise Integration Patterns as described in the content?
+-To replace all software development practices
+-To provide a way to design and build physical Lego bricks
++To define a standard approach for handling software messages
+-To create complex mathematical equations for system design
+
+?What was the main purpose of DCOM in the context of component-based systems?
+-To simplify the development of desktop applications
+-To replace COM entirely with a new programming language
++To provide a way to execute components remotely across a network
+-To create a secure way to run applications inside web browsers
+
+?What is the main purpose of using message-oriented middleware in modern system architectures?
+-To replace all application-level processing
++To ensure reliable transportation of important messages
+-To eliminate the need for any communication between applications
+-To increase the complexity of system design
+
+?What was the main purpose of defining a standard format for French associations in the scenario described?
+-To prevent any changes to the software of the customers
++To ensure that data could be reliably shared and understood between different systems
+-To create a unique way for the company to charge more for services
+-To make the data more visually appealing for users
+
+?What is a key advantage of storing operations rather than states in a database?
++It makes it easier to track data history and handle concurrency
+-It reduces the amount of data stored
+-It eliminates the need for data validation
+-It simplifies the database schema design
+
+?What is the primary responsibility of the project when creating a write-only data referential service?
+-To create complex database schemas
+-To replace records with complex data structures
+-To ensure data is only readable by authorized users
++To create functionally correct and technically independent entity definitions
+
+?What is the main consequence of being able to easily change the persistence implementation in the described architecture?
++It makes it easier to switch between different database implementations
+-It eliminates the need for any form of dependency inversion
+-It increases the complexity of unit testing
+-It requires a full transition to clean or hexagonal architecture
+
+?What is an important consideration when deciding to implement multitenancy in an application?
+-It should be implemented only after the application is fully built
+-It is easier to implement than security features
++It should be implemented as early as possible in the project
+-It is always necessary to implement regardless of the business needs
+
+?What is the main reason for combining data creation and persistence in the same step when building a data referential service?
+-To reduce the number of features in the initial version
++To allow the service to save modifications and deduce states over time
+-To make the application faster during development
+-To avoid the need for future changes to the data schema
+
+?What is the main idea behind allowing some flexibility in data entry while still enforcing important business rules?
+-To make data entry more complex and time-consuming
++To balance practical data entry with essential business constraints
+-To ensure data is always perfectly structured and clean
+-To allow users to modify data labels and notes freely without any restrictions
+
+?What type of database is used for persistence in the described architecture?
+-Graph database
++Document-based NoSQL database
+-Relational database
+-Flat file storage
+
+?Why is the currency representation in the system based on a code from ISO-4217:2015?
+-To make the system more complex and secure
++To allow the system to handle multiple currencies in an international context
+-To make the system faster and more efficient
+-To reduce the number of possible currency options
+
+?What is a key feature of a data referential service that ensures data consistency and traceability?
++Recording every change and allowing full traceability
+-Focusing only on data storage without tracking
+-Allowing unlimited data modifications without tracking
+-Ignoring data changes and focusing only on data retrieval
+
+?What is a key challenge when adding reading capabilities to a data referential service?
++The data structure makes reading more complex
+-Data retrieval is always fast and efficient
+-Data is stored in a simple flat structure
+-Testing the application is the main focus
+
+?What is the main idea behind how data should be handled when a business decides to make an item invisible but recoverable?
+-The system should hide data from all users once it is archived
+-Data should always be permanently deleted when marked as inactive
+-Data should be removed from the system if it is no longer needed
++The system should mimic the business's specific rules for data visibility and recovery
+
+?What is the main purpose of using TestContainers in C# unit tests?
+-To remove the need for testing
+-To replace all unit tests with system tests
+-To make unit tests run faster
++To create real-world testing environments from unit tests
+
+?Why is it important to know the history of data when using API requests to feed data into a system?
++To retrieve only small amounts of incremental data instead of large volumes
+-To avoid using the data referential service altogether
+-To ensure all data is stored in a data lake
+-To increase the number of API calls made to the system
+
+?Why should one use norms and standards when supporting querying of data through an API?
++To ensure compatibility with as many uses as possible
+-To make the API more complex and specialized
+-To limit the number of users who can access the API
+-To avoid using any documentation
+
+?What is the main purpose of adding pagination to a data query system?
+-To limit the number of queries sent to the server
++To retrieve data in smaller chunks for better performance
+-To make the data more secure
+-To increase the size of the dataset
+
+?What is the main purpose of using a condition in the ODP syntax as described in the content?
+-To replace SQL clauses entirely
+-To increase the speed of data processing
++To allow the retrieval of specific data based on certain criteria
+-To simplify the syntax of the ODP language
+
+?What is the main purpose of including roles in the JWT when using the books referential service?
+-To identify the user's email address
++To manage user access based on defined permissions
+-To track user login history
+-To store user preferences
+
+?What type of authorization rule is missing in the current system according to the content?
+-Rules based on user roles only
+-Rules based on system time only
+-Rules based on user location only
++Rules based on attributes other than roles
+
+?What is the recommended approach for handling identifiers in URLs according to the content?
+-Use a randomly generated secret for each course
+-Use a secret identifier provided by the editor
+-Avoid using any identifier in the URL
++Use the ISBN as the exposed identifier in the URL
+
+?What does a 403 Forbidden response indicate when attempting to update a course with a user who has limited permissions?
+-The server is not responding
++The user does not have permission to perform the action
+-The requested resource does not exist
+-The user has the correct permissions to update the course
+
+?What is the primary purpose of adding parameters like the authentication URL and client identifier when setting up OAuth 2.0?
++To enable secure communication with the identity provider
+-To display the URL in a browser
+-To increase the speed of the application
+-To change the application's user interface
+
+?What error is expected when running an API command without proper authentication after restarting the API?
+-400 Bad Request
+-404 Not Found
++401 Unauthorized
+-500 Internal Server Error
+
+?What is a key limitation of the approach described in the content for determining user access to a course?
+-It prevents unauthorized users from accessing any course
+-It uses identifiers instead of plain text for user names
+-It uses complex mathematical formulas to determine access
++It requires users to have the same name in both the IAM and the course referential service
+
+?What is the main problem with the current authorization system for authors according to the content?
+-Authors cannot list courses
+-Authors are not allowed to access any courses
+-Authors can only read their own courses
++Internal identifiers are not secure enough to prevent unauthorized access
+
+?What is a key reason for maintaining a second data referential service even when some data is stored elsewhere?
+-To reduce storage costs by eliminating all data duplication
+-To increase the amount of data stored about the author in the course
+-To ensure all data is stored in one central location for easier access
++To maintain the state of data at the time it was created for potential future business needs
+
+?What should be considered when deciding whether to use a local copy of data from a referential service?
+-The color of the service's logo
+-How many people use the service
++The volatility of the data and the impact of outdated information
+-The speed of the internet connection
+
+?What is the main reason for using a service account when managing a cache in a referential service?
+-To replace user tokens for faster processing
+-To ensure that only authorized employees can access sensitive data
+-To reduce the number of access tokens needed in the system
++To allow the system to handle authorization without user tokens during cache updates
+
+?What is the main advantage of registering a webhook only for authors associated with a course instead of all authors?
++It reduces callback bandwidth usage by limiting the scope of changes monitored
+-It ensures all authors are always monitored
+-It increases the complexity of the code
+-It allows for more frequent updates
+
+?What is the primary purpose of implementing callbacks in the authors referential service?
+-To store data in a local cache
+-To create a new service for handling author data
++To trigger updates in the course referential service when an author changes
+-To define the structure of business entity attributes
+
+?What is a key consideration when designing a service that uses callbacks for event notifications?
+-The use of callbacks is not recommended for event notifications
+-Persistence for callbacks is not necessary for real-world applications
++Callbacks should be stored in a way that prevents loss if the service stops
+-Callbacks should always be stored in memory for faster access
+
+?What is the main benefit of sharing classes between projects in a software development context?
+-To make the code less readable
++To reduce duplication and improve maintainability
+-To increase the complexity of the codebase
+-To limit the use of the code to a single project
+
+?What should determine whether data in the cache is considered fresh enough to use?
+-The size of the cache
++The time since the data was last updated
+-The number of users accessing the data
+-The number of times the data has been accessed
+
+?What is the main focus of Chapter 20 according to the content provided?
+-Data import interfaces
+-Desktop application interfaces
+-Mobile application interfaces
++A standard web single page application
+
+?What is the main purpose of a menu in a graphical user interface as described in the content?
+-To display the user's login information
++To provide access to different sections and operations of the application
+-To show detailed information about a specific entity
+-To allow users to create new entities
+
+?Why was client authentication toggled off for the GUI client in the IAM setup?
+-Because the GUI client was not using OIDC
+-Because the GUI client was not part of the IAM system
+-Because the GUI client needed to be more secure than internal services
++Because GUI applications are more exposed and do not have the same capacity to keep a secret
+
+?Why is a dedicated client called Portal needed when working with applications that run on a browser or mobile devices?
+-To increase the number of users accessing the system
+-To replace the login page entirely with a new design
++To ensure security and provide a unified interface for managing domains
+-To reduce the number of domains managed by the system
+
+?What is the recommended approach for implementing role inheritance in IAM according to the business functional rules?
+-Add conditions every time a role is used
+-Make role inheritance universal across all systems
++Use policies to automatically grant roles based on user attributes
+-Avoid using policies and rely on manual role assignments
+
+?What is the main purpose of defining networks for services in a system?
+-To reduce the number of services in the system
++To determine how services communicate and their roles in the system
+-To increase the complexity of the system
+-To replace authentication with network definitions
+
+?What does it mean when an API uses the identity of the user connected?
+-The API will only return data for other users if they are logged in
++The API will use the user's permissions to determine what data is accessible
+-The API will not check any permissions and return all data
+-The API will always return data for a specific user regardless of permissions
+
+?What is the main benefit of using service names in Docker Compose for network communication?
+-It allows containers to use IP addresses directly
+-It ensures containers can only communicate with the host machine
+-It allows containers to automatically adjust their base URLs
++It enables containers to communicate using service names regardless of their location in the network
+
+?What is the primary criterion for achieving good design qualities in software systems according to the content?
++Functional decomposition
+-Implementing an IAM and authorization system
+-Using a specific technology like Blazor
+-Having a backend with two frontends
+
+?What is one key benefit of applying modular decomposition to the frontend part of applications according to the content?
++It allows for better organization and separation of frontend components
+-It ensures all frontend code is written in one single file
+-It reduces the need for any form of testing
+-It eliminates the need for APIs
+
+?Why is creating dedicated interfaces important according to the content?
++To ensure separation of responsibilities and customize user experiences
+-To make the code look more complex
+-To make the application run faster
+-To reduce the number of lines of code
+
+?What is a key benefit of having separate life cycles for different parts of a GUI in large frontends?
++It improves collaboration and separation of responsibilities
+-It increases the number of bugs
+-It reduces the need for testing
+-It makes the code shorter
+
+?What is a key consequence of using a state management approach where every modification to a resource is sent to the server immediately?
+-The interface becomes completely synchronous
+-The system only allows saving after a set time period
+-The user must click a Save button after every change
++Each user interaction triggers an immediate server update
+
+?What is the main purpose of adding an indirection level for an HTTP client in a test scenario?
++To make the test independent of external systems
+-To reduce the number of test cases
+-To make the code harder to read
+-To increase the complexity of the code
+
+?What is a key advantage of the Blazor platform according to the passage?
+-It is the only platform that supports hybridization between WebAssembly and Blazor Server
+-It is the fastest platform for web development
+-It guarantees widespread adoption in the future
++It is based on standard and open source code
+
+?What is the main reason the directors want to be the only ones authorized to perform the operation during the day?
++Because the operation can have unexpected effects when data is replaced
+-To prevent unauthorized access to the Excel file
+-To ensure the operation runs faster during the day
+-To allow the service account to run the operation at night
+
+?What is the main purpose of decoupling functional processes from technical implementation in business process modeling?
+-To make the process flow dependent on specific technical details
+-To limit the number of possible task realization methods
+-To ensure all tasks are completed using the same method
++To allow flexibility in how tasks are performed without affecting the process flow
+
+?What is the main benefit of using a message queue instead of an HTTP pipeline for delivering decisions?
+-It reduces the need for custom code
+-It makes the system faster than HTTP
+-It eliminates the need for a middle office
++It ensures messages are delivered even if the receiver is not available
+
+?What is the main purpose of adding an externally exposed clone of the EDM server according to the content?
+-To replace the middle office service authorization system
++To add a second layer of security by controlling document exposure
+-To reduce the number of existing groups used for authorization
+-To allow external access to all documents without restrictions
+
+?What is an important consideration when replacing old counter-based business identifiers with new ones?
+-Focus only on technical efficiency and ignore user preferences
+-Replace all old identifiers immediately without any explanation
+-Always use a complex and unrecognizable identifier like a GUID
++Explain the technical cost of maintaining sequence numbers without gaps
+
+?What is a key benefit of using GUIs in business process execution?
+-They are only used for sending emails and messages
+-They make all tasks fully automatic without any human input
++They enable efficient transitions between human and automated actions
+-They reduce the need for human involvement in all tasks
+
+?What is the main reason for waiting in a process flow even when there is no human interaction?
+-To reduce the number of tasks
+-To allow the system to restart
+-To increase processing speed
++To synchronize tasks from different lanes
+
+?What is a key consideration when choosing an external tool to implement a business process?
+-Always use a BPMN engine regardless of complexity
++Evaluate whether a lighter alternative may be sufficient
+-Select the most complex tool available to ensure full functionality
+-Avoid using any external tools to keep processes simple
+
+?What is the primary purpose of a middle office in business process integration?
+-To replace all manual tasks with machine learning algorithms
+-To route messages based on predefined business rules
+-To automate all business decisions without human involvement
++To interrupt a process for human review and approval before continuing
+
+?What principle should be prioritized when modifying data content during the life cycle of an application to ensure smooth operation with older versions?
+-Forward compatibility
+-Data encryption
+-Data compression
++Backward compatibility
+
+?What is the main advantage of handling schema changes in a schemaless system according to the content provided?
+-It requires more complex commands to modify data
+-It increases the need for using O/RM tools
++It avoids the complexity of translating structured data into tabular formats
+-It makes data management more rigid and less flexible
+
+?What is the main benefit of implementing full state management in an application according to the content provided?
+-It increases the complexity of the application
+-It reduces the number of buttons on the user interface
+-It eliminates the need for a save button
++It allows users to revert changes without needing to remember previous values
+
+?What is a key reason for adding attributes to business entity models during system development?
+-To limit the types of data the system can handle
+-To make the system more complex and detailed
+-To reduce the number of models used in the system
++To improve adaptability and accuracy of the system models
+
+?What is the main issue with changing a business process in a system that has a hardcoded workflow?
+-It simplifies the user experience
++It may break existing code and operations
+-It reduces the need for API calls
+-It always improves system performance
+
+?What is the main advantage of using NoSQL databases like MongoDB when adding new fields to existing data structures?
+-The database must be restructured every time a new field is added
+-New fields must be added through a separate database migration process
+-The code must be completely rewritten to include the new fields
++No modifications to existing code are needed when adding new fields
+
+?What is the correct approach for handling country links that are no longer relevant in the system?
+-Delete the link permanently from the system
++Deactivate the link in a way that clients can recognize its inactive status
+-Change the link to point to a different country
+-Reactivate the link when needed
+
+?What is the primary purpose of adjusting IAM and business rules when applying modifications to a system?
++To ensure secure and controlled access to system resources
+-To reduce the complexity of the system
+-To increase the number of users in the system
+-To speed up system performance
+
+?What is the main goal of domain-driven design according to the content provided?
+-To create a universal model that works for all types of systems
++To design software that reflects the actual business logic and rules
+-To reduce the number of actors in the system
+-To simplify business rules into basic software functions
+
+?What is the primary purpose of defining bounded contexts in domain-driven design?
+-To increase the number of classes in a system
++To define clear boundaries for different parts of a system
+-To reduce the complexity of the codebase
+-To create a single unified model for the entire system
+
+?What is the primary purpose of using semantics when analyzing a problem from a functional point of view?
+-To replace all technical terms with simpler words
++To analyze the meaning and behavior of elements without technical constraints
+-To define entity formats that are technically coupled
+-To ensure technical implementation is done first
+
+?What is the main advantage of a well-designed entity schema when business rules change?
+-The system must be redeployed every time a business rule changes
+-The schema must be completely redesigned whenever business rules change
++Business rules can be updated without altering the entity schema structure
+-Changes to business rules require complex migration routines and data reorganization
+
+?What is an important consideration when designing storage for an entity in domain-driven design?
+-Only store the last known state of the entity
++Persist all states of the entity over time
+-Focus only on metadata and not on the entity itself
+-Ignore time and focus only on current data attributes
+
+?What is the main purpose of semantics in the context of software development according to the content provided?
++To connect the meaning of words in IT applications to real-world concepts
+-To replace all text in software with numbers
+-To make software run faster
+-To make software more visually appealing
+
+?What happens when an entity reaches a certain state that makes it impossible to return to a previous state?
+-The data is always kept in the main database
+-The business rules are ignored completely
+-The business rules are updated to reflect the new state
++The state overrides the business rules
+
+?What is the main benefit of delaying technical implementation when solving a problem?
+-It reduces the amount of code needed
++It ensures the solution is aligned with business needs before it is coded
+-It makes the code easier to read
+-It makes the code run faster
+
+?What is a key difference between tabular and NoSQL data storage?
+-Tabular uses key-value pairs and NoSQL uses rows and columns
+-Tabular data is stored in a flat format and NoSQL uses a hierarchical structure
++Tabular data is organized in rows and columns and NoSQL uses different models
+-Tabular is best for unstructured data and NoSQL is best for structured data
+
+?What is the main purpose of using delta commands in master data management?
+-To store the final state of data with a date
+-To simplify the process of data deletion
++To avoid the complexity of locks and transactions
+-To increase the number of data entries in the database
+
+?What is a key consideration when allowing modifications to the life cycle of an entity?
+-It is never allowed in any system
+-It should always be allowed without restrictions
++It should be done only when there is a clear need and strict authorization
+-It is only allowed in database systems
+
+?What is a key benefit of using standardized approaches like OData for pagination in API design?
+-It increases the complexity of API development
++It allows developers to avoid repeating common functions like pagination
+-It makes it harder for developers to understand how to retrieve data
+-It limits the ability of clients to request specific data
+
+?What is a common but discouraged approach to keeping data in sync with a system?
+-Avoiding any data synchronization
+-Using an API to directly access data
+-Creating a new data system from scratch
++Relying on ETL tools for synchronization
+
+?What is a common challenge when merging two organizations that each have their own data referential systems?
+-Data integration is always simple and straightforward
+-All applications are directly connected to the highest-level data system
+-Data systems are always perfectly aligned from the start
++Applications may clone data from primary systems leading to duplication
+
+?What is a key factor that influences the development and use of metadata in information systems?
+-The number of documents in a system
+-The use of quick and dirty programming techniques
+-The availability of specific software tools
++The decision to adopt a professional and long-term approach to software development
+
+?What is required for two sides to share information according to the content?
++Write authorizations and an external identifier
+-A mutual agreement on data formats
+-A central database
+-A shared password
+
+?What is the most important aspect to consider when designing an industrial-grade long-term evolving information system using low-code tools?
+-Creating smart endpoints with low-code tools
+-High technical coupling to the platform
++Business IT alignment
+-Rapid prototyping of entity definitions
+
+?What is the main reason for using middleware in important data streams according to the content?
+-To make the system more complex
+-To keep the pipes dumb and prevent overuse of the distributed broker
++To prevent functional loss due to technical incidents
+-To replace the need for choreography-based systems
+
+?What is the main advantage of using a functional approach in solving software problems according to the text?
+-It guarantees the lowest possible cost for implementation
+-It ensures the system is always available without any failures
+-It reduces the need for technical solutions like Apache Kafka
++It provides a complete understanding of the problem and includes failure in the design process
+
+?What is the main purpose of Business Activity Monitoring (BAM) in business processes?
+-To automatically execute business processes without human involvement
+-To replace all manual tasks in business processes
+-To design new business processes from scratch
++To extract statistics and gain insights into business process activities
+
+?What does BPMN allow regarding the representation of activities in a business process?
+-An activity cannot be decorated with icons to show how it is operated
+-An activity can only be a single task and cannot include other activities
+-An activity must always be represented in the most detailed form
++An activity can be a task or a sub-process made of several activities
+
+?What is a key benefit of using BAM in large organizations with complex processes?
+-It reduces the number of roles involved in a process
+-It simplifies the process by removing all steps
+-It ensures all managers have the same level of authority
++It helps find bottlenecks and reasons for process degradation
+
+?What is the main purpose of the BPMN 2.0 standard?
+-To eliminate the need for process documentation
++To create a universal visual language for business processes
+-To increase the complexity of process models
+-To replace all software development tools
+
+?What is the main purpose of Gemba in the Lean method?
++To understand the actual work being done in an organization
+-To create processes based on assumptions made by leaders
+-To reduce the number of processes in an organization
+-To replace workers with automated systems
+
+?What is the primary purpose of externalizing business rules in a system?
++To allow rules to be modified without changing the core system code
+-To reduce the number of users who can access the system
+-To make the system run faster
+-To increase the complexity of the system
+
+?What is a major drawback of externalizing business rules in a BRMS according to the content?
+-It reduces the ability to share rules across applications
+-It makes the rules more difficult to understand
++It can significantly slow down rule execution
+-It increases the cost of implementation
+
+?What is the main purpose of externalizing business rules in a business process?
+-To make the process more complex
+-To make the process run faster
+-To reduce the number of gateways in a process
++To separate decision logic from process flow
+
+?What is a key factor in choosing a BRMS like Drools for cost efficiency?
+-The number of available software applications
++The complexity of the IT landscape
+-The popularity of the programming language used
+-The number of competitors in the market
+
+?Why is it not efficient to have multiple rule-execution engines in different services when rules are shared?
+-Because the rules change too often to be cached
+-Because the BRMS server is too slow to handle multiple requests
+-Because the engines are too small to handle complex rules
++Because it requires keeping many engines in sync with the BRMS
+
+?What is the primary function of the core engine in Drools?
+-To create and manipulate rules using a web editor
+-To host and manage open source projects related to business rules
++To calculate rules and infer results from a data context
+-To provide a native integration with all programming languages
+
+?What is a key benefit of using DMN for externalizing business rules?
+-It eliminates the need for any technical expertise
+-It reduces the need for documentation
+-It automatically writes code for all business rules
++It allows for a graphical representation of decision processes
+
+?What is the main benefit of thinking in terms of three generic functional responsibilities even if they cannot be fully achieved in practice?
++It helps in achieving a complex goal of easily modifying functional rules without major impact
+-It simplifies the use of n-tier architecture
+-It ensures perfect decoupling of systems in practice
+-It guarantees the use of a unique software application
+
+?What is the main purpose of externalizing authorization in an information system?
+-To increase hardware requirements
+-To eliminate the need for a hardware layer
+-To reduce system complexity
++To provide a more complete and flexible access control system
+
+?What is a key principle for handling authorizations in an application according to the content?
+-Give IT departments full control over all data and applications
++Base authorizations on identity and externalize them
+-Avoid using identity for authorization decisions
+-Allow IT departments to act as functional administrators of applications
+
+?What is the main benefit of using a hierarchy in authorization management?
+-It reduces the number of roles needed
++It allows higher roles to inherit permissions from lower roles
+-It makes the syntax easier to read
+-It eliminates the need for documentation
+
+?What is a major problem caused by multiple implementations of identification in existing information systems?
+-Reduced password complexity
+-Improved user experience
++Increased security risks
+-Simplified access management
+
+?What is the purpose of setting access to forbidden by default in a security system?
+-To ensure maximum system availability
+-To simplify the user experience
++To prevent unauthorized access to data
+-To increase system performance
+
+?What is a key challenge when handling authorization rules as described in the content?
+-The rules are easy to write and understand for everyone
++Writing the rules takes time and requires expertise
+-The rules are always applied automatically without any need for review
+-The rules are always simple and straightforward
+
+?What is the main benefit of isolating a legacy application into a silo during the externalization of authorization?
+-It prevents the use of modern authentication methods
+-It makes the legacy application more difficult to maintain
++It allows the legacy application to be more easily discarded in the future
+-It increases the complexity of the system
+
+?What is the main challenge with implementing a generic Master Data Management (MDM) system according to the content?
+-MDM is too expensive to implement
+-MDM is not useful for data referential services
++Generic MDM dynamically adjusting to every entity is out of scope
+-MDM is not applicable to all business domains
+
+?What is the most important step when creating or working on an IT service according to the content?
+-Creating a detailed budget
++Understanding the business goals
+-Hiring a team of developers
+-Creating a map of the information system
+
+?What is a key challenge when aligning functions with software in information system development?
+-Avoiding any form of interdependence between system components
++Managing the interdependence between functions and software
+-Maintaining perfect one to one alignment between functions and software
+-Ensuring all functions are perfectly matched to software modules
+
+?Why is it considered a good idea to store the full name of an author in a course list even if it leads to duplicated data?
++It makes it easier to find other information about the author in a different workbook
+-It makes it easier to pay royalties to the correct account
+-It reduces the number of records in the course list
+-It ensures that the data remains consistent if the author changes their name
+
+?Why is the documents management function considered for both internal and external use in the scenario described?
++Because it requires authentication for external users
+-Because it is used only for internal documents
+-Because it is not related to user authentication
+-Because it is used only for external documents
+
+?Why were status codes made a parameter of the data referential service?
+-Because they are complex values that require frequent updates
++Because they are stable and do not change over time
+-Because they are not used in the application
+-Because they are only used for internal logging
+
+?What is the main purpose of automating the data migration tool during the implementation of data referential services?
+-To delay the implementation of the new system
+-To prevent any changes to the existing processes
+-To replace the new system with the old system
++To allow testing and validation while the old system remains in use
+
+?What is the purpose of refining a macro-process into a micro-process?
+-To break the process into larger and less specific steps
+-To make the process more abstract and less detailed
+-To remove all details and simplify the process
++To provide a clear set of tasks that can be performed with minimal knowledge
+
+?What is the main difference between an enumeration and an object in the context of data types?
+-An enumeration is a type of object and they are the same thing
++An enumeration is a set of named values and an object is a collection of properties
+-An enumeration is used for calculations and an object is used for storing data
+-An enumeration is a list of numbers and an object is a single value
+
+?What is the main purpose of plugging standard external modules into a system?
+-To avoid using any external dependencies
+-To reduce the need for coding business rules
+-To replace all internal code with external code
++To use pre-built components for common features and focus on unique system behavior
+
+?What should you consider when choosing a version for external modules in a production environment?
+-Ignore versioning and always use the default
++Validate a major version and follow patches
+-Use the latest version without checking for stability
+-Stick to a moving tag like 'latest' for automatic updates
+
+?What is the main benefit of using software-multitenant architecture in Apache Keycloak?
+-It increases the cost of licensing for the application
+-It allows multiple instances of the application to run on different servers
+-It makes it harder to manage user directories
++It reduces the need for separate server installations and resources
+
+?What is the primary purpose of externalizing Identification and Authorization Management (IAM) in an information system?
+-To replace all system components with external services
++To reduce system complexity by removing user management from individual applications
+-To eliminate the need for user authentication
+-To increase the number of user accounts in the system
+
+?What is the main purpose of using API calls when explaining the CMIS standard?
+-To avoid using any technical terms
++To make the standard easier to understand through examples
+-To reduce the number of operations in the standard
+-To replace written explanations completely
+
+?What is required for Alfresco to function properly?
+-A single server configuration
++PostgreSQL database ActiveMQ MOM proxy and SOLR index engine
+-A standalone application
+-A web browser only
+
+?What is the main purpose of using an idempotent operation when sending binary content with a document in an EDM system?
+-To reduce the size of the binary content being sent
++To ensure that repeated operations do not cause unintended side effects
+-To simplify the file identifier copying process
+-To increase the speed of data transfer
+
+?What feature in Keycloak allows a user to act as another user for testing authorization features?
++Impersonate
+-Login as another user
+-User access control
+-Switch user account

@@ -1,0 +1,1637 @@
+?What does HTML stand for?
+-Hyperlink and Text Markup Language
+-High-level Text Machine Language
+-Home Tool Markup Language
++HyperText Markup Language
+
+?Which HTML tag defines the main heading?
+-&lt;head&gt;
+-&lt;header&gt;
+-&lt;heading&gt;
++&lt;h1&gt;
+
+?Which HTML tag is used to create a paragraph?
+-&lt;para&gt;
++&lt;p&gt;
+-&lt;pg&gt;
+-&lt;text&gt;
+
+?Which HTML tag creates a hyperlink?
+-&lt;link&gt;
++&lt;a&gt;
+-&lt;href&gt;
+-&lt;url&gt;
+
+?Which HTML tag is used to display an image?
+-&lt;pic&gt;
+-&lt;src&gt;
++&lt;img&gt;
+-&lt;photo&gt;
+
+?Which part of an HTML document contains the visible page content?
+-The &lt;head&gt; element
++The &lt;body&gt; element
+-The &lt;meta&gt; element
+-The &lt;!DOCTYPE&gt; declaration
+
+?Which tag defines the title displayed in the browser tab?
++&lt;title&gt;
+-&lt;h1&gt;
+-&lt;header&gt;
+-&lt;meta&gt;
+
+?Which HTML element creates an unordered list?
+-&lt;ol&gt;
+-&lt;li&gt;
+-&lt;list&gt;
++&lt;ul&gt;
+
+?What is the purpose of the &lt;!DOCTYPE html&gt; declaration?
+-It links an external stylesheet to the document
+-It declares the character encoding of the document
+-It creates the root element that contains all other elements
++It tells the browser the document is HTML5, so it renders in standards mode
+
+?Which HTML attribute specifies the destination of a hyperlink?
+-src
++href
+-link
+-rel
+
+?Which HTML code correctly creates a clickable link to example.com?
+-&lt;a src="https://example.com"&gt;Example&lt;/a&gt;
+-&lt;link href="https://example.com"&gt;Example&lt;/link&gt;
+-&lt;a url="https://example.com"&gt;Example&lt;/a&gt;
++&lt;a href="https://example.com"&gt;Example&lt;/a&gt;
+
+?What is the purpose of the alt attribute in an image element?
+-It specifies the path (URL) of the image file
+-It sets the alignment of the image on the page
+-It defines the width and height of the image
++It provides alternative text if the image cannot be shown and for screen readers
+
+?Which HTML element is used to define a table row?
+-&lt;td&gt;
+-&lt;th&gt;
++&lt;tr&gt;
+-&lt;row&gt;
+
+?What is the correct nesting of basic HTML document elements?
+-&lt;html&gt;&lt;body&gt;&lt;head&gt;&lt;title&gt;...&lt;/title&gt;&lt;/head&gt;...&lt;/body&gt;&lt;/html&gt;
+-&lt;head&gt;&lt;html&gt;&lt;title&gt;...&lt;/title&gt;&lt;body&gt;...&lt;/body&gt;&lt;/html&gt;&lt;/head&gt;
++&lt;html&gt;&lt;head&gt;&lt;title&gt;...&lt;/title&gt;&lt;/head&gt;&lt;body&gt;...&lt;/body&gt;&lt;/html&gt;
+-&lt;html&gt;&lt;title&gt;...&lt;/title&gt;&lt;body&gt;&lt;head&gt;...&lt;/head&gt;&lt;/body&gt;&lt;/html&gt;
+
+?What is the main difference between &lt;ol&gt; and &lt;ul&gt;?
+-&lt;ol&gt; creates a bulleted list; &lt;ul&gt; creates a numbered list
++&lt;ol&gt; creates a numbered (ordered) list; &lt;ul&gt; creates a bulleted (unordered) list
+-&lt;ol&gt; items are written with &lt;li&gt;; &lt;ul&gt; items are written with &lt;ui&gt;
+-&lt;ol&gt; is a block-level element; &lt;ul&gt; is an inline element
+
+?Which HTML element represents the main content of a document?
+-&lt;section&gt;
++&lt;main&gt;
+-&lt;aside&gt;
+-&lt;footer&gt;
+
+?What will the browser display for the HTML code &lt;h2&gt;Hello&lt;/h2&gt;&lt;p&gt;World&lt;/p&gt;?
+-'Hello World' on a single line as plain text
+-'World' as a heading, with 'Hello' as a paragraph below it
+-The code itself, with the tags shown as text
++'Hello' as a level-2 heading, with 'World' as a paragraph below it
+
+?Which statement correctly describes the relationship between HTML and a web browser?
++The browser reads (parses) the HTML markup and renders it as a web page
+-HTML must be compiled into machine code before a browser can open it
+-The browser sends the HTML to the server, which draws the page for it
+-Each HTML page works only in the browser it was written for
+
+?Consider the HTML code &lt;a href="page2.html"&gt;&lt;img src="logo.png" alt="Logo"&gt;&lt;/a&gt;. What does it create?
+-A text link reading 'Logo' that opens logo.png
+-An image with the caption page2.html shown below it
++The image logo.png as a clickable link to page2.html
+-An empty link to page2.html followed by a separate, non-clickable image
+
+?Which HTML structure correctly represents a table with one header row and one data row?
+-&lt;table&gt;&lt;th&gt;&lt;tr&gt;Name&lt;/tr&gt;&lt;/th&gt;&lt;td&gt;&lt;tr&gt;Ann&lt;/tr&gt;&lt;/td&gt;&lt;/table&gt;
+-&lt;table&gt;&lt;row&gt;&lt;th&gt;Name&lt;/th&gt;&lt;/row&gt;&lt;row&gt;&lt;td&gt;Ann&lt;/td&gt;&lt;/row&gt;&lt;/table&gt;
+-&lt;table&gt;&lt;tr&gt;&lt;th&gt;Name&lt;/th&gt;&lt;td&gt;Ann&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
++&lt;table&gt;&lt;tr&gt;&lt;th&gt;Name&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Ann&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+
+?What does CSS stand for?
+-Creative Style Sheets
+-Computer Style Sheets
++Cascading Style Sheets
+-Colorful Style Sheets
+
+?Which CSS property changes the text color of an element?
+-text-color
++color
+-font-color
+-background-color
+
+?Which HTML element is used to include internal CSS rules?
+-&lt;css&gt;
++&lt;style&gt;
+-&lt;link&gt;
+-&lt;script&gt;
+
+?Which CSS property controls the font size?
+-text-size
+-font-style
+-font-weight
++font-size
+
+?Which symbol is used to select an element by its ID in CSS?
++# (hash)
+-. (dot)
+-* (asterisk)
+-@ (at sign)
+
+?Which CSS rule correctly selects all HTML elements with the class "menu"?
+-#menu { color: red; }
+-menu { color: red; }
+-@menu { color: red; }
++.menu { color: red; }
+
+?What will be the background color of a paragraph with the CSS rule p { background-color: yellow; }?
+-White
+-Transparent
++Yellow
+-Only the text turns yellow; the background stays unchanged
+
+?Which CSS property adds space between an element's content and its border?
+-margin
+-gap
++padding
+-border-spacing
+
+?What does the CSS declaration text-align: center; do?
+-It vertically centers the text inside the element
+-It centers the text both horizontally and vertically
++It horizontally centers the text inside the element
+-It centers the block element itself within its parent
+
+?Which CSS declaration makes text bold?
+-font-style: bold;
+-text-weight: bold;
+-text-decoration: bold;
++font-weight: bold;
+
+?What is the correct way to link an external CSS file named style.css?
+-&lt;style src="style.css"&gt;&lt;/style&gt;
++&lt;link rel="stylesheet" href="style.css"&gt;
+-&lt;script href="style.css"&gt;&lt;/script&gt;
+-&lt;css file="style.css"&gt;
+
+?Which CSS selector targets all paragraph elements inside a div element?
+-div + p
+-p div
++div p
+-div.p
+
+?What is the purpose of the CSS margin property?
+-To create space between an element's content and its border
++To create space outside an element's border, separating it from other elements
+-To set the thickness of an element's border
+-To set the width of an element's content area
+
+?What does the CSS rule p:hover { color: red; } do?
++It makes paragraph text red while the mouse pointer is over it
+-It makes all paragraph text permanently red
+-It makes paragraph text red after the paragraph is clicked
+-It gives paragraphs a red background while hovered
+
+?Which CSS property is used to set the thickness, style, and color of a border in one declaration?
+-border-style
+-border-width
++border
+-border-color
+
+?Given the CSS rules p { color: blue; } and .note { color: red; }, what color will the text be in &lt;p class="note"&gt;Hello&lt;/p&gt;?
+-Blue
+-Purple (a mix of both colors)
+-Black (the browser default)
++Red
+
+?An element has width: 200px; padding: 20px; border: 5px solid black; and box-sizing: content-box;. What is its total outer width, excluding margins?
+-200px
+-225px
++250px
+-240px
+
+?Given the CSS rules #title { color: green; } and .heading { color: blue; }, what color will &lt;h1 id="title" class="heading"&gt;Welcome&lt;/h1&gt; have?
++Green
+-Blue
+-Black (the browser default)
+-Teal (a mix of both colors)
+
+?Consider the CSS rules p { color: blue; } and p { color: red; } in the same stylesheet. Both declarations have equal importance and specificity. What will be the text color?
++Red
+-Blue
+-Purple (a mix of both colors)
+-Black (the conflicting rules cancel out)
+
+?An element has width: 300px; padding: 20px; border: 5px solid black; and box-sizing: border-box;. What is its total outer width, excluding margins?
+-350px
+-340px
++300px
+-250px
+
+?Which CSS property enables Flexbox layout?
+-position: flex;
++display: flex;
+-layout: flex;
+-flex-direction: row;
+
+?Which CSS property enables Grid layout?
+-position: grid;
+-layout: grid;
++display: grid;
+-float: grid;
+
+?What is the main purpose of responsive web design?
+-To make pages load faster on slow internet connections
+-To make pages react instantly to mouse clicks
+-To make pages look identical, pixel for pixel, on every device
++To make pages adapt their layout to different screen sizes and devices
+
+?Which CSS property controls the direction of items in a flex container?
+-flex-wrap
+-justify-content
++flex-direction
+-align-items
+
+?Which CSS feature applies styles based on conditions such as viewport width?
++Media queries (@media)
+-Pseudo-classes such as :hover
+-CSS custom properties (variables)
+-The @font-face rule
+
+?What does justify-content: center; do in a flex container with flex-direction: row?
+-It centers the items vertically along the cross axis
++It centers the items horizontally along the main axis
+-It stretches the items to fill the container's width
+-It centers the text inside each flex item
+
+?Which CSS property aligns flex items along the cross axis?
+-justify-content
++align-items
+-flex-wrap
+-text-align
+
+?What does flex-wrap: wrap; allow flex items to do?
+-Shrink so they always stay on a single line
+-Wrap the text inside each item onto new lines
++Move onto multiple lines when they do not fit on one line
+-Overlap each other when the container is too narrow
+
+?Which CSS declaration creates three equal-width Grid columns?
+-grid-template-rows: repeat(3, 1fr);
+-grid-template-columns: 3fr;
++grid-template-columns: repeat(3, 1fr);
+-grid-columns: 3;
+
+?What is the purpose of the gap property in CSS Flexbox and Grid?
+-It sets the space between the container's border and its content
++It sets the spacing between rows and columns of items
+-It sets the space outside the container
+-It sets the border width around each item
+
+?What does the following media query target: @media (max-width: 600px)?
+-Viewports that are wider than 600px
++Viewports that are 600px wide or narrower
+-Only viewports that are exactly 600px wide
+-Viewports that are 600px tall or shorter
+
+?What is the effect of flex-direction: column;?
+-Items are placed side by side in a horizontal row
+-Items are arranged into a grid of equal columns
+-Items are placed horizontally in reverse order
++Items are stacked vertically, with the main axis running top to bottom
+
+?Which CSS property defines the columns of a Grid container?
+-grid-template-rows
+-grid-column
+-column-count
++grid-template-columns
+
+?What does the CSS unit fr represent in Grid layout?
++A fraction of the available free space in the grid container
+-A size relative to the element's font size
+-One percent of the viewport width
+-The number of columns an item spans
+
+?Which viewport meta tag is commonly used for responsive layouts on mobile devices?
+-&lt;meta name="responsive" content="width=device-width"&gt;
++&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+-&lt;meta charset="viewport"&gt;
+-&lt;meta http-equiv="viewport" content="mobile"&gt;
+
+?A Grid container has width: 900px; grid-template-columns: 1fr 2fr; and no gap or padding. What are the widths of its two columns?
++300px and 600px
+-450px and 450px
+-600px and 300px
+-100px and 200px
+
+?A flex container has display: flex; flex-direction: column; justify-content: center; and a fixed height larger than its content. What happens to its items along the main axis?
+-They are centered horizontally in the container
++They are packed together and centered vertically in the container
+-They stretch to fill the container's full height
+-They stay at the top of the container
+
+?Consider the CSS rules .container { display: grid; grid-template-columns: repeat(4, 1fr); } @media (max-width: 600px) { .container { grid-template-columns: repeat(2, 1fr); } }. How many columns will the container have at a viewport width of 500px?
++2 columns
+-4 columns
+-6 columns
+-1 column
+
+?A Grid container has grid-template-columns: 200px 1fr; width: 800px; and column-gap: 20px; with no padding. Assuming sufficient space and no other sizing constraints, what is the width of the second column?
++580px
+-600px
+-560px
+-400px
+
+?A flex container has width: 600px; display: flex; and three children. Each child has flex: 1; min-width: 0; and no margins, padding, or borders. The container has gap: 30px;. What is the width of each child?
+-200px
+-170px
++180px
+-190px
+
+?What is Bootstrap primarily used for in web development?
+-Managing databases on the web server
+-Compiling JavaScript code into machine code
++Quickly building responsive, mobile-first sites with ready-made CSS and JS components
+-Hosting websites and registering domain names
+
+?How many columns are used in the standard Bootstrap grid system?
++12
+-10
+-16
+-24
+
+?Which Bootstrap class creates a primary styled button?
+-.button-primary
+-.btn-main
+-.primary-btn
++.btn-primary
+
+?Which Bootstrap class creates a responsive fixed-width container?
+-.container-fluid
++.container
+-.row
+-.wrapper
+
+?Which Bootstrap class is used to create a grid row?
+-.col
+-.container
++.row
+-.grid-row
+
+?What does the Bootstrap class .container-fluid do?
++It creates a full-width container (100% width) at every breakpoint
+-It creates a fixed-width container whose max-width changes at breakpoints
+-It makes the text inside the container scale with the screen size
+-It removes the gutters between the columns inside it
+
+?What does the Bootstrap class .col-md-6 specify?
++The element spans 6 of 12 columns (half the row) from md screens up
+-The element spans 6 of 12 columns only on screens smaller than md
+-The row is divided into 6 equal columns on medium screens
+-The element gets a medium-sized margin of 6 units
+
+?Which Bootstrap class creates a green success alert?
+-.alert-green
++.alert-success
+-.alert-primary
+-.alert-ok
+
+?What is the purpose of the Bootstrap .card component?
+-To create a pop-up dialog window on top of the page
++To group related content in a bordered box with optional header, body, and footer
+-To display a horizontal navigation bar
+-To securely collect payment card details
+
+?Which Bootstrap class adds a margin on the top of an element?
+-.pt-3
+-.mb-3
+-.ms-3
++.mt-3
+
+?What does the Bootstrap class .text-center do?
++It horizontally centers the text inside the element
+-It vertically centers the element within its parent
+-It centers the block element itself using auto margins
+-It makes the text larger and bold
+
+?Which Bootstrap classes create two equal-width columns on medium screens and larger?
++A .row containing two .col-md-6 elements
+-A .row containing two .col-md-12 elements
+-A .row containing two .col-lg-6 elements
+-A .row containing .col-md-4 and .col-md-8 elements
+
+?Which Bootstrap class applies padding on all sides of an element?
++.p-3
+-.px-3
+-.pt-3
+-.m-3
+
+?What is the purpose of the Bootstrap .img-fluid class?
+-It adds rounded corners to the image
++It makes an image scale down with its parent (max-width: 100%; height: auto)
+-It stretches the image to fill the whole viewport
+-It adds a border and padding around the image
+
+?What does the Bootstrap class .d-none do?
+-It makes the element invisible but keeps its space
+-It removes the element's default margins and padding
+-It disables mouse clicks on the element
++It hides the element (display: none)
+
+?A Bootstrap row contains three elements, each with class="col-md-4". How will they normally appear at medium screen widths and above, assuming enough available space?
++Side by side in one row, each taking one third of the width
+-Stacked vertically, each taking the full width
+-Side by side, each taking 4% of the row width
+-Two on the first line, with the third wrapping below
+
+?Consider the Bootstrap code: &lt;div class="row"&gt;&lt;div class="col-md-8"&gt;A&lt;/div&gt;&lt;div class="col-md-4"&gt;B&lt;/div&gt;&lt;/div&gt;. What is the width ratio of columns A and B at medium screen widths and above?
+-1:2 (B is twice as wide as A)
+-1:1 (equal widths)
+-3:1 (A is three times as wide as B)
++2:1 (A is twice as wide as B)
+
+?A Bootstrap element has class="d-none d-md-block". What happens to it at viewport widths below the md breakpoint?
+-It is displayed as a block element
+-It is displayed but fully transparent
++It is hidden (display: none)
+-It is displayed as an inline element
+
+?Consider the Bootstrap code: &lt;div class="row"&gt;&lt;div class="col-12 col-lg-6"&gt;A&lt;/div&gt;&lt;div class="col-12 col-lg-6"&gt;B&lt;/div&gt;&lt;/div&gt;. How are the columns normally arranged below the lg breakpoint?
+-Side by side, each taking half of the row width
++Stacked vertically, each taking the full row width
+-Side by side, with A twice as wide as B
+-Only A is shown; B is hidden until lg
+
+?A Bootstrap row contains columns with classes col-md-5, col-md-4, and col-md-3. What is their total grid width at the md breakpoint and above?
+-11 columns, leaving one column empty
+-13 columns, so the last column wraps
+-10 columns, leaving two columns empty
++12 columns, filling the entire row
+
+?What is a programming variable?
++A named storage location that holds a value that can change
+-A fixed value that can never change while the program runs
+-A block of code that performs a specific task
+-A command that repeats code several times
+
+?What is the main purpose of a programming language?
+-To design the physical hardware of a computer
+-To store data permanently on a hard drive
++To write instructions that a computer can understand and execute
+-To translate texts between human languages
+
+?Which data type is commonly used to store text?
++String
+-Integer
+-Boolean
+-Float
+
+?Which data type is used to store whole numbers?
++Integer
+-String
+-Float
+-Boolean
+
+?Which data type represents true or false?
+-Integer
+-String
+-Char
++Boolean
+
+?Which data type is commonly used to represent decimal numbers?
++Float (floating-point)
+-Integer
+-Boolean
+-Char
+
+?What is the purpose of a comment in source code?
+-To print a message to the user while the program runs
+-To make the program run faster
+-To store values that the program needs later
++To explain the code to readers; the compiler or interpreter ignores it
+
+?What is a syntax error?
+-An error where the program runs but gives wrong results
+-An error such as division by zero that occurs while running
++An error caused by code that breaks the language's grammar rules
+-A hardware fault that stops the computer
+
+?What is the purpose of an assignment operation?
+-To compare two values for equality
+-To print a variable's value on screen
++To store a value in a variable
+-To delete a variable from memory
+
+?What is source code?
++Human-readable instructions written by a programmer in a programming language
+-The binary machine code produced by a compiler
+-The error log produced when a program crashes
+-The electronic circuit design of the processor
+
+?What is the main difference between integer and floating-point data types?
+-Integers store numbers with fractions; floating-point types store only whole numbers
++Integers store whole numbers; floating-point types store numbers with fractional parts
+-Integers can only be positive; floating-point numbers can also be negative
+-Integers are stored as text; floating-point numbers are stored as binary
+
+?What is type conversion in programming?
+-Translating source code from one programming language into another
++Converting a value from one data type to another, e.g. a string to a number
+-Renaming a variable so that it follows naming conventions
+-Copying a value from one variable to another without changing it
+
+?What is the purpose of debugging?
+-Deploying the finished program to a production server
+-Writing user documentation for the program
++Finding and fixing errors (bugs) in a program
+-Converting the program into machine code
+
+?What is a runtime error?
++An error that occurs while the program is executing and usually stops it abnormally
+-A syntax mistake detected before the program starts running
+-A program that finishes normally but produces a wrong result
+-A code-formatting warning shown by the code editor
+
+?What is the main purpose of server-side programming in web applications?
+-Styling page elements with colors, fonts and layouts
+-Running animations directly in the user's browser
+-Increasing the speed of the user's internet connection
++Processing requests on the server: business logic, database access, building responses
+
+?A program stores a user's age as the string "20". Why might type conversion be necessary?
+-Because strings cannot be stored in variables
++To use it in calculations or numeric comparisons, e.g. age + 1
+-Because a string cannot be displayed on the screen
+-To encrypt the age before it is saved
+
+?A program runs successfully but produces an incorrect result because the calculation formula is wrong. What type of error is this?
+-Syntax error
+-Runtime error
+-Compilation error
++Logic error
+
+?Why is it important to choose an appropriate data type for a variable?
++It defines which values can be stored, which operations are valid, and memory use
+-It makes the variable accessible from any part of the program
+-It removes the need to test the program
+-It sets the maximum length of the variable's name
+
+?A web application receives a numeric value from an HTML form. What should the server do before using it in a calculation?
+-Use it directly, since form values always arrive as numbers
+-Store it in a cookie and read it back first
++Validate it and convert it from a string to a number
+-Hash it and use the hash in the calculation
+
+?What is the main advantage of separating application logic from the user interface?
+-The application no longer needs a database
++Each part can be changed, tested and maintained independently
+-The application can run without HTML or CSS
+-Pages always load without an internet connection
+
+?What is an operator in programming?
+-A named block of code that can be called many times
+-A keyword used to declare a variable
+-A data structure that stores several values
++A symbol that performs an operation on values, e.g. +, == or &amp;&amp;
+
+?Which operator is commonly used for addition?
++&#43;
+-*
+-%
+-=
+
+?What is the purpose of a comparison operator?
+-To assign a new value to a variable
+-To join two strings into one
++To compare two values and produce true or false
+-To calculate the remainder of a division
+
+?What is a conditional statement?
+-A statement that repeats a block of code a fixed number of times
++A statement that runs different code depending on whether a condition is true or false
+-A statement that declares a constant value
+-A statement that imports code from another file
+
+?Which keyword is commonly used to check a condition?
+-else
+-return
+-function
++if
+
+?What is the purpose of an else statement?
++To run a block of code when the if condition is false
+-To repeat a block of code while a condition is true
+-To exit a loop immediately
+-To run code whether the condition is true or false
+
+?What is a loop in programming?
+-A statement that chooses between two alternatives once
+-A variable that stores a list of values
++A structure that repeats a block of code multiple times
+-An error that makes the program stop
+
+?Which loop is commonly used when the number of iterations is known?
+-while loop
++for loop
+-do...while loop
+-if statement
+
+?Which loop continues executing while a condition remains true?
+-if statement
+-switch statement
+-for...of loop
++while loop
+
+?What is the purpose of a logical AND operator?
++It returns true only if both conditions are true
+-It returns true if at least one condition is true
+-It reverses a Boolean value
+-It adds two numeric values together
+
+?What is the main difference between a for loop and a while loop?
+-A while loop always runs at least once; a for loop may not run at all
+-A for loop can only be used to iterate over arrays
++A for loop suits a known iteration count; a while loop runs while a condition holds
+-A while loop cannot be stopped early with a break statement
+
+?What is the purpose of the logical OR operator?
+-It returns true only if both conditions are true
+-It returns true only if exactly one condition is true
+-It reverses a Boolean value
++It returns true if at least one of the conditions is true
+
+?What is an infinite loop?
+-A loop that never runs because its condition is false at the start
++A loop whose exit condition is never met, so it never stops on its own
+-A loop that processes a very large array
+-A loop placed inside another loop
+
+?What is the purpose of a break statement inside a loop?
++It immediately exits (terminates) the loop
+-It skips to the next iteration of the loop
+-It pauses the loop for a moment
+-It restarts the loop from the beginning
+
+?What is the purpose of a continue statement inside a loop?
+-It exits the loop immediately
+-It lets the program keep running after an error
++It skips the rest of the current iteration and moves to the next one
+-It makes the loop run indefinitely
+
+?A program checks whether a student's age is between 18 and 25 inclusive. Which logical condition is correct?
+-age &gt; 18 AND age &lt; 25
+-age &gt;= 18 OR age &lt;= 25
+-age &lt;= 18 AND age &gt;= 25
++age &gt;= 18 AND age &lt;= 25
+
+?A loop starts with a counter equal to 1, increases it by 1 after each iteration, and runs while the counter is less than or equal to 5. How many times will the loop execute?
+-4
++5
+-6
+-It never stops
+
+?A program checks whether a user has entered a valid username AND a valid password. What happens if the username is valid but the password is invalid?
++The whole condition is false, so the login is rejected
+-The condition is true, because one of the values is valid
+-The user is logged in with limited permissions
+-The program stops with a runtime error
+
+?A program uses nested conditional statements. What does this mean?
+-Conditions are stored inside an array
+-An if statement repeats until its condition becomes false
++One conditional statement is placed inside another conditional statement
+-Two conditions are joined with AND in a single if statement
+
+?A program needs to process every record in a collection and stop when a specific record is found. Which approach is most appropriate?
+-Loop through the records and use continue when the target record is found
+-Use a single if statement without any loop
+-Write a separate variable and if statement for each record
++Loop through the records and use break when the target record is found
+
+?What is a function in programming?
++A named, reusable block of code that performs a specific task
+-A symbol, such as + or *, that operates on values
+-A variable that stores multiple values under one name
+-A statement that repeats code while a condition is true
+
+?What is the main purpose of using functions?
+-To store many values in a single variable
++To reuse code and split a program into manageable parts
+-To guarantee that the program contains no errors
+-To make every variable accessible everywhere in the program
+
+?What is a function parameter?
+-The value returned by the function
+-The actual value written in the function call
++A variable in the function definition that receives a value when the function is called
+-The name used to call the function
+
+?What is a function argument?
++The actual value passed to a function when it is called
+-The variable name listed in the function definition
+-The value the function returns to the caller
+-A comment describing what the function does
+
+?What is the purpose of a return statement in a function?
+-To print a value on the screen
+-To restart the function from the beginning
+-To skip to the next iteration of a loop
++To end the function and send a value back to the caller
+
+?What is an array?
+-A variable that can store only one value at a time
++An ordered collection of values stored under one name and accessed by index
+-A named block of reusable code
+-A statement that repeats code a fixed number of times
+
+?What is an array element?
+-The position number of a value in the array
+-The total number of values in the array
++A single value stored in the array
+-The name of the array variable
+
+?What is an array index?
+-The number of elements in the array
+-A built-in function that sorts the array
+-A value stored in the array
++The position number used to access an element, usually starting at 0
+
+?What is a common way to process all elements of an array?
++Iterate over it with a loop, e.g. a for loop from index 0 to length - 1
+-Use a single if statement on the whole array
+-Copy every element into its own separate variable by hand
+-Convert the array to a string and print it
+
+?What does the length or size of an array represent?
+-The largest value stored in the array
+-The index of the last element
++The number of elements in the array
+-The sum of all values in the array
+
+?What is the main difference between a function parameter and an argument?
+-A parameter is the value passed in a call; an argument is the variable in the definition
++A parameter is a variable in the function definition; an argument is the value passed in a call
+-Parameters can only be numbers; arguments can only be strings
+-Parameters are used in loops; arguments are used in functions
+
+?What is the main advantage of dividing a large program into smaller functions?
+-The program no longer needs any variables
+-All runtime errors are automatically eliminated
+-The program is guaranteed to run faster
++The code becomes easier to read, test, debug and reuse
+
+?What is a multidimensional array?
++An array whose elements are themselves arrays, e.g. a table of rows and columns
+-An array that can store values of different data types
+-An array with a very large number of elements
+-An array that is shared by several functions at once
+
+?What is a local variable in a function?
+-A variable that can be accessed from anywhere in the program
+-A variable whose value can never be changed
++A variable declared inside a function and accessible only within it
+-A variable saved on the user's computer instead of the server
+
+?What is the purpose of passing arguments to a function?
+-To give the function its name
++To give the function input values so it can work with different data on each call
+-To send a result back to the caller
+-To stop the function from running
+
+?A function receives two numbers, calculates their sum, and returns the result. What is the main benefit of this design?
+-The function can be called only once, which prevents errors
+-The result is automatically displayed on the screen
+-The two numbers become global variables
++It can be reused with any two numbers, and the returned result can be used elsewhere
+
+?An array contains the values [5, 10, 15, 20]. Assuming zero-based indexing, which value is stored at index 2?
+-5
+-10
++15
+-20
+
+?A program needs to calculate the average of all numeric values in an array. Which approach is most appropriate?
++Loop through the array, add up all values, then divide the sum by the array length
+-Add the first and last values and divide by 2
+-Sum all values and divide by the index of the last element
+-Divide the largest value by the array length
+
+?A function is designed to find the largest number in an array. Which algorithm is most appropriate?
+-Return the last element, since it is always the largest
++Store the first element as max, loop through the rest, and update max when a larger value appears
+-Add all elements and divide the sum by the array length
+-Return the element at the middle index of the array
+
+?A program repeatedly uses the same calculation in different parts of its code. What is the best way to improve the program?
+-Copy the calculation into every place where it is needed
+-Add a comment above each copy of the calculation
+-Move all the code into a single long loop
++Put the calculation in a function and call it wherever it is needed
+
+?What is the main purpose of an HTML form?
+-To define the visual style of a page
+-To display data in rows and columns
++To collect user input and submit it to a server for processing
+-To permanently store data in the browser
+
+?Which HTML element is used to create a form?
++&lt;form&gt;
+-&lt;input&gt;
+-&lt;fieldset&gt;
+-&lt;label&gt;
+
+?Which HTML element is commonly used to create a text input field?
+-&lt;textfield&gt;
+-&lt;label&gt;
+-&lt;output&gt;
++&lt;input type="text"&gt;
+
+?What is the purpose of the HTML form action attribute?
+-It specifies the HTTP method used to send the data
++It specifies the URL that receives the form data when it is submitted
+-It specifies how the form data is encoded
+-It specifies the JavaScript function run when a button is clicked
+
+?Which HTML attribute specifies the HTTP method used to submit a form?
+-action
+-enctype
++method
+-target
+
+?Which HTTP method commonly sends form data as URL query parameters?
++GET
+-POST
+-PUT
+-DELETE
+
+?Which HTTP method commonly sends submitted form data in the request body?
+-GET
+-HEAD
+-OPTIONS
++POST
+
+?Which HTML element is used to create a clickable button?
+-&lt;btn&gt;
++&lt;button&gt;
+-&lt;click&gt;
+-&lt;label&gt;
+
+?What is the purpose of the name attribute in an HTML input field?
++It identifies the field's value in the submitted data (name=value pair)
+-It sets hint text shown inside an empty field
+-It gives the element a unique identifier for CSS styling
+-It displays a visible label next to the field
+
+?What is server-side form processing?
+-Checking fields only in the browser with HTML attributes such as required
+-Applying CSS styles to form fields before the page is displayed
++Receiving, validating and handling submitted data on the server, e.g. saving it to a database
+-Letting the browser autofill form fields with previously saved data
+
+?What is the main difference between GET and POST when submitting an HTML form?
+-GET sends data in the request body; POST appends it to the URL
+-GET encrypts the data; POST sends it as plain text
+-POST can only send numbers; GET can send any text
++GET appends data to the URL as a query string; POST sends it in the request body
+
+?What is the purpose of the required attribute in an HTML form field?
+-It makes the field read-only
++It prevents the browser from submitting the form until the field is filled in
+-It guarantees that the server always receives a non-empty value
+-It automatically adds a red asterisk next to the field
+
+?Why is POST generally preferred over GET for submitting passwords?
++POST keeps the password out of the URL, browser history and server logs
+-POST automatically encrypts the data even without HTTPS
+-GET cannot send special characters
+-POST requests are always processed faster than GET
+
+?What is the purpose of the label element in an HTML form?
+-It sets the name under which the field's value is sent to the server
+-It validates the value entered in the field
++It gives a form control a caption linked to it, improving accessibility
+-It shows hint text inside the empty field
+
+?What happens when a user submits an HTML form?
+-The browser writes the data directly into the server's database
+-The data is only stored in a cookie on the user's computer
+-Nothing is sent to the server until the user reloads the page
++The browser sends the field values in an HTTP request to the form's action URL
+
+?A search form uses the GET method and contains an input named "query" with the value "books". What will typically appear in the request URL?
+-?books=query
++?query=books
+-/query/books
+-#query=books
+
+?A registration form contains an input field with name="email", but the server expects a parameter named "username". What is the likely problem?
++The server will not find a "username" parameter, so that value will be missing
+-The browser automatically renames the field to "username"
+-The browser refuses to submit the form
+-The value is sent twice, once under each name
+
+?A developer uses the GET method to submit sensitive login information. What is a potential security concern?
+-GET requests cannot be sent over HTTPS
+-The server cannot read data sent with GET
++The credentials appear in the URL and may be saved in browser history and server logs
+-GET automatically shortens the password to 8 characters
+
+?A form contains an input with the required attribute, but the server receives an HTTP request with an empty value. What should the server do?
+-Save the record anyway, since the browser already validated the form
+-Replace the empty value with a random default and save it
+-Ignore the empty field and save the remaining data
++Reject the request and return a validation error, e.g. 400 Bad Request
+
+?A user submits a form using POST, and the server successfully saves the data. Which approach helps prevent duplicate submissions when the user refreshes the page?
+-Return the result page directly in the response to the POST request
++After saving, redirect to a page loaded with GET (Post/Redirect/Get)
+-Change the form method from POST to GET
+-Add a meta tag that disables browser caching
+
+?Which HTTP status code indicates that a request was processed successfully (OK)?
++200
+-302
+-404
+-500
+
+?Which HTTP status code indicates a Bad Request?
+-401
+-404
++400
+-500
+
+?Which HTTP status code indicates that the requested resource was not found?
+-400
++404
+-403
+-500
+
+?Which HTTP status code indicates an Internal Server Error?
+-400
+-404
+-503
++500
+
+?Which HTTP status code indicates that the server understood the request but refuses to fulfill it (Forbidden)?
++403
+-400
+-401
+-404
+
+?What is the problem with this HTML input if the field must not be empty? &lt;input type="text" name="username"&gt;
+-It needs a closing &lt;/input&gt; tag
+-The type should be "username" instead of "text"
++It lacks the required attribute, so an empty value can be submitted
+-The name attribute must be replaced with id
+
+?What does the following HTML code validate? &lt;input type="email" name="email" required&gt;
+-Only that the field is not empty
++That the field is not empty and contains a correctly formatted email address
+-That the email address really exists and can receive mail
+-Only the email format; an empty value is still accepted
+
+?Which attribute is missing if the user must enter a number between 18 and 60? &lt;input type="number" name="age" min="18"&gt;
+-maxlength="60"
+-step="60"
+-limit="60"
++max="60"
+
+?What happens when a user tries to submit this form with an empty username using normal browser validation? &lt;form&gt;&lt;input type="text" name="username" required&gt;&lt;button type="submit"&gt;Submit&lt;/button&gt;&lt;/form&gt;
++The browser blocks submission and asks the user to fill in the field
+-The form is submitted with an empty username
+-The server responds with 400 Bad Request
+-The browser fills in a default username automatically
+
+?What is the problem with the following validation logic? IF age &gt;= 18 OR age &lt;= 60 THEN accept registration.
+-It rejects every age because the condition is never true
+-It accepts only the ages 18 and 60
++With OR the condition is true for every age; it should use AND
+-The operators &gt;= and &lt;= should be replaced by &gt; and &lt;
+
+?A form contains &lt;input type="text" name="email" required&gt;. Which change adds basic browser email-format validation?
+-Add placeholder="name@example.com"
++Change type="text" to type="email"
+-Add format="email"
+-Add autocomplete="email"
+
+?A registration form uses &lt;input type="password" name="password" minlength="8" required&gt;. Which password will pass these HTML length and required-field constraints?
+-An empty value
+-"abc123"
+-"Passw0r"
++"pass1234"
+
+?A server validates an age using the condition: IF age &lt; 18 AND age &gt; 60 THEN reject registration. What is the logical error?
++No age is both below 18 and above 60, so nothing is rejected; it should use OR
+-The condition rejects every possible age
+-It rejects only ages between 18 and 60
+-It should use &lt;= and &gt;= instead of &lt; and &gt;
+
+?A server processes a registration form using this logic: IF username is not empty THEN save user. The email and password fields are not checked. What is the main problem?
+-The username should not be checked on the server
+-The user record will be saved twice
++Users can be saved with an empty or invalid email and password
+-No problem, since HTML required attributes protect the other fields
+
+?A form uses &lt;input type="number" name="age" min="18" max="60" required&gt;. An attacker bypasses the browser and sends age=150 directly to the server. What should the application do?
+-Save it, since the HTML min and max attributes already enforce the range
++Validate it on the server and reject it with a validation error
+-Silently change it to 60 and save it
+-Log the value and save it unchanged
+
+?What is the main purpose of connecting a web application to a database?
+-To speed up the loading of CSS files
+-To display HTML pages without a web browser
+-To replace the web server
++To store, retrieve and manage persistent application data
+
+?What is PostgreSQL?
++An open-source relational database management system that uses SQL
+-A JavaScript framework for building user interfaces
+-A web server for serving static HTML files
+-A NoSQL document database that does not support SQL
+
+?Which language is commonly used to interact with a PostgreSQL database?
+-HTML
+-CSS
++SQL
+-Markdown
+
+?Which SQL command is used to retrieve data from a database table?
+-INSERT
++SELECT
+-UPDATE
+-DROP
+
+?Which SQL command is used to add a new record to a table?
+-UPDATE
+-ADD
+-CREATE
++INSERT
+
+?Which SQL statement retrieves all columns from the students table?
+-GET * FROM students;
+-SELECT students FROM *;
++SELECT * FROM students;
+-SELECT ALL students;
+
+?What is the purpose of a database connection string?
++It holds the details needed to connect: host, port, database name, user, password
+-It is an SQL query that creates the tables of the database
+-It is a column data type used for storing text values
+-It is a setting that encrypts all data stored in the database
+
+?What does a database server typically require to authenticate an application connection?
++Valid credentials, such as a database username and password
+-The visitor's browser cookies from the HTTP request
+-The URL of the web page that runs the query
+-The domain name of the website that uses it
+
+?What is the default TCP port commonly used by PostgreSQL?
+-3306
++5432
+-1433
+-8080
+
+?What is the purpose of a database driver in a web application?
+-It stores the database tables in the web server's memory
+-It converts HTML forms into database tables automatically
++It lets the application connect to the database and exchange queries and results
+-It renders query results as styled HTML in the browser
+
+?A developer uses &lt;button class="btn btn-outline-primary"&gt;Save&lt;/button&gt; with default Bootstrap 5 styles. How will the button normally appear before hovering?
+-Solid blue background with white text
++Transparent background with a blue border and blue text
+-Gray background with black text and no border
+-Blue underlined text that looks like a plain link
+
+?What will happen when this CSS rule is applied to a paragraph? p { color: white; background-color: black; }
+-The paragraph shows black text on a white background
+-The whole page background turns black
+-The paragraph gets a white border and black text
++The paragraph shows white text on a black background
+
+?A developer writes &lt;div class="alert alert-danger"&gt;Invalid password&lt;/div&gt;. What will the user normally see with default Bootstrap 5 styles?
+-A browser pop-up dialog showing Invalid password
+-A green success box with white text
+-Plain unstyled text, because alerts require JavaScript
++A light red (pink) message box with dark red text
+
+?What is the result of applying this CSS rule? .box { border-radius: 50%; width: 100px; height: 100px; background: red; }
+-A red square with sharp corners
+-A red square with slightly rounded corners
+-A red rectangle 50px wide and 100px tall
++A red circle with a 100px diameter
+
+?A developer uses &lt;p class="text-muted"&gt;Additional information&lt;/p&gt; in Bootstrap 5. What is the expected visual effect with default styles?
+-The text is hidden visually but still read by screen readers
+-The text becomes bold and larger
+-The text cannot be selected or copied
++The text appears in a lighter gray, de-emphasized color
+
+?What is the result of this CSS code? .box { display: none; }
+-The element becomes invisible but still occupies its space
+-The element is permanently deleted from the HTML document
++The element is not rendered and takes up no space in the layout
+-The element becomes fully transparent but remains clickable
+
+?What does this Bootstrap code normally create? &lt;span class="badge bg-success"&gt;Active&lt;/span&gt;
+-A large green button that submits a form
+-A green progress bar labeled Active
++A small green badge with white text reading Active
+-A green checkbox that is checked by default
+
+?What happens when this CSS code is applied to an element? .box { opacity: 0.5; }
+-The element shrinks to half of its original size
+-Only the background becomes transparent; the text stays fully opaque
++The element and all its content become 50% transparent
+-The element is hidden and removed from the layout
+
+?A developer writes &lt;div class="p-3"&gt;Content&lt;/div&gt; using Bootstrap 5. What does this class affect?
++Padding (inner spacing) on all four sides, 1rem by default
+-Margin (outer spacing) on all four sides
+-Padding on the top side only
+-It makes the div span 3 columns of the grid
+
+?What is the effect of this CSS rule? .box { overflow: hidden; width: 100px; height: 50px; }
+-Scrollbars always appear so the content can be scrolled
+-The box grows automatically to fit all of its content
++Content beyond the 100px x 50px box is clipped, with no scrollbars
+-The entire box is hidden from the page
+
+?A developer writes this CSS code: .container { display: flex; } .item { flex-grow: 1; }. Two items have equal flex-basis values, equal padding, and equal borders. What happens when the container has extra horizontal space?
+-Only the first item grows to fill the extra space
+-The items keep their size and the extra space stays on the right
+-The second item grows twice as much as the first
++The extra space is shared equally, so both items grow by the same amount
+
+?A flex container contains three items with the following CSS: .container { display: flex; } .first { order: 2; } .second { order: 1; } .third { order: 3; }. What is their visual order from left to right?
+-first, second, third
+-third, first, second
++second, first, third
+-first, third, second
+
+?Consider the Bootstrap 5 code: &lt;div class="d-flex justify-content-end"&gt;&lt;button class="btn btn-primary"&gt;Login&lt;/button&gt;&lt;/div&gt;. Assuming the container is wider than the button and uses left-to-right layout, where will the button appear?
++At the right edge of the container
+-At the left edge of the container
+-Centered horizontally in the container
+-At the bottom of the container
+
+?A developer wants a navigation menu to become vertical on small screens and horizontal from the md breakpoint upward. Which Bootstrap 5 classes should be applied to its container?
+-d-flex flex-row flex-md-column
+-d-flex flex-column flex-sm-row
+-d-flex flex-column-md flex-row
++d-flex flex-column flex-md-row
+
+?A developer writes: .card { width: 300px; padding: 20px; box-sizing: border-box; }. Assuming no margins and borders, what is the content width?
++260px
+-300px
+-340px
+-280px
+
+?A flex container has width: 500px; display: flex; gap: 10px; and contains two items. The first item has flex: 1; and the second has flex: 2;. Both have min-width: 0; and no padding, margins, or borders. What are their approximate widths?
+-250px and 250px
+-About 327px and 163px
+-100px and 200px
++About 163px and 327px
+
+?Consider this CSS code: .box { color: blue; } #message { color: red; } .box { color: green; }. An HTML element is &lt;p id="message" class="box"&gt;Hello&lt;/p&gt;. Assuming no other styles, what will be the text color?
+-Green, because the last rule in the file wins
++Red, because the ID selector is more specific
+-Blue, because it is the first rule declared
+-Black, because the conflicting rules cancel out
+
+?A Bootstrap 5 element has class="col-12 col-sm-6 col-lg-3". What fraction of the 12-column grid will it occupy at a viewport width of 800px?
+-12/12 (full width)
+-3/12 (one quarter)
+-4/12 (one third)
++6/12 (half the row width)
+
+?Consider this CSS code: .container { display: flex; align-items: center; height: 300px; } .item { align-self: flex-start; }. Assuming the container uses the default row direction, how will the item be aligned vertically?
+-Vertically centered, because align-items: center applies to all items
+-At the bottom of the container
++At the top of the container
+-Stretched to the full 300px height
+
+?A Bootstrap 5 page contains &lt;button class="btn btn-warning"&gt;Review&lt;/button&gt;. Which appearance is expected with default Bootstrap styles?
+-A solid red button with white text
++A solid yellow button with dark text
+-A transparent button with a yellow border and yellow text
+-A solid blue button with white text
+
+?Which Bootstrap 5 class makes an element's text use the danger theme color?
++text-danger
+-bg-danger
+-color-danger
+-font-danger
+
+?A developer writes &lt;div class="shadow-sm"&gt;Card&lt;/div&gt;. What does the class add?
+-A large, heavy box shadow around the element
+-A shadow behind the text characters only
+-Slightly rounded corners
++A small, subtle box shadow around the element
+
+?Which Bootstrap 5 class adds rounded corners to an image?
+-img-fluid
++rounded
+-img-rounded
+-border-radius
+
+?What is the purpose of class="form-control" on a Bootstrap 5 text input?
+-It validates the field and blocks empty submissions
++It applies Bootstrap input styling: full width, padding, border, and focus effects
+-It sends the typed value to the server automatically
+-It turns the text input into a dropdown list
+
+?A developer adds class="w-100" to a Bootstrap button. What is the expected effect?
+-The button becomes exactly 100px wide
+-The button text gets a font weight of 100
++The button stretches to 100% of its parent's width
+-The button's height becomes 100% of its parent
+
+?Which Bootstrap 5 class normally adds a blue-themed informational background?
+-text-info
+-bg-warning
++bg-info
+-bg-blue
+
+?What does class="ms-3" do in Bootstrap 5 with left-to-right text direction?
+-It adds a right margin of 1rem
+-It adds a left padding of 1rem
+-It sets a 3-millisecond transition delay
++It adds a left (start) margin of 1rem
+
+?Consider &lt;div class="d-flex gap-3"&gt;&lt;span&gt;A&lt;/span&gt;&lt;span&gt;B&lt;/span&gt;&lt;/div&gt;. What does gap-3 control?
++The space between the flex items A and B
+-The padding inside each span
+-The margin around the outside of the container
+-The maximum number of items per row
+
+?A Bootstrap 5 developer uses &lt;div class="d-flex justify-content-between"&gt;&lt;span&gt;Home&lt;/span&gt;&lt;span&gt;Logout&lt;/span&gt;&lt;/div&gt;. Assuming enough horizontal space, what is the layout?
++Home at the left edge and Logout at the right edge, with space between
+-Both items centered next to each other
+-Both items side by side on the left
+-Home stacked above Logout in a column
+
+?A page contains &lt;div class="row"&gt;&lt;div class="col-6"&gt;A&lt;/div&gt;&lt;div class="col-6"&gt;B&lt;/div&gt;&lt;/div&gt;. What happens at a narrow viewport under normal Bootstrap 5 grid behavior?
++A and B stay side by side, each taking half the width
+-A and B stack vertically, each at full width
+-B is hidden and only A is shown
+-A takes the full width and B wraps below at half width
+
+?What happens to &lt;div class="d-block d-lg-none"&gt;Mobile menu&lt;/div&gt; at a viewport width of 1200px using Bootstrap 5?
++It is hidden (display: none)
+-It is visible as a block element
+-It is visible as an inline element
+-It becomes visible only on hover
+
+?A developer wants a Bootstrap 5 button to be disabled using native HTML behavior. Which code is correct?
+-&lt;button class="btn btn-primary" readonly&gt;Save&lt;/button&gt;
++&lt;button class="btn btn-primary" disabled&gt;Save&lt;/button&gt;
+-&lt;button class="btn btn-primary" enabled="false"&gt;Save&lt;/button&gt;
+-&lt;button class="btn btn-primary btn-disabled"&gt;Save&lt;/button&gt;
+
+?What does the term "offset" mean in web layout?
+-Hiding an element on smaller screens
+-The space between an element's content and its border
+-The order in which the browser loads page elements
++Shifting an element a set distance from its normal position, e.g. skipping grid columns
+
+?What does "fs" stand for in Bootstrap's fs-1, fs-2, and fs-3 utility classes?
++font size
+-font style
+-flex shrink
+-full screen
+
+?What does the CSS unit "rem" represent?
+-A unit relative to the parent element's font size
++A unit relative to the root (html) element's font size
+-1% of the viewport width
+-A fixed unit always equal to 1 pixel
+
+?A user successfully logs in to a website. What is the main purpose of creating an authenticated session?
+-To store the user's password in plain text in the browser
+-To cache images so that pages load faster
+-To encrypt every table in the database
++To remember the logged-in user across requests without re-entering credentials
+
+?Which HTTP request header normally carries cookies back to the server?
+-Set-Cookie
+-Authorization
++Cookie
+-Content-Type
+
+?What is authentication in a web application?
+-Deciding which resources a user is allowed to access
++Verifying a user's identity, e.g. by checking a username and password
+-Encrypting data sent between the browser and the server
+-Recording user actions in a log file
+
+?What is authorization?
++Determining what an authenticated user is allowed to do or access
+-Verifying a user's identity with a password
+-Creating a new user account on the website
+-Converting a password into a hash before storing it
+
+?After successful login, a web application regenerates the session identifier. Which security risk does this practice help reduce?
+-SQL injection
++Session fixation
+-Cross-site scripting (XSS)
+-Denial-of-service (DoS)
+
+?What does console.log(10 &gt; 15); display?
+-true
+-10
++false
+-undefined
+
+?What is a function signature commonly used to describe?
+-The author's name written in a comment above the function
++The function's name, its parameters, and its return type
+-All of the statements inside the function body
+-A digital signature proving who wrote the code
+
+?What is a default parameter value in a function?
+-The value that the function always returns
++A value a parameter takes when no argument is passed for it
+-A parameter that cannot be changed inside the function
+-The first parameter in the parameter list
+
+?What is the difference between defining and calling a function?
++Defining creates the function; calling actually runs its code
+-Defining runs the code immediately; calling only names it
+-There is no difference; both execute the function
+-Defining is done in HTML; calling is done in CSS
+
+?Consider the following JavaScript code: function square(n) { return n * n; } console.log(square(5)); What will be displayed?
+-10
++25
+-5
+-undefined
+
+?What is recursion in programming?
++A technique where a function calls itself, with a base case to stop
+-Repeating code using only a for loop
+-Running several functions at the same time
+-Returning multiple values from one function
+
+?Consider the JavaScript code: function add(a, b) { return a + b; } const result = add(3, 4) * 2; console.log(result); What will be displayed?
+-11
++14
+-7
+-NaN
+
+?What is the purpose of the "active" class in a carousel?
+-It makes the carousel start sliding automatically
+-It enables swipe gestures on touch screens
+-It hides the slide until the user clicks Next
++It marks the slide that is currently visible
+
+?What does the CSS property "gap" control?
+-The space between an element's content and its border
+-The space outside an element's border
+-The space between lines of text in a paragraph
++The spacing between items (rows and columns) in flex and grid layouts
+
+?What is the main difference between gap, margin, and padding in CSS?
++Padding is inside the border, margin is outside it, gap is between flex/grid items
+-All three add space inside the element's border
+-Gap is inside the border, padding is between grid items, margin affects only text
+-Margin works only in grids; padding and gap are identical
+
+?What is the difference between width and max-width in CSS?
+-max-width sets the smallest width the element can have
+-width applies only to images; max-width only to text
+-They are identical; max-width is just an older name
++width sets a fixed width; max-width sets a maximum, so the element can be narrower
+
+?What is the difference between position: relative and position: absolute in CSS?
+-absolute keeps the element's original space; relative removes it from the normal flow
+-absolute stays fixed on screen while scrolling; relative scrolls with the page
++relative keeps the element in normal flow; absolute removes it and positions it against the nearest positioned ancestor
+-relative works only inside flex containers; absolute only inside grids
+
+?What is the difference between border and outline in CSS?
+-An outline takes up space and changes the element's size; a border does not
++A border takes up space in the box model; an outline does not affect layout
+-Borders can only be solid; outlines can be dashed or dotted
+-An outline can be styled separately per side; a border cannot
+
+?What is the difference between opacity: 0 and display: none in CSS?
+-Both remove the element from the layout completely
++opacity: 0 is invisible but keeps its space and stays clickable; display: none removes it from layout
+-display: none keeps the element's space; opacity: 0 removes it
+-opacity: 0 deletes the element from the DOM; display: none only hides it
+
+?What is the difference between row-gap and column-gap in CSS Grid?
+-row-gap is the space between columns; column-gap is the space between rows
+-row-gap sets the height of rows; column-gap sets the width of columns
++row-gap is the space between rows; column-gap is the space between columns
+-row-gap works only in Flexbox; column-gap works only in Grid
+
+?What is the difference between the id and name attributes of an HTML form input?
+-name must be unique in the page; id is the key sent to the server
+-id sets the visible label text; name sets the placeholder text
++id uniquely identifies the element in the page; name is the key sent with its value on submit
+-There is no difference; both are sent to the server
+
+?What is the difference between the readonly and disabled attributes in HTML forms?
+-Both prevent editing, but disabled values are submitted and readonly values are not
+-readonly hides the field; disabled shows it grayed out
++Both prevent editing, but readonly values are submitted and disabled values are not
+-readonly allows editing; disabled does not
+
+?What is the difference between GET and POST requests?
+-GET sends data in the request body; POST adds it to the URL
++GET sends data in the URL to retrieve resources; POST sends data in the request body
+-POST data is encrypted automatically; GET data is not
+-GET is used only for images; POST only for HTML pages
+
+?What is the difference between HTTP status codes 401 and 403?
++401 means authentication is missing or failed; 403 means the user lacks permission
+-401 means the page was not found; 403 means a server error
+-403 means not logged in; 401 means logged in but lacking permission
+-401 is a redirect; 403 is a successful response
+
+?What is the difference between DELETE and DROP TABLE in SQL?
+-DROP TABLE removes only rows; DELETE removes the table structure
++DELETE removes rows but keeps the table; DROP TABLE removes the whole table
+-DELETE removes a column; DROP TABLE removes a single row
+-They are identical; DROP TABLE is an alias for DELETE
+
+?What is the difference between a primary key and a foreign key in a relational database?
+-A foreign key uniquely identifies each row; a primary key references another table
+-A primary key stores passwords; a foreign key stores encrypted data
+-A table can have many primary keys but only one foreign key
++A primary key uniquely identifies each row; a foreign key references a key in another table
+
+?What is the difference between authentication and authorization?
++Authentication verifies who the user is; authorization decides what they may access
+-Authorization verifies who the user is; authentication decides what they may access
+-They are two names for the same login process
+-Authentication happens only in the browser; authorization only in the database
+
+?What is the difference between hashing and encryption?
++Hashing is one-way; encryption can be reversed with the right key
+-Encryption is one-way; hashing can be reversed with a key
+-Hashing always makes data larger; encryption always compresses it
+-Both can be reversed as long as you know the password
+
+?Which of the following HTML elements is a block-level element by default?
+-&lt;span&gt;
++&lt;div&gt;
+-&lt;a&gt;
+-&lt;strong&gt;
+
+?Which of the following HTML elements is an inline element by default?
++&lt;span&gt;
+-&lt;div&gt;
+-&lt;p&gt;
+-&lt;section&gt;
+
+?Consider the HTML code: &lt;p&gt;Hello&lt;/p&gt;&lt;span&gt;World&lt;/span&gt;. Which statement is correct about the default display behavior?
+-&lt;p&gt; is inline and &lt;span&gt; is block-level
+-Both are inline, so Hello and World appear on one line
+-Both are block-level, so each takes the full width
++&lt;p&gt; is block-level and &lt;span&gt; is inline, so World starts on a new line
+
+?Which pair contains only HTML elements that are block-level by default?
+-&lt;span&gt; and &lt;a&gt;
+-&lt;div&gt; and &lt;span&gt;
++&lt;div&gt; and &lt;p&gt;
+-&lt;p&gt; and &lt;strong&gt;
+
+?Which pair contains only HTML elements that are inline by default?
++&lt;span&gt; and &lt;a&gt;
+-&lt;div&gt; and &lt;span&gt;
+-&lt;p&gt; and &lt;a&gt;
+-&lt;h1&gt; and &lt;em&gt;
+
+?Consider the HTML code: &lt;div&gt;First&lt;/div&gt;&lt;div&gt;Second&lt;/div&gt;. How will these elements normally appear without custom CSS?
+-Side by side on the same line
++Stacked vertically, each on its own line
+-Overlapping each other in the same position
+-Only the first div is displayed
+
+?A navigation menu contains underlined links. Which CSS rule removes the underlines?
+-a { underline: none; }
+-a { text-style: none; }
++a { text-decoration: none; }
+-a { font-decoration: none; }
+
+?A navigation menu is created using &lt;ul&gt;&lt;li&gt;Home&lt;/li&gt;&lt;li&gt;About&lt;/li&gt;&lt;/ul&gt;. Which CSS rule removes the default bullet markers?
+-ul { bullet-style: none; }
+-ul { text-decoration: none; }
+-ul { list-marker: none; }
++ul { list-style: none; }
+
+?Which of the following HTML elements is block-level by default?
+-&lt;em&gt;
++&lt;h1&gt;
+-&lt;a&gt;
+-&lt;label&gt;
+
+?Which CSS rule makes all paragraph text italic?
+-p { font-weight: italic; }
+-p { text-style: italic; }
++p { font-style: italic; }
+-p { text-decoration: italic; }
+
+?Which HTML code correctly creates a navigation link to the contact page?
+-&lt;a src="contact.html"&gt;Contact&lt;/a&gt;
+-&lt;link href="contact.html"&gt;Contact&lt;/link&gt;
++&lt;a href="contact.html"&gt;Contact&lt;/a&gt;
+-&lt;a link="contact.html"&gt;Contact&lt;/a&gt;
+
+?A navigation menu uses the CSS rule li { display: inline-block; }. What is the expected result?
++The list items appear side by side in a horizontal row
+-The list items stack vertically, one per line
+-The list items are hidden from the page
+-The list items overlap in the same position
+
+?Which CSS declaration places a background image at the center of an element?
+-background-align: center;
+-text-align: center;
+-background-image: center;
++background-position: center;
+
+?Which CSS declaration adds a shadow to text?
++text-shadow: 2px 2px 4px gray;
+-box-shadow: 2px 2px 4px gray;
+-font-shadow: 2px 2px 4px gray;
+-shadow: 2px 2px 4px gray;
+
+?Consider the HTML code: &lt;ul&gt;&lt;li&gt;Home&lt;/li&gt;&lt;li&gt;About&lt;/li&gt;&lt;/ul&gt;. Which elements are direct children of &lt;ul&gt;?
+-Only the text Home and About
++The two &lt;li&gt; elements
+-Only the first &lt;li&gt; element
+-None; &lt;ul&gt; has no direct children here
+
+?Which CSS selector selects only &lt;p&gt; elements that are direct children of a &lt;div&gt;?
+-div p
+-div + p
+-div ~ p
++div &gt; p
+
+?Consider the HTML code: &lt;div class="box"&gt;&lt;p&gt;One&lt;/p&gt;&lt;p&gt;Two&lt;/p&gt;&lt;/div&gt;. Which CSS selector targets the first paragraph?
++.box p:first-child
+-.box p
+-.box p:last-child
+-.box + p
+
+?Which HTML attribute displays explanatory text when an image cannot be displayed?
+-title
+-src
++alt
+-placeholder
+
+?Which HTML code correctly creates a telephone link?
+-&lt;a href="phone:+123456789"&gt;Call&lt;/a&gt;
+-&lt;a tel="+123456789"&gt;Call&lt;/a&gt;
++&lt;a href="tel:+123456789"&gt;Call&lt;/a&gt;
+-&lt;a href="call:+123456789"&gt;Call&lt;/a&gt;
+
+?Which CSS declaration hides content that extends beyond an element's boundaries?
+-overflow: visible;
+-display: hidden;
+-white-space: nowrap;
++overflow: hidden;
+
+?Consider the CSS code: p { color: blue; } .text { color: red; }. What color will &lt;p class="text"&gt;Hello&lt;/p&gt; have?
+-Blue, because the element selector is declared first
+-Black, because the two rules cancel each other out
++Red, because a class selector is more specific than an element selector
+-Purple, a mix of blue and red
+
+?Which CSS declaration makes an element partially transparent?
+-transparent: 50%;
+-visibility: 0.5;
+-display: transparent;
++opacity: 0.5;
+
+?Which CSS property can create a shadow around a card element?
+-text-shadow
++box-shadow
+-border-shadow
+-outline-shadow
+
+?Which CSS unit is relative to the viewport width?
+-vh
+-em
++vw
+-rem
+
+?Which Bootstrap 5 class makes an image responsive so it scales with its parent?
++img-fluid
+-img-responsive
+-container-fluid
+-img-scale

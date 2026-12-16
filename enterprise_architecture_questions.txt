@@ -1,0 +1,977 @@
+?Which term describes the growing cost of changing an information system caused by shortcuts and poor design decisions taken earlier?
+-Load balancing
++Technical debt
+-Data normalization
+-Feature creep
+
+?Which of the following is a typical symptom of a poorly structured information system?
++Strong coupling between applications, so that any change has unpredictable side effects
+-A high percentage of code covered by automated tests
+-A clear separation of responsibilities between modules
+-Fully documented and versioned API contracts
+
+?What does a "spaghetti" information system architecture usually refer to?
+-A set of services exchanging messages through standard contracts
+-A strictly layered architecture with one-way dependencies
++A tangled web of ad-hoc point-to-point connections between applications
+-A single relational database shared through stored procedures only
+
+?Why do point-to-point integrations become unmanageable as the number of applications grows?
+-Point-to-point integrations cannot transfer data over HTTP
+-The number of connections decreases as applications are added
++The number of possible connections grows roughly with the square of the number of applications
+-Each new application removes the need for existing interfaces
+
+?What is vendor lock-in?
+-A technique for locking database rows during a transaction
++A dependency on a supplier's proprietary formats or products that makes switching very costly
+-A security mechanism that locks user accounts after failed logins
+-A contract clause guaranteeing a fixed software price
+
+?According to the enterprise architecture approach studied in the course, a major root cause of information system problems is:
++The lack of alignment between the structure of the IT system and the business it supports
+-Insufficient processor power on application servers
+-Using more than one programming language
+-Writing too many unit tests
+
+?Which industrial principle allows parts made by different manufacturers to be assembled together because they follow common specifications?
++Standardization
+-Craftsmanship
+-Planned obsolescence
+-Vertical integration
+
+?In software, what is the equivalent of a standardized physical connector such as an electrical plug?
+-A hard-coded database connection string
++A standard, documented interface contract (API and data format)
+-A proprietary binary protocol
+-A shared global variable
+
+?What does the principle of separation of concerns mean?
+-Developers and business experts must never communicate
+-Business logic must be written in the user interface
++Each component is responsible for one clearly defined concern or responsibility
+-All concerns of the system are handled in a single module for simplicity
+
+?What is the main benefit of a modular information system?
+-All modules must always be deployed together
++Modules can be replaced or evolved independently without rewriting the whole system
+-It removes the need for interface contracts
+-It guarantees that no bugs can appear
+
+?Interoperability is best defined as:
+-The obligation to buy all software from one vendor
+-The ability of a program to run on only one operating system
++The ability of systems to exchange and use information thanks to shared standards
+-The duplication of data in every application
+
+?Industrializing software development primarily aims to:
+-Eliminate the need for architecture
++Replace one-off craftsmanship with reusable, interchangeable standard components
+-Increase the amount of custom code written for each project
+-Make every application depend on all the others
+
+?The four-layer map of an information system used in the course (based on the CIGREF approach) consists of which layers?
+-Strategy, budget, staff, suppliers
++Business processes, business functions, software, hardware/infrastructure
+-Presentation, business logic, data access, database
+-Model, view, controller, router
+
+?In a well-aligned information system, the structure of the software layer should mirror:
+-The folder structure of the source code repository
+-The organizational chart of the IT department only
+-The physical network topology
++The business functions (capabilities) layer
+
+?Conway's law states that:
+-Adding people to a late project makes it later
+-Any program can be reduced to sequence, selection and iteration
+-The number of transistors on a chip doubles every two years
++Organizations design systems that mirror their own communication structure
+
+?What is a business capability (business function)?
+-A specific software product installed on a server
++What the organization does, e.g. "manage customer contracts", independent of who does it and with which software
+-A user interface screen
+-The CPU and memory capacity of the infrastructure
+
+?Why is it recommended to map business functions independently of the existing software?
+-Because business functions are defined by the hardware
++Because business functions are relatively stable while software changes, so they provide a target for alignment
+-Because mapping is only needed for the infrastructure layer
+-Because software never changes
+
+?Business/IT alignment means that:
++IT systems are structured and evolve in a way that directly supports business goals and processes
+-The IT department reports to the finance department
+-All business staff must learn to program
+-IT budgets are equal to business budgets
+
+?Which statement about technical debt is correct?
+-Technical debt disappears automatically after a release
+-Technical debt has no impact on development speed
++Like financial debt, it accumulates "interest": the longer it remains, the more expensive future changes become
+-Technical debt only concerns hardware
+
+?Intentional (deliberate) technical debt is:
++A conscious shortcut taken, for example to meet a deadline, with a plan to repay it later
+-A bug introduced by accident
+-Debt caused only by external libraries
+-The cost of buying new servers
+
+?Why must time be taken into account when designing business data?
++Business data change over time, and it is often necessary to know the value of data at a given date
+-Because data never change once created
+-Because time zones do not exist in business applications
+-Because databases cannot store dates
+
+?Which practice is most effective to keep technical debt under control?
+-Adding features as fast as possible without reviews
++Continuous, regular refactoring as part of everyday development
+-Rewriting the entire system from scratch every year
+-Ignoring debt until the system stops working
+
+?In semantic versioning (MAJOR.MINOR.PATCH), incrementing the MAJOR number signals:
+-A backward-compatible new feature
++A breaking change in the public contract
+-A change of documentation only
+-A backward-compatible bug fix
+
+?Backward compatibility of an API means that:
+-The new version works only with new clients
+-The API can only be called from legacy systems
+-Old versions of the API are deleted immediately
++Clients written for an older version keep working with the new version
+
+?Keeping all past states (history) of a business entity primarily makes it possible to:
+-Prevent any further modification of the entity
+-Reduce the size of the database
+-Avoid the need for identifiers
++Audit changes and answer "what was the value at date X?"
+
+?In the "perfect" (target) information system described in the course, applications are best described as:
++Standard, interchangeable modules connected through normalized interfaces
+-Independent silos that never exchange data
+-One large monolith containing all business functions
+-Spreadsheets maintained manually by each department
+
+?What does the principle of a "single source of truth" for master data mean?
+-All data of the company is stored in one spreadsheet
++Each business entity's reference data is managed by one authoritative referential
+-Every application keeps its own independent copy as the master
+-Only the CEO can modify data
+
+?Which responsibilities does the ideal information system externalize from business applications into dedicated components?
+-Compilers and operating systems
++Master data, business rules, business processes and authorization
+-Keyboard and mouse drivers
+-Fonts, colors and page layouts
+
+?What is the purpose of a data referential service?
+-To compile application code
++To be the central, authoritative manager of a business entity's data shared by all applications
+-To store temporary user interface state
+-To replace all business applications
+
+?Why is the "utopic" perfect IT system still useful even if it can never be fully reached?
++It provides a target vision that guides incremental improvements of the real system
+-It proves that architecture is unnecessary
+-It describes the current state of every company
+-It must be implemented in one single big-bang project
+
+?The Single Responsibility Principle (SRP) states that a class or module should:
+-Be written by only one developer
+-Be used by only one client
++Have only one reason to change
+-Contain only one method
+
+?The Open/Closed Principle states that software entities should be:
+-Open during development and closed in production
++Open for extension but closed for modification
+-Open source and closed for commercial use
+-Open to all users and closed to administrators
+
+?The Liskov Substitution Principle requires that:
+-Subclasses must override every method of the parent
+-Interfaces must never be used
+-Every class must inherit from exactly one base class
++Objects of a subtype can replace objects of the base type without breaking the program's correctness
+
+?The Interface Segregation Principle says that:
++Clients should not be forced to depend on methods they do not use
+-Interfaces must be stored in separate databases
+-All interfaces must be merged into one large interface
+-Each interface must have exactly one implementation
+
+?The Dependency Inversion Principle states that:
+-Dependencies should be copied into the project instead of referenced
+-All dependencies must be resolved at compile time only
+-Low-level modules must call high-level modules directly
++High-level modules should depend on abstractions, not on concrete low-level implementations
+
+?In ASP.NET Core, the Dependency Inversion Principle is typically put into practice with:
+-Global static variables
+-Copying classes into each project
++The built-in dependency injection container (registering services in builder.Services)
+-Hard-coded "new" calls in every controller
+
+?Applied at the level of the whole information system, the Single Responsibility Principle means that:
+-There is only one application in the company
+-Each business entity is managed by several competing applications
+-Each service must be maintained by one person
++Each service or application owns one clearly delimited business responsibility
+
+?Adding a new module to a system through a standard extension point (such as a plug-in or webhook) without changing the core illustrates which principle?
+-Don't Repeat Yourself
+-Interface Segregation Principle
++Open/Closed Principle
+-Liskov Substitution Principle
+
+?What are the four levels of the C4 model?
+-Client, Cache, Cloud, Cluster
+-Classes, Contracts, Commands, Controllers
+-Concept, Cost, Calendar, Customers
++Context, Containers, Components, Code
+
+?A C4 System Context diagram shows:
++The system in scope, its users and the external systems it interacts with
+-The database schema with all columns
+-The classes and methods of one component
+-The physical cabling of the data center
+
+?In the C4 model, a "container" is:
+-Always and only a Docker container
+-A physical server rack
+-A class that holds other classes
++A separately runnable or deployable unit such as a web application, an API or a database
+
+?Which C4 level describes groupings of related functionality inside a single container?
++Component
+-Context
+-Landscape
+-Deployment
+
+?ArchiMate is:
+-A .NET library for building web APIs
+-A container orchestrator
++An open modeling language for enterprise architecture standardized by The Open Group
+-A NoSQL database
+
+?TOGAF is best described as:
+-A message broker
+-A JavaScript front-end framework
+-A diagramming tool for UML class diagrams
++An enterprise architecture framework whose core method is the Architecture Development Method (ADM)
+
+?A core principle of service-oriented architecture is that services:
+-Share their internal database tables with all consumers
+-Must be written in the same language as their consumers
+-Are always deployed together in one process
++Expose business capabilities through well-defined contracts and are loosely coupled
+
+?In a REST API, a resource is identified by:
++A URI
+-A thread identifier
+-A database row number
+-A session cookie
+
+?Which HTTP method is intended for partially updating an existing resource?
++PATCH
+-GET
+-HEAD
+-OPTIONS
+
+?Which HTTP status code indicates that a new resource was successfully created?
+-204 No Content
++201 Created
+-301 Moved Permanently
+-200 OK
+
+?What is the OpenAPI Specification used for?
+-Managing database migrations
+-Defining business process diagrams
+-Encrypting network traffic
++Describing the contract of an HTTP/REST API in a standard, machine-readable format
+
+?The "contract-first" approach to API design means:
++The interface contract is defined and agreed upon before the implementation is written
+-The API has no contract
+-Contracts are signed by lawyers before development
+-The code is written first and the contract is generated later if needed
+
+?Which HTTP method should be safe, i.e. must not change the state of the resource?
++GET
+-POST
+-PUT
+-PATCH
+
+?In Domain-Driven Design, the ubiquitous language is:
++A shared vocabulary used by domain experts and developers, and reflected in the code
+-A query language for databases
+-A programming language that runs on every platform
+-The language used in the user interface translations
+
+?A bounded context in DDD is:
+-A loop with a fixed number of iterations
+-A network firewall zone
+-The maximum size of a database
++An explicit boundary within which a domain model and its terms have one precise meaning
+
+?What distinguishes an entity from a value object in DDD?
+-Value objects have a unique identifier, entities do not
+-Entities are stored in memory, value objects only in files
+-An entity is always immutable; a value object always changes
++An entity has an identity that persists over time; a value object is defined only by its attributes
+
+?Which of the following is the best example of a value object?
+-An order with an order identifier
++A monetary amount with currency (e.g. 100 EUR)
+-A customer with a customer number
+-An employee with a personnel number
+
+?An aggregate in DDD is:
+-A backup of the database
+-A collection of all microservices
++A cluster of related objects treated as one unit, accessed through an aggregate root that enforces invariants
+-A SQL function such as SUM or COUNT
+
+?The word "customer" means different things to the billing team and to the support team. In DDD, this is handled by:
+-Removing the concept of customer
+-Forcing both teams to use one single shared definition everywhere
++Modeling it in separate bounded contexts, each with its own precise definition
+-Storing it only in the billing database
+
+?An anti-corruption layer is used to:
+-Prevent SQL injection attacks
+-Detect corrupted files on disk
++Translate between two models so that one bounded context is not polluted by another's concepts
+-Compress network messages
+
+?A domain event is:
++Something meaningful that happened in the business domain, usually named in the past tense (e.g. OrderPlaced)
+-A mouse click in the user interface
+-A scheduled server reboot
+-An exception thrown by the runtime
+
+?Why is precise semantics of data important when systems exchange information?
+-Because semantics reduce the disk space used
++Because the same field name can be interpreted differently, causing silent errors between systems
+-Because semantics determine the color of the user interface
+-Because only binary data can be exchanged
+
+?The main goal of Master Data Management (MDM) is to:
+-Replace all transactional systems
++Provide consistent, authoritative and high-quality master data across the enterprise
+-Manage server hardware inventory only
+-Store application log files
+
+?Which of the following are typical examples of master data?
+-Temporary session tokens
++Customers, products and suppliers
+-HTTP request logs
+-CPU temperature readings
+
+?In MDM, a "golden record" is:
+-A record stored on a gold-plated disk
+-A record that can never be read
+-The first record ever inserted in a table
++The single, consolidated and most reliable version of a business entity
+
+?Who is typically responsible for the quality of a given master data domain?
+-Any end user who notices an error
+-The network administrator
++A data steward or data owner from the business side
+-The database engine
+
+?In a centralized (hub) MDM architecture:
+-There is no central component at all
++Master data are created and maintained in the central hub, and other applications consume them from it
+-Each application keeps its own master copy and never shares it
+-Master data are stored only in spreadsheets
+
+?Which set lists common data quality dimensions?
+-Latency, jitter, bandwidth, packet loss
+-Color, font, size, alignment
+-Inheritance, polymorphism, encapsulation, abstraction
++Completeness, accuracy, consistency, timeliness
+
+?What is the advantage of a common "pivot" exchange format between systems?
+-It doubles the number of interfaces to maintain
+-It removes the need for any documentation
+-It forces all systems to use the same database
++Each system maps only to the pivot format instead of to every other system, reducing the number of mappings
+
+?Deduplication (matching and merging) in MDM consists of:
+-Splitting one record into several
+-Copying every record twice for safety
+-Deleting all old records
++Detecting records that represent the same real-world entity and consolidating them
+
+?Why should a data referential keep the history of changes of an entity?
+-To make queries slower on purpose
+-To avoid storing the current state
+-Because history is required to compile the service
++To trace who changed what and when, and to reconstruct the state of the entity at a past date
+
+?BPMN is:
++A standard graphical notation (by the OMG) for modeling business processes
+-A container image format
+-A network protocol
+-A programming language for databases
+
+?In BPMN, an exclusive gateway means that:
+-A user must log in
+-All outgoing paths are taken in parallel
+-The process ends immediately
++Exactly one of the outgoing paths is taken, based on conditions
+
+?In BPMN, a parallel gateway is used to:
+-Call a REST API
+-Throw an error
++Split the flow into branches that run simultaneously, or synchronize them
+-Choose exactly one branch
+
+?What is the difference between orchestration and choreography of services?
+-Orchestration is for music applications only
+-There is no difference
+-Choreography always requires a single central database
++Orchestration uses a central coordinator; in choreography services react to events without a central controller
+
+?Low-code platforms allow:
++Building applications or workflows mostly through visual configuration with little hand-written code
+-Running code without any hardware
+-Compiling C# into JavaScript only
+-Writing code only in assembly language
+
+?Which is a well-known risk of uncontrolled low-code adoption?
+-Impossibility to model any process
++Shadow IT and dependence on a specific platform vendor
+-Mandatory use of mainframes
+-Too much hand-written code
+
+?Why is it beneficial to externalize business processes into a BPM engine?
+-It stores all process data in the user interface
++Processes can be changed and monitored without modifying and redeploying the business applications
+-It makes processes impossible to change
+-It removes the need for business processes
+
+?In BPMN, which task type represents work performed by a person?
+-Script task
+-Timer event
++User task
+-Service task
+
+?A Business Rules Management System (BRMS) is used to:
+-Manage user passwords
+-Monitor CPU usage
+-Compile .NET projects
++Define, store and execute business rules outside of the application code
+
+?DMN (Decision Model and Notation) is:
+-A DNS resolution protocol
++An OMG standard for modeling decisions, notably with decision tables
+-A type of SQL index
+-A .NET dependency manager
+
+?Which of the following is an example of a business rule?
+-The application is written in C#
+-The web server listens on port 443
++A 10% discount applies to orders above 1000 USD for loyal customers
+-The database uses UTF-8 encoding
+
+?What is the main drawback of hard-coding business rules inside applications?
++Every rule change requires modifying, testing and redeploying the code
+-Rules run faster than necessary
+-Rules become visible to all customers
+-Business users can change rules too easily
+
+?In a DMN decision table with the "Unique" hit policy:
++At most one rule can match for a given input
+-The first rule is always ignored
+-All matching rules are applied and summed
+-Rules are executed randomly
+
+?Who benefits most directly from externalized, readable business rules?
+-Only the database administrator
++Business experts, who can understand and validate (or even update) the rules themselves
+-Only the network team
+-Nobody; rules become harder to read
+
+?What is the difference between authentication and authorization?
+-Authorization happens only before authentication
+-They are synonyms
+-Authentication decides permissions; authorization checks the password
++Authentication verifies who the user is; authorization decides what the user is allowed to do
+
+?Role-Based Access Control (RBAC) grants permissions based on:
+-The user's IP address only
++The roles assigned to the user
+-The time of day only
+-The length of the password
+
+?Attribute-Based Access Control (ABAC) differs from RBAC because it:
+-Uses only usernames
++Evaluates policies on attributes of the user, the resource, the action and the context
+-Does not allow any policies
+-Works only for file systems
+
+?In the XACML architecture, which component evaluates policies and returns a Permit/Deny decision?
++Policy Decision Point (PDP)
+-Policy Enforcement Point (PEP)
+-Policy Information Point (PIP)
+-Policy Administration Point (PAP)
+
+?In the XACML architecture, the Policy Enforcement Point (PEP) is:
+-The database storing business data
+-The repository where policies are written
++The component that intercepts the request and enforces the decision returned by the PDP
+-The source of additional user attributes
+
+?OAuth 2.0 is primarily a framework for:
++Delegated authorization using access tokens
+-Encrypting hard drives
+-Load balancing HTTP traffic
+-Managing database schemas
+
+?OpenID Connect adds what on top of OAuth 2.0?
+-A graphical modeling notation
++An identity (authentication) layer, including the ID token
+-A database replication mechanism
+-A new transport protocol replacing HTTP
+
+?A JSON Web Token (JWT) is:
++A compact, signed token containing claims about a subject
+-A JavaScript framework
+-A database table format
+-A type of web server
+
+?Open Policy Agent (OPA) is:
+-A front-end UI library
+-A relational database
++A general-purpose policy engine whose policies are written in the Rego language
+-An identity provider that stores passwords
+
+?The principle of least privilege states that:
+-All users should be administrators
+-Only anonymous users have access
++Users and services get only the permissions strictly needed for their tasks
+-Permissions should be granted permanently to everyone
+
+?What is a key benefit of externalizing authorization from business applications?
+-Passwords can be stored in plain text
++Access policies are centralized, consistent, auditable and can change without redeploying applications
+-Each application can invent its own incompatible rules
+-Authorization checks are no longer needed
+
+?When decomposing a system into services, the recommended main criterion is:
++Business capabilities / functional responsibilities
+-The alphabetical order of class names
+-The number of developers in each team
+-The size of source files
+
+?Good modular decomposition aims for:
++High cohesion inside modules and low coupling between them
+-One module per database column
+-Maximum shared state between modules
+-Low cohesion and high coupling
+
+?Several services reading and writing directly into the same database tables is considered:
+-A requirement of REST
+-The best way to ensure independence
++An anti-pattern, because it creates hidden coupling between services
+-A form of the Open/Closed Principle
+
+?Where should validation of the data of a business entity (e.g. an author) primarily reside?
+-Only in the user's browser
++In the data referential service that owns that entity
+-In the network firewall
+-In every client application separately and differently
+
+?In a well-decomposed system, each service:
+-Duplicates the logic of all other services
+-Must be deployed together with every other service
+-Shares its private database with all other services
++Owns its data and exposes it only through its interface
+
+?Which set of responsibilities is typically separated out of business applications in the target architecture?
+-Routers, switches, cables and firewalls
+-Compilers, linkers, debuggers and editors
++Data referentials (MDM), business rules (BRMS), business processes (BPM) and identity/authorization (IAM)
+-CSS styles, images, fonts and icons
+
+?For a non-differentiating capability such as identity management, the recommended approach is usually to:
+-Develop a fully custom solution from scratch
+-Skip the capability entirely
++Plug in a standard, proven external module through standard protocols
+-Copy the code of another company
+
+?In a "build vs buy" decision, what should a company typically build itself?
++The core business capabilities that differentiate it from competitors
+-Its own database engine
+-Its own email server protocol
+-Its own operating system
+
+?Keycloak is an example of:
+-A BPMN modeling tool
++An open-source identity and access management (IAM) solution
+-A document-oriented database
+-A CSS framework
+
+?CMIS is a standard that enables:
+-Load balancing of web servers
+-Compilation of C# code
++Interoperability with electronic document / content management systems
+-Real-time video streaming
+
+?A webhook is:
++An HTTP callback by which a system notifies another system when an event occurs
+-A fishing tool used by network administrators
+-A browser extension
+-A database trigger that deletes data
+
+?Which design pattern is commonly used to connect an external module whose interface does not match the one expected by the system?
++Adapter
+-Memento
+-Builder
+-Singleton
+
+?Why is it important that external modules are connected through standard protocols (e.g. OpenID Connect, CMIS, BPMN)?
+-So that no documentation is needed
+-So that the vendor can lock the customer in
++So that a module can be replaced by another compliant product with minimal impact
+-So that modules cannot be upgraded
+
+?Which ASP.NET Core project type is most appropriate for implementing a data referential exposed over HTTP?
+-Console game template
+-WPF desktop application
+-Windows Forms application
++ASP.NET Core Web API
+
+?In a "write-only" (append-only) data referential, modifications are:
+-Applied by deleting and recreating the whole database
+-Never stored
++Recorded as successive changes so that the full history is preserved, instead of overwriting previous values
+-Only kept in memory
+
+?Event sourcing means that:
++The state of an entity is derived from the ordered sequence of events/changes that happened to it
+-Events are sent only by email
+-The database stores only the latest value and no history
+-All events are deleted after processing
+
+?CQRS (Command Query Responsibility Segregation) means:
+-Running queries only on Sundays
+-Using one SQL query for every command
+-Encrypting queries and commands
++Separating the model used to change data (commands) from the model used to read data (queries)
+
+?In ASP.NET Core, partial updates in the JSON Patch (RFC 6902) format are typically received as which type?
+-DbContext
+-IHostedService
+-HttpClient
++JsonPatchDocument
+
+?Which of the following is a valid JSON Patch (RFC 6902) operation?
+-overwrite_table
+-merge_into
++replace
+-update_all
+
+?After successfully creating a resource, an ASP.NET Core controller usually returns:
+-Ok() with status 200 and no location
+-NotFound()
+-BadRequest()
++CreatedAtAction(...), producing 201 Created with the location of the new resource
+
+?The [ApiController] attribute in ASP.NET Core provides, among other things:
+-Automatic database creation
+-Automatic compilation to JavaScript
++Automatic HTTP 400 responses when model validation fails
+-Automatic user interface generation
+
+?Which dependency injection lifetime creates one instance per HTTP request in ASP.NET Core?
+-Static
+-Singleton
+-Transient
++Scoped
+
+?A document-oriented database such as MongoDB stores data as:
+-Plain CSV files
+-Fixed rows in strictly typed tables only
++Flexible JSON-like (BSON) documents grouped in collections
+-Images
+
+?Swashbuckle / Swagger UI in an ASP.NET Core API is used to:
++Generate the OpenAPI description and an interactive documentation page for the API
+-Host the API in production
+-Replace unit tests
+-Encrypt the database
+
+?Why should list endpoints of a data referential support pagination?
+-To make the API harder to use
+-Because HTTP cannot return more than 10 items
+-To hide data from administrators
++To limit the size of responses and keep performance acceptable with large data sets
+
+?OData is:
+-A relational database engine
+-A front-end CSS library
+-An authentication protocol
++A standard protocol for building queryable REST APIs (e.g. $filter, $orderby, $top, $skip)
+
+?Why do ASP.NET Core controllers usually use async/await for database queries?
+-Because synchronous code cannot compile
+-To disable exception handling
+-To make the code run on the client
++To free server threads while waiting for I/O, improving scalability
+
+?Which HTTP status code means that the request succeeded but there is no content to return?
+-201 Created
+-200 OK
++204 No Content
+-400 Bad Request
+
+?Using ETags with the 304 Not Modified response allows:
+-Encrypting the response body
+-Servers to delete outdated resources
++Clients to reuse cached data when the resource has not changed
+-Users to log in without a password
+
+?In a data referential that keeps history, a query that returns the state of an entity at a given past date is useful for:
+-Speeding up writes
+-Changing the past values
++Auditing and reconstructing what was known at that moment
+-Deleting old data
+
+?With CQRS, a read model is often:
+-The same object used for every write operation
++A projection optimized for queries, built from the data written by the command side
+-A user interface component
+-A log file
+
+?Which LINQ method is used to filter a collection by a condition in C#?
+-Select
+-OrderBy
++Where
+-Aggregate
+
+?What is the purpose of a Dockerfile?
+-To write unit tests
+-To define DNS records
++To describe step by step how to build a container image
+-To store the application's database
+
+?What is the benefit of a multi-stage Docker build for a .NET application?
++The SDK is used only to build, while the final image contains only the smaller runtime and published output
+-It makes the image larger for safety
+-It runs the application on several machines at once
+-It removes the need for a runtime
+
+?Docker Compose is used to:
+-Compose music for applications
+-Replace Git
++Define and run multi-container applications (e.g. API + database) from a single YAML file
+-Compile .NET code
+
+?What is the difference between a container image and a container?
+-They are exactly the same
+-Images run only on Windows
++An image is a read-only template; a container is a running instance of an image
+-A container is a template; an image is a running process
+
+?In Kubernetes, the smallest deployable unit is:
+-A node
+-A cluster
+-A namespace
++A pod
+
+?How is configuration (e.g. a database connection string) best supplied to a containerized ASP.NET Core service?
+-By hard-coding it in the source code
+-By editing the compiled DLL
+-By typing it manually after each start
++Through environment variables or external configuration, without rebuilding the image
+
+?Why is a Docker volume used for a database container?
+-To increase CPU speed
+-To encrypt network traffic
+-To make the container start faster
++To persist data beyond the lifetime of the container
+
+?A health check endpoint in a service allows:
++Orchestrators and load balancers to detect whether the service is running correctly
+-Users to check their medical data
+-Developers to skip testing
+-The database to be backed up
+
+?Horizontal scaling means:
+-Splitting the database into columns
+-Making the screen wider
+-Adding more RAM to a single server
++Adding more instances of a service to share the load
+
+?When an entity in one referential refers to an entity managed by another referential (e.g. a book and its author), it should preferably:
+-Ignore the relationship
++Store a reference (identifier/URI) to the other entity rather than a full copy of its data
+-Access the other referential's database directly
+-Copy all the data of the other entity and maintain it separately
+
+?Eventual consistency means that:
++Data replicated across services may be temporarily different but converge to a consistent state
+-Data are always perfectly consistent at every instant
+-Data are never consistent
+-Consistency is checked only once a year
+
+?Instead of distributed transactions across several services, modern architectures commonly use:
+-Manual copying of data by users
++Events and compensating actions (sagas)
+-Shared memory between servers
+-A single global lock on all databases
+
+?Building the second referential with the same structure and patterns as the first one mainly brings:
+-The need for a new programming language
++Consistency, reuse and easier maintenance across referentials
+-Stronger coupling between the two databases
+-More technical debt
+
+?When the first referential is temporarily unavailable, a well-designed second referential should:
++Degrade gracefully (e.g. timeouts, retries, circuit breaker) instead of failing completely
+-Delete its own data
+-Start writing into the first referential's database
+-Block all requests forever
+
+?The circuit breaker pattern is used to:
+-Encrypt traffic between services
+-Compress HTTP responses
+-Cut the power supply of servers
++Stop calling a failing dependency for a while to avoid cascading failures
+
+?In the target architecture, how should a graphical user interface access business data?
+-By reading the services' log files
+-By sharing memory with the services
++Through the APIs of the data referential services
+-By connecting directly to the services' databases
+
+?Blazor is:
+-A NoSQL database
+-An identity provider
+-A container orchestrator
++A .NET framework for building interactive web user interfaces with C# and Razor components
+
+?CORS (Cross-Origin Resource Sharing) must be configured on an API when:
+-The database is in the same container
++A web page served from one origin needs to call the API hosted on another origin from the browser
+-The API is called only from another server
+-The API uses only the GET method
+
+?Why should business logic not be placed in the user interface?
+-Because user interfaces cannot contain code
++Because the same logic would have to be duplicated in every client and could be bypassed
+-Because it is forbidden by HTTP
+-Because business logic slows down CSS
+
+?A Single Page Application (SPA) is:
++A web application that loads once and then updates the page dynamically by calling APIs
+-An application with only one user
+-A website with only one HTML element
+-A server-side batch job
+
+?Which change to a JSON API response is usually backward compatible?
++Adding a new optional field
+-Renaming an existing field
+-Removing an existing field
+-Changing a field's type from number to string
+
+?Which is a common strategy for API versioning?
++Including the version in the URL path, e.g. /api/v2/authors
+-Never documenting the version
+-Deleting the previous version without notice
+-Changing the server's IP address for each version
+
+?The "tolerant reader" principle recommends that API clients:
+-Fail whenever an unexpected field appears
++Ignore unknown fields and depend only on the data they actually need
+-Read every field of every response
+-Reject responses larger than 1 KB
+
+?Before removing an old API version, a responsible approach is to:
++Mark it as deprecated, communicate a timeline and give clients time to migrate
+-Remove it immediately without notice
+-Change its behavior randomly
+-Rename it secretly
+
+?Extending a system through standard interfaces rather than modifying existing code mostly respects which principle?
+-Big-bang rewrite principle
+-Single Responsibility Principle only for UI
++Open/Closed Principle
+-Principle of maximum coupling
+
+?How can a data referential notify a business process engine that an entity has changed, without being tightly coupled to it?
+-By sending an email to a developer
++By publishing an event or calling a registered webhook
+-By writing directly into the process engine's database
+-By restarting the process engine
+
+?In the publish/subscribe messaging pattern:
++Publishers send messages to a topic without knowing which subscribers will receive them
+-Messages are always lost
+-Only one subscriber is allowed per system
+-Each sender must know the address of every receiver
+
+?Why should message consumers be idempotent?
+-Because messages are never delivered
+-Because only one consumer can exist
++Because with at-least-once delivery the same message may be received more than once
+-Because idempotency makes messages smaller
+
+?In a BPMN process, which element is typically used to call a REST API of a data referential automatically?
+-Lane
+-User task
+-Manual task
++Service task
+
+?Asynchronous messaging (e.g. with a message broker such as RabbitMQ) between services mainly provides:
+-Direct access to the receiver's database
+-Guaranteed instant response to every request
++Temporal decoupling: sender and receiver do not need to be available at the same time
+-Removal of all network traffic
+
+?A saga in distributed systems is:
+-A type of database index
++A sequence of local transactions with compensating actions to undo steps if a later step fails
+-A very long log file
+-A front-end routing library
+
+?In a well-aligned and well-decomposed information system, a change in one business function should:
+-Require modifying every application in the system
++Impact mainly the component responsible for that function, keeping the change localized
+-Require a full rewrite of the system
+-Be impossible to implement
+
+?When a business rule is externalized in a BRMS and needs to change, the typical action is to:
+-Rewrite and recompile all applications
+-Reinstall the operating system
++Update the rule in the rules engine, without modifying and redeploying the business applications
+-Change the database schema
+
+?Why is impact analysis performed before modifying a system?
+-To avoid writing any documentation
+-To decide the color of the new screens
+-To increase technical debt
++To identify which components, interfaces and data will be affected by the change
+
+?Automated regression tests in a CI/CD pipeline help to:
++Detect quickly that a modification has broken existing behavior
+-Make deployments impossible
+-Remove the need for code reviews completely
+-Hide bugs from users
+
+?Blue-green deployment consists of:
+-Deleting the old version before testing the new one
++Running the new version alongside the old one and switching traffic once it is validated
+-Deploying only on weekends
+-Painting the user interface blue and green
+
+?Feature flags (feature toggles) allow:
+-Encrypting configuration files
+-Translating the application into other languages
++Enabling or disabling functionality at runtime without redeploying the code
+-Removing all old features automatically

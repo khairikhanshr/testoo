@@ -1,0 +1,3021 @@
+?Choose the option that lists the four functions of computing in the order that computers perform those functions.
+-Retrieval Input Processing and Output
++Input, Processing, Storage, and Output
+-Retrieval Input Transfer and Output
+-Input Storage Processing Output
+
+?Operating systems enable computing devices of the same type to consistently manage common tasks. Select the answer that describes the operating system that focuses on a single task, providing split-second response times known as low latency .
++Embedded operating system
+-Multitasking operating system
+-Batch operating system
+-Distributed operating system
+
+?Select the answer that identifies the operating system generation compatible with multiple computer systems and featured processor timesharing.
++Third generation (1965 to 1980)
+-First generation (1945 to 1955)
+-Second generation (1955 to 1965)
+-Fourth generation (1980 to present)
+
+?Which type of computer is the fastest and primarily used for complex mathematical and analytical computations?
++Supercomputers
+-Minicomputers
+-Mainframe Computers
+-Microcomputers
+
+?Fill in the blank. __________________ are physical objects that have sensors, processing ability, software, and other technologies that can exchange data with other devices and systems over the Internet or other communications networks.
+-Portable gaming devices
+-Mobile devices
++Internet of Things (IoT) devices
+-Servers
+
+?Select the option that only includes computers that are software updatable but are generally not hardware upgradeable.
+-Laptops Servers and mobile phones
+-Servers workstations and mobile Phones
+-Workstations IoT devices and laptops
++Mobile phones, IoT devices, and portable gaming devices
+
+?Binary numbers can take up a lot of space. Hexadecimal formatted numbers use less space, making them easier to display. Please select the options that use hexadecimal notation.
++IP addresses
+-Website URLs
++Color
++MAC addresses
+
+?Select the method you would use to convert binary numbers to decimal numbers.
+-Divide your starting number by four and divide each remainder by four until your remainder equals zero
+-Divide your starting number by 2 and divide each successive remainder by two until the remainder equals zero
++Use the doubling method, starting with the leftmost number
+-Use the doubling method starting with the right-most number
+
+?Select the option that describes the easiest way to maximize the size of a window.
+-Press the Alt and Tab keys simultaneously
+-Click the double box icon
+-Click the minus icon
++Click the box icon
+
+?How do you switch between open applications quickly in Windows?
+-Use the Windows Search box
++Press the ALT and Tab keys simultaneously
+-Click each window on the desktop
+-Right-click the taskbar
+
+?Which of the following is considered an internal component of a computer? (Please select all that apply.)
+-Keyboard
++Random Access Memory (RAM)
++CPU
+-Mouse
+
+?Your friend has a business and needs a new printer for customer receipts. __________ printers heat specially coated paper to turn sections black and are used in point-of-sale terminals and fax machines.
+-LED
++Thermal
+-Inkjet
+-Laser printer
+
+?The most-used input device, used primarily to input data and move the cursor, is the _____________.
+-Keyboard
+-Touchpad
++Mouse
+-Joystick
+
+?What are three popular methods for including a touchpad device as part of a laptop?
+-USB serial port HDMI cable
+-DisplayPort USB serial port
+-Parallel port serial port Bluetooth
++Built-in, USB, and WiFi
+
+?Before beginning the process to upgrade or add hard drive storage, what is the most important task to perform?
+-Turn off power to the machine
+-Format the new hard drive
++Back up your data
+-Tighten the screws so that the hard drive won’t rattle in the case
+
+?Select the response that places the steps in the correct order for adding a new hard drive to a computer. 1) Back up your data. 2) Remove the old hard drive. 3) Turn off power to the computer. 4) Use Device Management to configure the new drive. 5) Install the new hard drive.
+-1 2 3 4 5
+-3 2 1 4 5
++1, 3, 2, 5, 4
+-1 3 2 4 5
+
+?True or false? Data is written to optical discs through a laser pressing that creates recessed areas (known as pits) and raised areas (known as lands).
++True
+-False
+
+?Which of the following is true about external hard drives?
+-External hard drives are generally smaller than internal hard drives
+-External hard drives are generally slower than internal hard drives
++Most external hard drives connect to a computer using a USB or eSATA connection
+-External hard drives are generally optical drives
+
+?A display device is a hardware component that outputs visual information to a user, such as text, images, or videos on a screen. Select the devices that meet the definition.
+-Printers
++Television sets
++Monitor
+-Stylus
+
+?Audio devices refer to components that reproduce, record, or process sound. Select the devices that match this definition.
+-Monitor
++Microphone
+-Printers
++Speakers
+
+?___________________ enables communication between two or more entities and can be either physical or software.
+-A connector
+-A pronged plug
+-A port
++An interface
+
+?What type of port allows hot swapping and is the most popular port to connect external storage devices such as external hard drives to computers?
+-The FireWire port
++The eSATA port
+-The Thunderbolt port
+-The PS/2 port
+
+?What is the latest and most widely used interface for digital audio and video for televisions, Blu-ray players, computers, and other consumer electronics?
+-Digital Visual Interface (DVI)
++High Definition Multimedia Interface (HDMI)
+-Thunderbolt
+-DisplayPort
+
+?Sound cards have a__________________ to help external analog devices connect and communicate with the computer.
+-USB converter
+-Bluetooth converter
+-game port converter
++digital-to-analog converter
+
+?Select the option that includes commonly found sound card audio connections.
+-USB green analog line in blue line out
+-MIDI 15-pin connector and USB connector
+-Thunderbolt USB A and blue line out connector
++Light blue analog line in, lime green audio line out, and a pink microphone connection in
+
+?True or false? Wireless connections offer faster speeds of up to 5 gigabits per second compared to wired connections that have a peak speed of about 1 gigabit per second.
+-True
++False
+
+?What type of wireless connector connects two devices over a short range and can transmit large streams of data?
+-Wi-Fi
++Bluetooth
+-Radio Frequency Identification (RFID)
+-Near Field Communication (NFC)
+
+?True or false? Printers require software, known as drivers, for the computer and the printer to be able to communicate with each other.
++True
+-False
+
+?Select the three options necessary to connect to a network printer.
++Verify your computer has a network connection
++Access your operating system’s printer and scanner settings
+-Plug in the printer cable and screw into the local computer
++If you don’t see the network printer you want to connect to, use the additional Windows search options
+
+?What component of the Windows operating system allows users to view and control the hardware attached to the computer?
+-IP-based peripherals
+-Plug and Play (PnP)
+-Local area network (LAN)
++Device Manager
+
+?When you’re working with a computer, which term identifies the main printed circuit board?
+-Southbridge
+-Northbridge
++Motherboard
+-Chipset
+
+?Which chipset directly connects to the CPU and is responsible for tasks that require the highest performance?
+-Peripheral Component Interconnect Express (PCIe)
++Northbridge
+-Integrated circuit
+-Southbridge
+
+?What is a key characteristic of a solid state drive (SSD)?
+-Needs disk defragmentation to maintain performance
++Typically provides faster access to the data
+-Connects to the motherboard using a ribbon
+-Has moving parts, including platters and read/write heads
+
+?Which of the following statements best describes the difference between a traditional hard disk drive (HDD) and a solid-state drive (SSD)?
+-SSDs dominate the desktop and laptop market because they are cheaper than HDDs
+-Both HDDs and SSDs require regular defragmentation to maintain performance
+-HDDs provide faster data access times than SSDs
++HDDs use spinning platters and moving read/write heads, while SSDs store data on non-volatile flash memory with no moving parts
+
+?Which statement is true about graphics processing units (GPUs)?
++GPUs are specialized processors that perform the processing tasks necessary to display or render graphics
+-GPUs are used almost exclusively by the video game industry
+-GPUs process pieces of data one at a time
+-These specialized processors send audio signals to output devices
+
+?A sound card is an integrated circuit that generates a signal and sends it to a computer’s _______________.
+-Integrated audio
++Speakers
+-Monitor
+-Musical Instrument Digital Interface (MIDI)
+
+?Your user needs to perform data modeling tasks with improved visualizations. What type of expansion card would support their needs?
+-A network interface card (NIC)
++An accelerated graphics card
+-Video capture card
+-An interface card
+
+?Which device receives data from your Internet service provider (ISP) through the phone lines, optical fiber, or coaxial cable in your home (depending on your service provider) and converts the data into a digital signal?
+-The router
+-The Peripheral Component Interconnect Express (PCIe) connection
++The modem
+-The network interface card (NIC)
+
+?What method cools computer components by slowing the speed at which a component, such as the processor, operates?
++Passive cooling
+-Unforced convection
+-Heat sink compound
+-Static cooling
+
+?True or false? Fans, radiators, and other elements dissipate the accumulated heat energy, flowing heat away from vital internal parts, so those parts aren’t damaged by the heat generated inside the computer.
++True
+-False
+
+?You are collaborating with a user who wants a different workstation—evaluating the user’s workstation requirements involves what considerations? Select all that apply.
++Asking the user about ergonomic accommodations
++Asking the user about the work locations
++Asking the user how many peripherals they use
+-The user’s brand preferences
+
+?You’re assisting a user with many loose cables at his workstation. Select the option that describes a practice used for good cable management:
+-Only using wireless devices
+-Using as few devices with cables as possible
++Collecting and tying cables together
+-Use of the Device Manager
+
+?You’ve installed Windows 10 on a new workstation, and you are setting up new user accounts. Select the option that includes all three account types you can set up.
+-Administrator Restricted Other
++Administrator, Standard, Other
+-Administrator Standard Adjunct
+-Administrator Standard Restricted
+
+?Choose the keyboard shortcut option that captures an entire screen on a macOS computer.
+-Command+ Shift+ 5
+-Command+ Shift+ 4
++Command+ Shift+ 3
+-Command+ Shift+ 6
+
+?Select the option that identifies the keyboard command that captures only the active window when using a Microsoft Windows 10 computer.
++Press the ALT +PRT SCR key simultaneously
+-Press the PRT SCR key
+-Press the Ctrl, Alt, and Prt Scr keys simultaneously
+-Press the PRT key
+
+?Select the option that describes recommended file naming practices.
+-File names should be as descriptive as possible include at least one number one special character and use spaces in the name
+-File names should always include dates that use forward or back slashes
+-File names should consist of less than 50 characters be as descriptive as possible and avoid including spaces
++File names should be as descriptive as possible, preferably 25 characters or less, with no spaces
+
+?Select the command option for files and folders that temporarily places a copy on the clipboard so you can move the file to a new location.
+-Edit
+-Move
++Cut
+-Copy
+
+?Select the option that matches the last step in the CompTIA Troubleshooting Model.
+-Implement preventive measures
+-Implement the solution
+-Verify full system functionality
++Document findings, lessons learned, actions, and outcomes
+
+?Select the answer that correctly fills in the blank. ________________ is having a plan to deal with difficult situations, so an organization can continue to function with as little disruption as possible.
+-Disaster recovery
+-Fault tolerance
++Business continuity
+-Redundancy
+
+?Select two considerations for planning a backup strategy.
++Cost
+-Differential
+-The competitor’s backup strategy
++Method
+
+?Select the answers that fill in the blanks. The four functions of computing are _______, ________, ________, and _________.
++input, processing, output, storage
+-intake processing output retention
+-input production output retention
+-input processing transformation storage
+
+?While multiple types of computing devices can access networks, only __________________ are generally installed as stand-alone units on networks, enabling shared access to files, data, and media such as movies, videos, and sound clips.
+-Internet of Things (IoT) devices
+-mobile devices
+-workstations
++servers
+
+?What is the base notational system for "computer speak" and programming in bits?
+-Decimal notation
+-Hexadecimal notation
++Binary notation
+-Interactive notation
+
+?Users experience screens that "freeze" or stop working, browser tabs that malfunction and close, out-of-memory and other on-screen errors, including the infamous "blue screen of death." Select the two ways you can diagnose the cause of these RAM errors.
++In the Windows Taskbar search field, type "Windows Memory Diagnostic," and run the diagnostic process
+-On Windows 10 computers open the Performance Manager and view the Memory section
+-Uninstall a RAM module
++On Windows 10 computers, open the Task Manager, select the Performance tab, and view the Memory section
+
+?True or false? A computer's output device is hardware that converts information into a human-readable form. Without an output device, there's no way for a human to determine what the computer is doing.
++True
+-False
+
+?You are the IT Support person responsible for purchasing a new SATA hard drive for a business analyst user. Select the three hard drive characteristics that will affect your purchase.
++Transfer rate
++Access time
++Spin speed
+-Connector type
+
+?You get a request to help a user who says that they are having issues with the cursor movement. Select the two options that describe what you would do to help the user troubleshoot and fix their cursor issues.
+-Check the computer's network connection
++Check the mouse's performance and consider updating its driver
+-Change out the monitor
++Check the keyboard connection and consider updating its driver
+
+?You received a support call that a new monitor is not working with an existing computer. Select the option that describes the operating system function you would use to troubleshoot this issue.
+-Windows Memory Manager
+-Device Manager
+-Windows Performance Manager
++Settings and System Display
+
+?What type of port was built by a consortium of seven companies to replace the many varieties of connectors available in the market with a simple-to-use, fast connector now used for multiple devices and peripherals?
+-The FireWire port
+-The eSATA port
+-The Thunderbolt port
++The USB port
+
+?True or false? The processing power available from the graphics processing unit (GPU) affects on-screen graphics display quality.
++True
+-False
+
+?Select the statement that describes the benefits of wired connections.
+-Wired and wireless networks offer equal security options to prevent hacking and data theft from external sources
++Wired networks are more reliable for mission-critical applications because they offer consistent connectivity and speed
+-Wired networks offer high speeds and are easy to set up and operate
+-Wired networks are more prone to radio interference, resulting in less network stability
+
+?What type of device requires a local area network (LAN) or Internet installation and connection to function?
++IP-based peripheral
+-Keyboard or mouse
+-Device Manager
+-Plug and Play device
+
+?Which form of memory is considered the fastest?
+-Double Data Rate Synchronous Dynamic Random-Access Memory (DDR SDRAM)
+-Synchronous Dynamic Random-Access Memory (SDRAM)
+-Dynamic Random-Access Memory (DRAM)
++Double Data Rate Fourth Generation (DDR4)
+
+?Which GPU component determines how efficiently the GPU can store and retrieve high-resolution textures during real-time rendering?
++VRAM
+-Memory interface
+-GPU cores
+-Cooling system
+
+?What type of graphics processing unit (GPU) provides energy-efficient, cost-effective graphic displays suitable for computer users who perform general office work?
+-Dedicated GPU
++Integrated GPU
+-Upgradeable GPU
+-Discrete GPU
+
+?What type of cooling method fills gaps between the central processing unit (CPU) and other heat-generating components, enabling dissipation of the excess heat?
+-Liquid-based cooling system
+-Active cooling
+-Passive cooling
++Heat sink compound
+
+?True or false? Windows 10 allows you to set up a user without a Microsoft account by creating a user ID and password, then providing answers to three security questions.
++True
+-False
+
+?Select the three operating system platforms that provide full and partial screen capturing capabilities using keyboard commands.
++Chromebook
+-Android
++Windows 10
++MacOS
+
+?Which file security property enables the hidden attribute, making the file inaccessible to ordinary computer users?
+-Archive attribute
+-Hidden attribute
++System attribute
+-Read-only attribute
+
+?What is the first step to take when troubleshooting an issue on your computer?
++Gathering information on the issue
+-Establishing a plan of action
+-Triaging the problem
+-Identifying symptoms
+
+?What kind of platform includes devices like personal computers and laptops that run operating systems like Windows, macOS, and Linux?
++Desktop
+-Web-based
+-Computing
+-Mobile
+
+?What is a benefit of using a cross-platform application over a single-platform application?
+-Performance and speed of the app may vary due to differences in platforms
+-Longer development time
++Lower cost of software development, which can happen over a shorter time
+-Better development time but slower speeds
+
+?What kind of software contains free source code that can be freely copied, modified, and redistributed?
++Open source software
+-Freeware
+-Closed-source software
+-Commercial software
+
+?What is an example of open source software being used in closed-source, proprietary software?
+-Adobe Photoshop offers its closed-source software for free
+-A developer uses open source code to write an application that can be edited, modified, and redistributed for free
++Chromium open source code is used in combination with closed-source code by the web browser Microsoft Edge
+-The open source Linux operating system is downloaded, installed, and used without limits on Microsoft Windows computers
+
+?Which of the following is a definition of a software license?
+-A software license states how much the application costs where you can purchase it and what the product keys are
+-A software license states that users can disagree with the license and continue using the software
+-A software license specifies when updates will be released
++A software license specifies who owns the software, outlines copyrights for the software, and specifies the terms and duration of the license
+
+?What are unique, long sequences of numbers that certify that your copy of software is original?
+-One-time licenses
++Product keys
+-Single-use licenses
+-Software licenses
+
+?In version number 10.8.04, what do the numbers mean?
+-The number set follows the semantic numbering pattern
+-The numbers are a unique set of numbers like a product key or a serial number
++Version numbers indicate when the software was released, when it was updated, and if any minor changes or fixes were made to the software
+-The numbers are identifiers for who created the software and whether the software is open source or closed source
+
+?How do you uninstall an application in macOS?
+-Right-click the application and select Uninstall from the menu
++Move the file or icon from the Applications folder to the trash can, and then empty the trash can to ensure that the application has been removed
+-From the online store select the appropriate vendor and select Install
+-You do not need to uninstall software if you do not plan to use it anymore
+
+?What type of software is made up of the programs and applications that we use every day to complete daily tasks?
+-Business software
++Productivity software
+-Utility software
+-Collaboration software
+
+?Which of the following file types is a Microsoft Word text file saved as?
+-Compressed
+-Executable
+-Image
++Document
+
+?What is the primary function of natural language processing (NLP) in a chatbot system?
+-It controls the database for inventory and order updates
+-It verifies user identity with account and pin numbers
+-It manages cloud infrastructure for chatbot hosting
++It converts user input into machine-understandable data
+
+?Which of the following are reasons to update your web browsers? (Select three.)
++To take advantage of new browser features
++To enhance website compatibility
++To improve security
+-To adhere to legal requirements
+
+?What advancement sets generative AI chatbots apart from rule-based chatbots?
+-They do not use NLP or machine learning
+-They only perform simple, basic tasks
++They engage in context-aware conversations
+-They only follow fixed pre-written scripts
+
+?A florist wants to automate customer flower orders through a website pop-up, instant messaging, and voice calls. Which chatbot feature will best enable this?
+-Ability to run only through one social media platform
+-Ability to work only with manual data entry by employees
+-Ability to block all customer messages outside business hours
++Ability to integrate with multiple communication channels
+
+?Which statement best describes discriminative AI models?
+-They create new content using existing training data
++They distinguish data classes based on decision boundaries
+-They only generate text and image-based output forms
+-They simulate human creativity through deep learning tools
+
+?Which of the following are the benefits of disabling JavaScript in your Web browser? (Select two.)
++Accelerated browsing speed
+-Enables the full browsing experience for videos, media, maps, and so on
++Improved security
+-Ensures your browser will successfully view and load pages correctly
+
+?A company wants an AI system that can produce new product images from text prompts. Which AI approach is most suitable?
+-Discriminative AI using binary classifiers
+-Predictive AI using linear regression models
+-Analytical AI using static database queries
++Generative AI using transformer-based models
+
+?_________________ is a software licensing and delivery model in which software and applications are centrally hosted and licensed on a subscription basis.
+-Network as a Service or NaaS
+-Platform as a Service or PaaS
++Software as a Service, or SaaS
+-Infrastructure as a Service or IaaS
+
+?Which application architecture model consists of multiple tiers, one of which could be reserved purely as a security tier?
+-Two-tier model
+-One-tier model
++N-tier model
+-Three-tier model
+
+?Which phase of the Software Development Lifecycle (SDLC) is when the developers start the coding process after the design document is baselined?
++The implementation phase
+-The deployment phase
+-The design phase
+-The requirement analysis and planning phase
+
+?What concept do software developers use to reference a program component such as a stored value, method, interface, or class by assigning a custom-named label to it?
+-container
+-variable
++identifier
+-constant
+
+?Which of the following concepts is a piece of structured, stand-alone, and reusable code that performs a single specific action?
+-a vector
+-an array
+-a container
++a function
+
+?Which one of the following is an example of a compiled programming language?
++Java
+-HTML
+-JavaScript
+-Python
+
+?True or false? Compiled programming languages are versatile and can be used across platforms as long as there is the correct interpreter.
+-True
++False
+
+?Which one of the following only applies to interpreted programming languages?
++A smaller program, normally scripted code, that must be created and repeated every time the code is run
+-Better for programs installed on the computer or device
+-More difficult to write in but creates faster applications
+-Available to users who have the same operating system or a device that understands the same language
+
+?Which one of the following only applies to compiled programming languages?
+-A smaller program normally scripted code
+-Better for websites and smaller processes that need to be repeated
++Takes longer to write the code, but it runs faster
+-Easier to learn and use but requires an interpreter that can translate the source code into machine code
+
+?True or false? A high-level programming language uses the common English language to make its code more understandable and to increase the speed of coding and debugging programs.
++True
+-False
+
+?Which one of the following is an example of a low-level programming language?
++ARM
+-Pascal
+-SQL
+-Python
+
+?Which of the following is a type of programming logic with only two values, "true" or "false", and is used in both branching and looping programming logic?
+-“if-then-else” statement
++Boolean expression
+-“And-do-while” loop
+-Branching statements
+
+?Which of the following is correct about using a flowchart to organize code?
+-It is an implementation of an algorithm in the form of annotations and informative text written in plain English
+-It is more efficient for larger programming projects
++It is a pictorial representation of an algorithm, showing boxes of various shapes and colors connected by arrows
+-It helps explain exactly what each line of a program should do making the code construction phase easier for the programmer
+
+?Your boss has asked you to create visual diagrams that illustrate how to connect a monitor to a personal computer. What type of category of software is the visual diagramming program that you will use?
+-Collaboration software
+-Utility software
+-Business software
++Productivity software
+
+?What permission gives a user the right to perform an activity, such as create, alter, or drop, on a specific type of object within a database?
+-Database permissions
++System permissions
+-Object permissions
+-Individual permissions
+
+?Which one of the following is associated with closed source software?
++A company or individual owns the rights to the source code and software
+-It can sometimes be used in commercial software, which is usually developed for profit, but can also include freeware
+-Users don’t have to pay to download, install, or use the software
+-The source code is available to be edited, modified, and redistributed
+
+?A retail company wants to improve its online recommendation engine. They want to analyze customer browsing history, purchase behavior, and real-time interactions to suggest personalized products instantly. The system must process high volumes of varied data (such as clickstreams, product views, and transaction logs) in real time and scale with increasing traffic. Given the company’s needs, which of the following combination of technologies would be most appropriate to implement their big data solution?
+-MongoDB and CSV files
+-Hadoop Distributed File System and MapReduce
+-Microsoft Excel and MySQL
++Apache Kafka and Apache Spark
+
+?Which is the most common way to create dynamic web pages using ‘client-side scripting’?
+-Python
+-XML
++JavaScript
+-Java
+
+?This database fundamental is made up of primary keys, which are the rules enforced on the data columns, certifying that the values in any column row do not repeat.
+-A query
+-A schema
+-A parameter
++A constraint
+
+?Which one of the benefits of using a cross-platform application over a single-platform application?
+-Performance and speed of the app may vary due to differences in platforms
+-Better performance and faster speeds
+-Longer development time
++Lower cost of software development, which can happen over a shorter time
+
+?Which of the following types of analytics provides actionable recommendations to help businesses decide the best course of action?
+-Diagnostic analytics
++Prescriptive analytics
+-Descriptive analytics
+-Predictive analytics
+
+?What are small pieces of text-based data that contain information about your computer when browsing a website?
+-Browser caches
+-IP addresses
++Cookies
+-Proxy servers
+
+?What four key database operations does the acronym CRUD stand for?
++Create, Read, Update, Delete
+-Create Read Undo Detain
+-Correct Randomize Undo Delete
+-Correct Read Update Detain
+
+?A graph data store handles which types of information? (Please select two answers.)
++Nodes
++Edges
+-Columns
+-Documents
+
+?Which of the following are optional components when defining a function? (Please select two.)
++Return statement
++Pass arguments to the function
+-Function keyword
+-Unique function name
+
+?Which one of the following is an example of an interpreted programming language?
+-C
++JavaScript
+-Java
+-C+&#43;
+
+?What are the three key standpoints for organizing code?
++Readability, maintainability, and scalability
+-Readability maintainability and accessibility
+-Readability and maintainability
+-Readability and scalability
+
+?What type of software license allows multiple installations on a specified number of computers or devices?
+-Concurrent license
++A corporate, campus, or site license
+-Single-use license
+-An End-User License Agreement (EULA)
+
+?How do NoSQL databases support the management of big data more effectively than traditional relational databases?
+-By storing only structured data in tables
++By supporting flexible data models for varied data types
+-By offering strict schema enforcement
+-By replacing the need for distributed computing
+
+?Roberto, from human resources, emails a Microsoft Word contract to you that you need to download, read, and then print before signing it. He also attaches an MP4 video, which explains what you are signing. What is the file extension for the Microsoft Word contract?
+-.txt or .rtf
+-.mp4 or .mpeg
+-.msi
++.doc or .docx
+
+?What type of logic is where a computer program makes a decision following a different set of instructions, depending on if certain conditions are met during the program's execution?
++Branching
+-Looping
+-Executing
+-Boolean
+
+?According to the US National Institute of Standards and Technology (NIST) definition of “cloud computing,” what is the meaning of the statement “a shared pool of configurable computing resources”?
++Networks, servers, storage, applications, and services
+-Leveraging cloud services over the open internet on hardware owned by the cloud provider
+-Data security associated with data loss or unavailability causing business disruption
+-Five essential characteristics three deployment models and three service models
+
+?What tasks do hypervisors accomplish?
+-Scale on demand to support fluctuating workloads
+-Fluctuates workloads and facilitates access to mainframes
++Enable multiple operating systems to run alongside each other and separate VMs logically
+-Facilitates access to mainframes, allowing multiple users to access the same data storage layer
+
+?Which key considerations drive an organization's selection of cloud computing when considering expenditure for off-the-shelf software and investments in upgrades?
+-Risk exposure
+-Software as a service and development platforms
++Speed and productivity
+-Infrastructure and workloads
+
+?Which of the following statements describes a benefit of cloud computing?
++Hardware failures do not result in data loss because of backups maintained on the network
+-Data security risks associated with the loss or unavailability of data
+-Lack of standardization in how the constantly evolving technologies integrate
+-Business continuity
+
+?Which service provider provides one of the largest cloud-based data management platforms?
++Oracle Cloud
+-IBM Cloud
+-Alibaba Cloud
+-Salesforce
+
+?Which service provider uses its cloud platform internally for their end-user products, such as Search and app engines that automatically allocate and de-allocate resources to handle demand?
+-SAP
+-Microsoft Azure
++Google Cloud Platform (GCP)
+-Oracle Cloud
+
+?According to the International Data Corporation (IDC), what is that crucial ability that will make cloud computing essential for businesses to succeed, sustain, and compete in today’s markets?
++Data-driven decisions
+-Applied exponential technologies such as AI, Automation, IoT, and Blockchain
+-Cognitively enabled workflows
+-Multi-cloud infrastructures
+
+?Why did American Airlines require a new technology platform?
+-To reduce dependency on a cloud-based platform for low-latency delivery
++To migrate applications to cloud-native microservices for faster and more reliable customer service
+-To automate flight scheduling and maintenance
+-To expand their global presence and accelerate growth
+
+?Select the answer that best describes how Cloud Computing helps IoT devices.
+-Stores data on an encrypted physical drive
+-Draws insights from data collected from the IoT devices and users
++Provides the resources to store and process the data produced by IoT devices and users
+-Provides a fixed physical location for the data collected from IoT devices
+
+?Which of the following denotes the relationship between Blockchain, AI, and cloud?
++Blockchain provides a decentralized source of truth, AI powers analytics and decision-making, and the cloud provides globally distributed computing resources
+-Blockchain provides the distributed computing resources AI powers the analytics and the cloud records the data
+-Blockchain provides an immutable network AI provides distributed computing resources and cloud powers decision-making
+-Blockchain lends trust and transparency to AI by recording the data and variables that go into a decision made in an AI algorithm and the cloud provides an immutable network
+
+?In which cloud service model does the service provider manage the application data along with the infrastructure and platform resources ?
+-CaaS
++SaaS
+-PaaS
+-IaaS
+
+?In which IaaS cloud environment can the customers deploy their middleware and install applications?
+-IoT
++Virtual Machines
+-AI
+-Blockchain
+
+?What is one of the concerns in cloud infrastructure configuration and management?
++Dependency on a third party for workload availability and performance
+-Scaling infrastructure up and down as demand fluctuates
+-Solving complex problems involving millions of variables and calculations
+-Business continuity and disaster recovery
+
+?What is the responsibility of a user in the PaaS model?
+-Workload management
++Application code and its maintenance
+-Business process management systems
+-Database management systems
+
+?Which capability in the PaaS model eliminates the need for the integration of disparate components?
+-Rapid deployment mechanisms
++APIs for services
+-Runtime environment
+-Business analytics services
+
+?Which is a characteristic of the SaaS model?
+-Users can see only their own application
++Applications reside on a remote cloud network
+-Services are free for the users on the SaaS cloud
+-Infrastructure and code are maintained by the users
+
+?What is the users’ role in a public cloud?
++Users don’t own the servers their applications run on
+-Users maintain the platform that runs their application
+-Users own the storage their data consumes
+-Users can manage the operations of the servers
+
+?What is a feature of a private cloud?
+-Uncontrolled access
+-Use of external computing resources
++Application portability
+-Limited security
+
+?If an organization needs to run a highly sensitive and mission-critical application with unpredictable performance and capacity requirements, which of the following models would best meet its requirements?
++Hybrid Cloud
+-On-premise Data Centers
+-Public Cloud
+-Private Cloud
+
+?What do you mean by “cloud bursting”?
++You can leverage public cloud instances for a period of time but return to the private cloud when the surge is met
+-You can move applications and data between on-premises and cloud systems
+-You can spin-up environments using pay-as-you-go in the public cloud
+-You can incrementally modernize your core business systems
+
+?Each Cloud Region can have multiple Availability Zones. What are Zones ?
+-Standardized containers of computing resources
++Unique physical locations with one or more data centers
+-Single shared point of failure
+-Geographic area or region where the cloud provider’s infrastructure is clustered
+
+?Which of the following is a benefit of virtualization?
+-Is secure
+-Runs a single operating system
++Cost savings
+-Increases your downtime
+
+?Which of the following types of Virtual Machine (VM) guarantees resources for future deployments?
+-Shared or Public Cloud VMs
+-Dedicated hosts
+-Transient or Spot VMs
++Reserved virtual servers
+
+?Which of the following is a feature of bare metal servers?
+-Low cost to use
+-Multiple tenants
++High performance and secure
+-Rapidly provisioned
+
+?Subnets are the main area where security is implemented in the cloud. Which of the following is used to provide security at the virtual instance level in subnets?
+-Public Gateways
++Security Groups or SGs
+-Load Balancers
+-Virtual Private Cloud or VPC
+
+?Which of the following is a benefit of isolation of applications in containers?
+-Abstraction from the host operating system
+-Open-sourced runtime engine
++Preventing malicious code in one container from impacting other containers
+-Repackaged into containers or containerized microservices
+
+?Which of the following storage types are ephemeral or non-persistent?
++Direct Attached storage
+-File storage
+-Block storage
+-Object storage
+
+?What makes File storage an ideal solution for scenarios where shared storage is required?
+-File storage can be mounted from remote storage appliances
+-File Storage is mounted to compute nodes via an ethernet network
+-Fast accessibility of file storage over the network
++File storage can be mounted on multiple compute nodes at the same time
+
+?Which of the following scenarios is best suited for Block Storage?
+-Low cost is a consideration
++Applications that need consistent fast access to the disk, such as databases
+-Workloads that need disk sharing between compute nodes
+-Where workloads do not require fast connectivity to storage
+
+?Which of the following is a feature of Object storage?
+-Used where fast read and write speeds are necessary
+-Storage is attached to compute nodes using a fiber network
++You can directly use Object Storage without attaching it to a compute node
+-Object Storage can be mounted on multiple compute nodes via an ethernet network
+
+?Which of the following options describes a development principle, or action, for cloud native applications?
+-Tightly coupling the different functions of the application so that they can work together as a whole
+-Combine applications to create microservices with multiple functions
+-Bring the various single-function components of an application into one huge piece of software
++Containerize the microservices for maximum flexibility, scalability, and portability
+
+?Which of the following best describes a key benefit of DevOps in a cloud-native environment?
+-It eliminates the need for continuous deployment by automating all manual testing
+-It increases overhead by requiring more manual steps in the development lifecycle
+-It allows developers to manage infrastructure without involving operations teams
++It leverages cloud technologies for rapid and reliable delivery of applications through automation and collaboration
+
+?Which of the provided options encapsulates the complete application modernization journey?
+-The journey from monolithic and service-oriented architecture to microservices architecture
+-The journey from physical servers and VMs to cloud infrastructure
+-The journey from the waterfall and agile development methodologies to DevOps
++The journey from monolithic and service-oriented architecture to microservices architecture, from physical servers and VMs to cloud infrastructure, and from the waterfall and agile methodology to DevOps
+
+?How would a global flower delivery company leverage the Hybrid Multicloud architecture to meet its requirement of varying capacity demands across different geographies?
+-By scaling up their on-premises architecture
+-By using the automatic provisioning and de-provisioning of resources that the cloud offers
++By distributing their delivery service application across multiple cloud environments and providers spread across multiple geographies
+
+?Which of the following statements describes the DevOps approach and process?
+-Eliminates the need to provision servers build middleware and install application code
+-Eliminates the need to monitor performance and availability
++DevOps process is a collaborative approach that defines how people build, deploy, and manage applications in a cloud-native environment to deliver software continuously
+-An approach that utilizes cloud applications to monitor systems
+
+?Which of these scenarios is NOT a good use case for serverless architecture?
+-Stream processing workloads
+-Supporting microservices architecture
++Workloads characterized by long-running processes
+-Microservices that can be built as stateless functions
+
+?How can the microservices architecture approach be characterized ?
+-Requirement to build every new functionality in a microservice from the ground up
+-Compulsion to bundle all microservices for a specific task into a single container
+-Impact on the entire application when one microservice ceases to function
++Decomposition of large applications into core functions to construct a comprehensive and functional application
+
+?Fill in the blank. Microservices architecture is an approach in which a ______________ comprises many loosely coupled and independently deployable smaller components or services.
+-Server
+-Repository application
++Single application
+-Cloud service
+
+?What does a cloud native application consist of?
++Microservices
+-Application containers
+-Executable files
+-Executable containers
+
+?DevOps and Cloud share a _________ relationship.
+-General partnership
++Symbiotic
+-Vendor
+-Customer
+
+?Fill in the blank. _____________ is a key part of an enterprise’s digital transformation strategy.
+-Encryption
+-Databases
+-Local storage devices
++Cloud computing
+
+?Which of the following are some best practices organizations must follow to protect their cloud resources and systems?
+-Distribute tasks, workloads, and network traffic
++Adopt a shared responsibility model of active monitoring for security and compliance
+-Distribute tasks, workloads, and monitoring software
+-Run security monitoring tools periodically to ensure security threats and breaches are flagged
+
+?Which of the following are key Identity and Access Management (IAM) components?
+-Embedding security through the life cycle of an application
+-Encryption security practices
+-Protecting data while it is at rest in motion and in use
++Cloud Directory Services, Audits, and Compliance
+
+?Which of these statements is true of cloud encryption? A. Encryption ensures that only authorized users have access to sensitive data. B. When encrypted data is intercepted without authorization, it is unreadable and meaningless C. Encryption protects data when it is at rest, in transit, and in use in memo. D. Encryption eliminates data security risks.
+-A B C and D
+-A and C only
++A, B, and C only
+-A B and D only
+
+?Identify some of the standard cloud monitoring best practices from the provided options.
++Leverage end-user experience monitoring solutions to capture the performance of an application from the point of view of its end users and track the usage and cost of your cloud resources and services
+-Encrypt data before it is sent to the cloud
+-Authenticate users attempting to access their cloud resources
+-Encrypt data on a physical storage device
+
+?What are some of the monitoring tools that help you to gain insights about your posture, compliance, and threats?
++Flow logs from the network and security events
+-Data encryption
+-Hypervisors
+-Flow logs and hypervisors
+
+?What are some of the benefits of using access groups?
+-Access groups help increase the number of policies of an account
+-Access groups define the users, the resources to which access is granted, and the permission level each user has on these resources
+-Access groups create an additional level of authentication for application users
++The use of access groups helps to reduce the number of policies in an account. Access groups provide a more streamlined way to assign access rights
+
+?Identify the two main parts of an encryption system from the provided options.
++The encryption algorithm and decryption key
+-Physical encryption device
+-Client-side encryption
+-Server-side encryption
+
+?What are some of the benefits that cloud monitoring solutions offer?
++Troubleshoot applications and infrastructure
+-Prevent unauthorized users from accessing the systems
++Accelerate the diagnosis and resolution of performance incidents and provide proactive notifications of abnormal or unusual situations
+-Enhanced security to user accounts
+
+?The Weather Company migrated its weather web property to a secure, scalable, and global architecture in the IBM Cloud. What benefits did they realize as a result of this migration?
++Harness local data centers to minimize latency for users and optimize their systems for elasticity in handling extreme spikes in demand
+-Increase asset availability and overall equipment effectiveness
++Faster development and release of new apps and digital self-service tools to customers
+-Increase development and increased latency
+
+?Which IBM Cloud component helped you make the DineEase Ordering service scalable? Select the component that monitors incoming requests, scales the application instances up and down to meet the demand, and is a fully managed serverless platform.
+-IBM Watson Assistant
+-API Connect
+-Turbonomic
++IBM Cloud Code Engine
+
+?Which deployment model suits the low latency and high availability demand for DineEase services?
+-Single campus Multizone Regions
++Multizone Regions (MZR)
+-Hybrid Cloud HPC
+-IBM Edge Application Manager
+
+?Payment processing for DineEase is computationally intensive, needs a secure environment, and must quickly process large amounts of data. Which IBM Cloud service did you choose for these capabilities?
+-IBM Cloud for VMware Solutions
+-IBM Cloud Functions
+-IBM WebSphere Application Server
++IBM Cloud Bare Metal Servers
+
+?Search, Menu, and Pricing services for DineEase need the flexibility of using different technology stacks per service. Which IBM Cloud service did you choose to solve this problem?
+-Container Security Services
++IBM Cloud Kubernetes Service
+-IBM WebSphere Application Server
+-IBM Cloud Bare Metal Servers
+
+?You need to find a service that can interact with DineEase API services and the outside world, removes rigid dependencies, and adds a communication layer. Which IBM Cloud service did you choose to solve this problem?
+-Event Streams
++IBM API Connect
+-IBM App Connect
+-IBM Lift
+
+?DineEase needs optimized reads so that consumers can see restaurant reviews and ratings. Which IBM Cloud service did you choose to solve this problem?
+-IBM Cloud Databases for MySQL
+-IBM Db2 on Cloud
++IBM Cloudant
+-IBM Db2 Warehouse on Cloud
+
+?DineEase needs to find a regionally deployed, fully managed IBM relational database that offers high-availability disaster recovery (HADR). Which IBM Cloud service did you choose to solve this problem?
+-IBM Cloud Databases for MongoDB
+-IBM Cloud Object Storage
+-IBM Cloudant
++IBM Db2 on Cloud
+
+?DineEase hosts a lot of food photos, restaurant logos, and other secondary media. Find the service that distributes their content in geographically diverse nodes and shortens the distance media images need to travel to reach the consumer’s device. Which IBM Cloud service did you choose to solve this problem?
+-IBM Cloud Backup
+-IBM Cloud Databases for MongoDB
++Content Delivery Network
+-IBM Cloud Pak for Data
+
+?The new application needs a service to balance traffic among its servers to help improve uptime. Which IBM Cloud service did you select?
++IBM Cloud Load Balancer for VPC or Classic
+-IBM Cloud Activity Tracker
+-IBM Cloud Direct Link
+-IBM Cloud Code Engine
+
+?You needed to find a service that you could use to monitor the performance and health of DineEase operations. Which IBM Cloud services did you select?
+-IBM Cloud Pak for AIOps
++IBM Cloud Monitoring
+-IBM Cloud Activity Tracker
+-IBM Log Analysis
+
+?Why should you avoid trying network reset first when troubleshooting network issues?
+-Network reset is a good first troubleshooting step
+-Network reset hides local IP addresses
++Network reset removes all custom settings and configurations
+-Network reset is difficult to do
+
+?How does Compatibility Mode affect a network? (select two)
+-Compatibility Mode alerts network users when newer hardware is required
++Compatibility Mode enables network connection for devices with older hardware
++Compatibility Mode can slow down an entire network
+-Compatibility Mode improves network performance across all devices for a faster online experience
+
+?What does SOHO network security depend on?
+-Firewall
+-DHCP servers
++Router settings
+-STP Ethernet
+
+?Where do you go to configure Windows user accounts?
++In Control Panel
+-In Device Manager
+-In Windows Firewall settings
+-On a DHCP server
+
+?What is the strongest wireless encryption security mode?
++WPA2
+-WPA
+-WEP
+-POP3
+
+?Which of the following is the name assigned to a wireless network?
+-A static IP
+-An RFID
++An SSID
+-A PAN
+
+?What does synchronization do?
+-It lets you connect securely over public wifi
++It lets you transition from one device to another without losing any newly added information
+-It lets you use apps like a remote control
+-It lets you toggle wifi on and off
+
+?What are IMEI and IMSI used for?
+-They are older network cable types used in long range connections
+-They are protocols that direct network traffic
+-They are monitoring devices that help quarantine malware
++They are identifiers that help troubleshoot mobile network devices and mobile user account issues
+
+?Where should you place wireless access points?
++Up high, in the center of the space
+-As close as possible to the ISP’s coaxial cable
+-Near the front of a room
+-It does not matter where you place wireless access points
+
+?How do you launch the command prompt?
+-Click “Network &amp; Internet” in Windows Settings
++Type “command” into the Windows search bar
+-Type “ipconfig” into the Windows search bar
+-It launches automatically on Windows startup
+
+?Which RAID configuration provides fast and large-scale storage, but without any fault tolerance?
+-RAID 1
++RAID 0
+-RAID 10
+-RAID 5
+
+?Which of the following statements is true in relation to Solid-state Hybrid Drives (SSHDs)? (Select two)
+-SSHDs are best for reading large media files stored on disks
++SSHDs are faster than hard disk drives
++SSHDs decide what to store in solid-state versus hard disk, based on user activity
+-SSHDs use a laser to reflect light off a disk’s surface so it can read the reflected light
+
+?What is Direct Attached Storage (DAS)?
+-A unit that contains an array of drives configured in different ways to prevent data loss
+-A combination of servers storage systems switches software and services to provide secure robust data transfers
++One or more storage drives inside an enclosure, directly attached to the computer accessing it
+-A local file server that acts as a hard drive for all devices on a local network
+
+?What is a repository?
++A network location that allows users to store and collaborate on code
+-A Microsoft technology that manages domain elements such as users and computers
+-A Microsoft Networks service that allows computers on the network to access shared files and printers
+-A holding area for data center file deletions
+
+?Which of the following is an example of Storage as a Service?
+-Gmail
++Box
+-Amazon Music
+-Office 365
+
+?What is a Storage Area Network (SAN)?
++Offsite network of storage-related hardware, software, and services
+-A local file server that acts as a hard drive for all devices on a local network
+-A local network’s onsite array of physical drives that combine multiple SSDs and HDDs
+-One or more storage drives inside an enclosure directly attached to the computer accessing it
+
+?Which of the following is a characteristic of a Storage Area Network (SAN)?
++Easily scalable
+-Appear as a network-attached drive
+-No fault tolerance
+-Attached to a single local site
+
+?Which of the following is a characteristic of Network Attached Storage (NAS)?
+-Appears as a local drive
+-Is fault tolerant
+-Uses fiber
++Easy to manage
+
+?Which of the following is a protocol used by a Tape Gateway? (Select two)
++S3
+-iSCSI
++Glacier
+-NFS
+
+?Which of the following best describes object storage?
+-Saves all data in a single file and is organized by a hierarchical path of folders and subfolders
++Divides data into self-contained units stored at the same level with no sub-directories
+-Uses stored mode and cached mode to creates backups of all locally stored content for recovery purposes
+-Splits data into fixed blocks and stores them with unique identifiers
+
+?Which factor directly affects NVMe drive performance in multitasking scenarios?
+-Use of USB vs. Thunderbolt interfaces
+-Cache size of the NVMe drive
++PCIe version and number of lanes
+-Size of the system’s power supply unit
+
+?What happens when a server fails in a tree topology?
+-The whole network fails
++Connected devices fail
+-Cables fail
+-Nothing happens
+
+?Why is cable used more than fiber optic?
+-It has less network congestion
+-It has the fastest speed
+-It isn't susceptible to interference
++It's available in most places
+
+?What kind of wireless network uses LTE?
++WWAN
+-WLAN
+-WMAN
+-WPAN
+
+?What kind of wireless network uses IrDA?
+-WMAN
+-WWAN
+-WLAN
++WPAN
+
+?How are data packets sent across a network?
+-With the largest data packets being sent first
+-In a reverse order
+-In a random order
++In a sequential order
+
+?Which one of the below IP addresses is invalid?
+-185.93.10.255
+-10.4.10.156
++63.111.77.263
+-132.55.34.144
+
+?What's the difference between the OSI Model and the TCP/IP Model?
++The TCP/IP model is a set of standards to define how computers should communicate on a network and the OSI model is a conceptual framework for networking
+-There is no difference between the TCP/IP model and the OSI model
+-The TCP/IP model is a conceptual framework for networking, and the OSI model is a set of standards that define how computers should communicate on a network
+-The TCP/IP model defines the standards of the world wide web, whereas the OSI model is a set of standards that define IEEE and IEEE 802 communications
+
+?Which of the following would the UDP protocol be used for? (Select two)
+-Web browsing
++Online gaming
+-Email
++Live streaming
+
+?Which of the following does a proxy server do?
+-Proxy servers monitor and control incoming and outgoing network traffic based on predetermined security rules
+-Proxy servers connect multiple devices to the network via ethernet cable
++Proxy servers hide the IP addresses of requesting clients
+-Proxy servers monitor the network for any malicious activity
+
+?What is a node?
+-A server that provides storage to devices on a network
+-The error message a user receives when the network is down
++A device that can send, receive, and create information on a network
+-A device that can create firewalls and block external signals
+
+?Which of the following cable types can work over the longest distance?
+-Ethernet
++Fiber optic
+-Serial
+-Coaxial
+
+?How do you access router settings?
+-Via the Device Manager in Windows
++Through a web browser
+-Via the Networks option in the Control Panel
+-On the back of the router
+
+?What IEEE standards do cellular networks use?
+-IEEE 802.16
+-IEEE 802.11
+-IEEE 802.15
++IEEE 802.20 and IEEE 802.22
+
+?What is the most common broadband type?
+-RAID
+-PPoE
++DHCP
+-Static IP
+
+?A user tries to make a payment using their smartphone at a store's NFC-enabled terminal. They hold the phone close to the terminal, but the transaction fails. The store staff confirms that the terminal is functioning properly. Upon inspection, the user's device has no visible damage, and the NFC setting is turned on. Which of the following is the most likely cause of the issue?
+-The user's smartphone is in airplane mode
+-The store's payment terminal requires a Bluetooth pairing
++The smartphone case is interfering with the NFC signal
+-The payment app needs to be uninstalled and reinstalled
+
+?What is the difference between ephemeral storage and persistent storage?
++Ephemeral storage deletes saved data on restart, whereas persistent storage keeps saved data on restart
+-Ephemeral storage downloads saved data from the cloud whereas persistent storage uploads saved data to the cloud
+-Ephemeral storage keeps saved data on restart whereas persistent storage deletes saved data on restart
+-Ephemeral storage uploads saved data to the cloud whereas persistent storge downloads saved data from the cloud
+
+?Where is workgroup data stored?
+-Solid-state drive
+-Direct Attached Storage unit
++Individual user devices
+-Network server
+
+?What is network-attached storage?
+-A data recovery service
+-A RAID configuration popular with photographers
+-A flash drive attached to a local device
++A local file server that acts as a hard drive for all devices on a network
+
+?Which one of the following is a characteristic of object storage?
+-It provides user-level customization
++It uses metadata for fast searching
+-It is the default storage for frequently updated data
+-It is often used in databases and email servers
+
+?Select the category of computers that includes personal computers, laptops, smartphones, and other single-user devices.
+-Supercomputers
+-Mainframe computers
+-Minicomputers
++Microcomputers
+
+?Computers can use a variety of notational systems and data types. Select the answer that identifies which computer data type displays text, including emoticons, to computer users.
+-Bits and bytes
+-ASCII
++Unicode
+-Hexadecimal
+
+?Select the best answer to fill in the blank. Multiple types of computers can interact with a network. __________________ are generally installed on networks enabling shared access to data, files, and media such as movies, videos, and sound clips.
+-Internet of Things (IoT) devices
++Servers
+-Mobile devices
+-Workstations
+
+?Operating systems date back to the early 1900s, with several companies credited for their contributions. Select the option with the answers that correctly fill in the blanks. In _____, _______ created the first single-stream batch file operating system.
+-1985 Microsoft Windows
++1956, GM Research
+-2013 Google
+-1991 Linux Torvalds
+
+?Select the option that matches the four methods you can use to sign in to a Microsoft Windows computer.
+-Voice Password PIN and Fingerprint
++PIN, Password, Photo, and Fingerprint
+-PIN Password Bluetooth and Voice
+-Fingerprint PIN Photo Bluetooth
+
+?To listen to music, a newscast, a webinar, you’ll need a ___________________. This output hardware device connects to a computer to generate sound using the computer's audio, or sound, card.
+-Mouse
++Speaker
+-Microphone
+-Webcam
+
+?____________ and ___________ are input devices that move the cursor on a computer screen by sending a command to the computer.
++Mice
++Keyboards
+-Scanner
+-Speakers
+
+?Which of the following storage options are both internal and non-volatile, meaning that the data is retained even when the computer is without power?
++ROM, read-only memory
+-External hard drive
+-Onboard Cache
+-RAM random-access memory
+
+?If the monitor’s onscreen is too large or too small, how can you adjust the monitor’s resolution?
+-Use Windows Task Manager
++Select Settings and locate the Display settings
+-Use Windows Performance Manager
+-Use Windows Device Manager
+
+?You are considering purchasing an external hard drive. Which of the following statements are true about external hard drives? (Please select all that apply).
+-External hard drives are usually optical drives that use CDs or DVD’s for storage
++External hard drives, especially traditional HDDs, are generally slower than internal drives
++Most external hard drives connect to a computer using a USB or eSATA connection
++External hard drives can store large amounts of data
+
+?Which of the following is an example of a peripheral device?
+-RAM
+-Hard drive
++Mouse
+-CPU
+
+?When considering a new computer and future external hard drive usage, which port type allows hot swapping and is the most popular port for connecting external hard drives to computers?
+-The FireWire port
++The eSATA port
+-The Thunderbolt port
+-The Type B port
+
+?Professional creatives, including musicians and commercial content producers, need more ports than are usually available on a computer. Which of the following is used by audio professionals because of the better audio quality and the ability to connect to multiple input and output devices such as amplifiers, microphones, and speakers?
+-Bluetooth connector
+-USB connector
++External audio interface connectors
+-Sound card connector
+
+?Which component of the Windows operating system enables users to view and control the hardware attached to the computer?
++Device Manager
+-Network access
+-Performance Manager
+-Plug and Play (PnP)
+
+?What is the primary function of wearable fitness trackers?
++To monitor physical activity and health-related metrics
+-To replace smartphones for all communication needs
+-To act as external storage for media files
+-To store and back up personal data from computers
+
+?An individual uses a smart treadmill that automatically adjusts incline and speed based on their performance and selected workout plan. What feature is being utilized?
+-Basic timer setting
+-Manual control features
+-Virtual training mode
++Adaptive performance tracking
+
+?Select the answer that best describes internal components that are part of a motherboard.
+-Motherboards host the computer’s monitor or display
+-Motherboards host the BIOS battery and power supply
+-Motherboards host the battery and the computer’s power supply
++Motherboards host primary storage, memory, cooling, and communications for a computer
+
+?It's time to look for a replacement hard drive. Which type of drive dominates today's desktop and laptop market?
++Solid-State Drives (SSDs)
+-Small Computer System Interface (SCSI) hard drives
+-Parallel Advanced Technology Attachment (PATA) drives
+-Serial Advanced Technology Attachment (SATA) drives
+
+?Which type of sound card is preferred by musicians who need to sequence music and play virtual instruments using a computer?
+-Integrated audio chipsets
++Musical Instrument Digital Interface (MIDI) sound cards
+-Internal sound cards
+-External sound cards
+
+?Select the statement that describes a network interface card (NIC).
+-A NIC connects computers to the Internet, but not to any other types of networks
++Computers must have a NIC to connect to a network
+-A NIC must be an expansion card to be functional
+-A NIC translates network data from digital into analog and vice versa
+
+?What method cools components by slowing the speed at which the hardware operates?
++Thermal throttling
+-Heat sink compound
+-Transfer heat by forced convection
+-Active cooling
+
+?Which Microsoft Windows command option for files and folders temporarily places a file on the Clipboard so you can move the file to a new location?
+-Edit
+-Move
++Cut
+-Delete
+
+?When you open the Settings app, selecting the Ease of Access option enables you to configure which Windows 10 features?
+-Configure a printer
+-Configuring storage options
+-Configure localization
++Configure accessibility
+
+?Select the option that correctly compares communication protocols to communication permissions.
+-Communication protocols enable computers to communicate with people and communication permissions allow computers to talk with each other
+-Communication permissions are limited to internal application permissions and communication protocols are restricted to internal “on board” communications
+-Communication protocols work with internal communications and communication permissions allow computers to communicate externally with other computers
++Communication protocols enable computers to communicate with each other, and communication permissions allow computer users to talk with each other
+
+?Select the two disk configuration options used by Windows computers.
++NTFS
+-HFS&#43;
+-EXT 4
++FAT32
+
+?Which Microsoft option provides easy access to evaluate the state or health of the computer?
+-Disk Management
+-System Maintenance
+-Windows Update
++Device Performance and Health
+
+?Your organization has hired a new data scientist who needs a computer. Your data scientist will work a hybrid work schedule and access data sets using hybrid cloud. Based on the described specifications, select the computer that seems the best fit for this new employee.
+-A mobile laptop with 512 GB hard drive 8 GB RAM and a standard graphics card
+-A tablet with 256 GB storage 8 GB RAM and a standard graphics card
+-A fixed workstation with 1 GB SSD storage 32 GB RAM a discrete graphics card and a separate widescreen monitor
++A mobile laptop with 512 GB hard drive, 32 GB RAM, and a discrete graphics card
+
+?Select the option that lists the final step in the six-step workstation setup process.
+-Unboxing the computer
+-Environment
+-Check the user’s ergonomics
++Complete the workstation configuration for the user
+
+?Using the keyboard, which keys do you select on a macOS computer to capture either an entire screen or a portion of the screen as a photo or as a video?
+-Command+ Shift+ 4
+-Command+ Shift+ 6
++Command+ Shift+ 5
+-Command+ Shift+ 3
+
+?Select the option that is true for a disaster recovery plan.
++A disaster recovery plan describes an organization’s plan to restore functionality to its IT department
+-A disaster recovery plan describes an organization’s plan to restore functionality to its sales force
+-Disaster recovery plans describe general scenarios
+-Disaster recovery plans contain only the actions to be taken after a disaster
+
+?Select the Windows app, management tool, or utility you would use to confirm that the computer's devices, components, or interfaces are working correctly.
++Device Manager
+-Windows Memory Diagnostics
+-Windows Event Viewer
+-Windows Registry Editor
+
+?What is the environment on a computer where the hardware and the software work together to run applications?
+-The operating system
+-A web-based platform
++The computing platform
+-A single platform
+
+?Which of the following statements is associated with open source software?
+-A company or individual owns the rights to the source code and software
++The source code is available to be edited, modified, and redistributed
+-Users have to pay to download install or use the software
+-It is never used in commercial software and is only developed for profit
+
+?What type of software license should a business purchase if it needs multiple installations of software for a specified number of users on many computers?
++A corporate, campus, or site license
+-Concurrent license
+-Single-use license
+-End user license agreement (EULA)
+
+?In semantic numbering, what does the 9 in the version number 9.1.33.6 represent?
++The “9” position indicates major changes to the software such as a new release
+-The “9” position indicates patches or minor bug fixes
+-The “9” position indicates that minor changes were made to a piece of software
+-The “9” position indicates changes that are less significant than a patch
+
+?You have been asked by your boss to send an email to a coworker who is requesting assistance with a technical problem. The email application is what type of category of software?
+-Utility software
+-Productivity software
+-Business software
++Collaboration software
+
+?Web browsers are obtainable through which methods? (Select two)
++As a download
++As part of an operating system
+-As a Microsoft MSI file
+-As a commercial product CD or DVD
+
+?Which browser elements are small pieces of text-based data that contain information about your computer when browsing a website?
+-Proxy servers
+-Browser caches
+-IP addresses
++Cookies
+
+?Which of the following is the most common way to create dynamic web pages using ‘client-side scripting’?
+-HTML
+-DHTML
++JavaScript
+-XML
+
+?Which software licensing and delivery model can be defined as software and applications being centrally hosted and licensed on a subscription basis?
+-Network as a Service or NaaS
+-Platform as a Service or PaaS
++Software as a Service, or SaaS
+-Infrastructure as a Service or IaaS
+
+?What is the primary advantage of using chatbots for business operations?
+-Improved product quality and features
++Significant time savings for owners
+-Enhanced security and encryption
+-Lower inventory and storage costs
+
+?How do AI chatbots process and respond to user inputs?
++Through NLP and machine learning algorithms
+-Through manual human operator intervention
+-By connecting directly to databases
+-Using predefined response templates only
+
+?What distinguishes generative AI from discriminative AI models?
+-Generative AI requires more training data
++Generative AI creates new content from prompts
+-Generative AI processes data much faster
+-Generative AI works only with images
+
+?In supervised machine learning, what role do labeled datasets play?
++They train algorithms to classify new data
+-They reduce computational processing time
+-They eliminate the need for testing
+-They automatically generate more training data
+
+?What type of machine learning would be most suitable for detecting network security anomalies?
++Unsupervised learning for pattern detection
+-Supervised learning with attack signatures
+-Traditional rule-based programming approaches
+-Reinforcement learning with reward systems
+
+?What is a piece of structured, stand-alone, and reusable code that will perform a single specific action called?
+-a vector
+-a container
++a function
+-an array
+
+?What type of data requires an action to collect the information?
+-Personal data
+-Web data
++Transactional data
+-Sensor data
+
+?What constructs are made up of primary keys, which are the rules enforced on the data columns, certifying that the values in any column row do not repeat?
++Constraints
+-Parameters
+-Queries
+-Schemas
+
+?What permissions grant the right to perform an activity, such as create, alter, or drop, on a specific type of object?
+-Database permissions
++System permissions
+-Individual permissions
+-Object permissions
+
+?A graph data store handles which types of information? Please select two that apply.
+-Strings
++Nodes
+-Columns
++Edges
+
+?Which of the following technologies is most suitable for real-time stream processing in big data environments?
+-HDFS
+-MapReduce
++Apache Kafka
+-MongoDB
+
+?What form of data helps companies monitor competitors, track potential customers, and generate leads?
+-Sensor data
++Web data
+-Personal data
+-Transactional data
+
+?What classification of data is organized into a hierarchy using tags and metadata and is stored in non-relational databases?
+-Structured data
++Semi-structured data
+-Unstructured data
+-None of the answers are correct
+
+?What are the four main components of a relational database?
+-Query file table and form
+-Flat file constraint row column
++Schema, table, column, and row
+-A SQL schema row view
+
+?What type of database stores data in multiple tables linked by common fields?
++Relational database
+-Flat-file database
+-NoSQL database
+-All of the answers are correct
+
+?What type of Structured Query Language (SQL) commands can create, modify, and delete data?
+-Data Control Language (DCL)
+-Data Query Language (DQL)
++Data Manipulation Language (DML)
+-Data Definition Language (DDL)
+
+?What kind of database stores data in a non-tabular form and tends to be more flexible than the traditional database structures?
+-A flat-file database
+-IBM DB2
+-A relational database
++A non-relational database
+
+?Which of the following is a relational database?
+-Apache Cassandra
+-Couchbase
++Oracle
+-MongoDB
+
+?Which of the following are common ways of accessing a database? (Please select three that apply.)
+-Peripheral access
++Direct/manual access
++Programmatic access
++User interface/utility access
+
+?What is the working principle behind interfacing with a database?
+-A database interface enables interaction between the data and a database management system
++The application poses a query to the database system with the help of SQL. The corresponding result set, or answer, is prepared and given back to the application
+-The user interface method of interfacing is where the user accesses the database through a programming language
+-A database can only be interfaced with using web-based forms and menus
+
+?What is one of the major benefits of physical backups over logical backups?
++Physical backups are simple and fast, and they are a mirror copy that is loaded onto another device
+-Physical backups are typically only used to recreate the system at the restoration point
+-Only a selected set of data is backed up saving time and storage
+-Physical backups cannot be used to do a full restore if there are any missing files
+
+?Which characteristic of cloud computing enables cost savings by serving multiple consumers?
++Resource pooling
+-Broad network access
+-On-demand self-service
+-Public cloud models
+
+?Which 1950s network feature helped evolve Virtual Machines (VMs)?
+-Measured service
+-Broad network access
++Shared access to a mainframe
+-Security, compliance, and performance
+
+?What are some cloud computing benefits?
+-Offline capability and security
+-Purchasing off-the-shelf software and upgrades
+-Diversity of standardization
++Competitive advantage, flexibility, and efficiency
+
+?Which of these vendors is known more for their SaaS offerings?
+-Alibaba Cloud
+-Amazon Web Services
++Salesforce
+-Intel
+
+?How did UBank leverage the cloud to remove barriers to innovation?
+-By establishing a scalable hosting platform for low-latency delivery to enterprise customers around the world
+-By modernizing their customer-facing apps based on monolithic code into cloud-native based microservices architecture on the cloud
++By adopting a PaaS cloud development model to streamline development and empower product teams
+-By migrating their trading systems from on-premises infrastructure to IBM Cloud for VMware solutions
+
+?Which of the following is a risk that businesses run if they do not adopt cloud?
+-Compliance issues
++Lack of Decision-making capacity
+-Data security
+-Lack of standardization
+
+?How does Cloud connectivity support IoT devices?
++Serves as a dynamic and scalable collection point
+-Provides a fixed physical location for the data collected from IoT devices
+-Increases latency in reporting and response
+-Draws insights from data collected from IoT devices and users
+
+?What is the three-way symbiotic relationship between IoT, AI, and Cloud?
+-Making sense of the endless streams of data from IoT devices
++IoT delivers the data, AI powers the insights, and both emerging technologies leverage Cloud's scalability and processing power
+-AI consumes the data produced by IoT devices
+-Power scale dynamic nature and economics of the cloud resources
+
+?What is the three-way relationship between blockchain, AI, and the Cloud?
+-Globally distributed scalable and cost-efficient computing resources
+-Blockchain provides an immutable network allowing members to view only those transactions that are relevant to them
+-Lends trust and transparency to AI by recording the data and variables that go into a decision made in an AI algorithm
++Blockchain provides the trusted, decentralized source of truth, AI powers the analytics and decisions made from the collected data, and Cloud provides the globally distributed, scalable, and cost-efficient computing resources to support both technologies
+
+?In the car analogy used to explain and differentiate between the three cloud service models, which of the provided options is an analogy for PaaS?
+-Buying a car
+-Leasing a car
+-Hiring a taxi
++Renting a car
+
+?Which is a characteristic of cloud infrastructure as a service model?
+-No supporting services provided by IaaS
++Users can access networking resources on the cloud through virtualization
+-End users interact directly with the physical infrastructure
+-Data can only be stored on physical machines in the network
+
+?Which of these scenarios are good use cases for PaaS?
++IoT deployment
+-Organizations who want to manage the lower-level details of the application environment
+-Organizations who want to maintain full control over the installation, configuration, and operation of their application infrastructure
+-Organizations who want the maintenance of their applications to be done by the service provider
+
+?Which one of the following is a good use case for SaaS?
+-Applications that have highly confidential and sensitive data
++Organizations looking to reduce on-premises IT infrastructure and capital expenditure
+-Organizations that have a geographically spread workforce, some of them working in areas with erratic or unreliable internet connections
+-Business-critical applications
+
+?Which of these scenarios are good use cases for Public Cloud? Select two.
++Disaster recovery, data protection, and business continuity
+-Applications with stable capacity and resourcing needs
++Reducing time-to-market for products and services
+-Managing business critical platforms and applications
+
+?What do we mean when we say that the Hybrid Cloud is interoperable?
++The public and private cloud services can understand each other’s APIs, configuration, data formats, and forms of authentication and authorization
+-You are no longer locked-in with a specific vendor
+-When there is a spike in demand a workload running on the private cloud can leverage the additional public cloud capacity
+-Organizations can choose to run their sensitive workloads on a private cloud
+
+?What is the benefit of using private cloud?
+-Ability to better utilize external resources outside organization
+-Ability to provision limited resources saving costs
++Leverage usage of systems directly controlled by organization
+-Common access to all with minimum security
+
+?Which of the following refers to a physical location where a cloud provider clusters its infrastructure to deliver services?
+-Networking
+-Data center
++Region
+-Warehouse
+
+?Which of the following VMs use hosted hypervisors?
+-Open-source KVM
++Oracle VirtualBox
+-Microsoft Hyper-V
+-VMware ESX
+
+?Which type of Virtual Machine (VM) takes advantage of unused capacity in data centers at a much lower cost than regular VMs of similar sizes?
++Transient or Spot VMs
+-Dedicated hosts
+-Shared or Public Cloud VMs
+-Reserved virtual servers
+
+?Why do bare metal servers take longer to provision than virtual servers?
+-Customer configures the physical servers
+-They are multi-tenant servers, and all tenants must help configure them
++They are physical servers that can be customized to a specified capacity
+-GPU configuration takes time
+
+?Which part of a logically segmented cloud network is the main area where security is implemented?
++Subnets
+-Logical instances of networking elements
+-Networking spaces
+-Load balancers
+
+?Which is a container?
+-A type of virtual machine that is provider-managed multi-tenant and can be provisioned on-demand with predefined sizes
++An executable unit of software in which application code is packaged along with its libraries and dependencies, allowing it to be run anywhere
+-A physical server dedicated to a single customer
+-A piece of software that pulls resources from the physical server and allocates them to your virtual environment
+
+?Which storage type is sometimes called "Local Storage"?
+-Object Storage
++Direct Attached
+-Block Storage
+-File Storage
+
+?What is another name for File Storage?
+-Direct attached storage
+-Ethernet
+-COS
++NFS
+
+?Which of the following is true for block storage?
++Can only be attached to one node at a time
+-Can be attached to multiple compute nodes at once
+-Is used where workloads do not require lightning fast connectivity to storage
+-Is attached to compute nodes using an ethernet network
+
+?Which of the following is true for Object storage?
+-Used where fast read and write speeds are necessary
+-Cannot be used to store files
++You cannot run operating systems or databases
+-Can store applications where content of the file changes
+
+?What is a Content Delivery Network (CDN)?
++A distributed server network
+-A network node
+-Network topology
+-A network link
+
+?What is serverless computing?
+-An approach to computing that removes servers from a computing environment and increases responsibility for common infrastructure management tasks
+-An approach to computing that increases responsibility for common infrastructure management tasks
+-An approach to computing that removes servers from a computing environment
++An approach to computing that offloads responsibility for common infrastructure management tasks
+
+?What is the microservices architecture approach?
+-An approach in which a single application monitors an enterprises security network
++An approach in which a single application consists of many loosely coupled and independently deployable smaller components or services
+-An approach in which a single application controls a server for an enterprise
+-An approach in which all enterprise data is stored in a single repository
+
+?Which of the following lists all three microservices communication methods?
+-APIs event streaming and resource brokers
+-Event streaming message brokers and cloud encryption
+-APIs cloud monitoring and message brokers
++APIs, event streaming, and message brokers
+
+?Which of the following contains the two environments where a hybrid cloud environment connects?
++Public and private clouds
+-Private and resource clouds
+-Private and security clouds
+-Public and resource clouds
+
+?Which of the following best describes a multi-cloud strategy?
+-Dedicated cloud strategy
+-Vendor lock-in strategy
++Cloud adoption strategy
+-Private cloud deployment strategy
+
+?Which of the following system-level services must be leveraged in cloud native applications due to the complexity of microservices architecture?
++Load balancing, service discovery, and routing
+-Firewall management DNS resolution and certificate rotation
+-Data warehousing archival storage and batch processing
+-Session replication API monetization and traffic shaping
+
+?In the context of continuous integration, what does the release of code changes as immutable images imply about system updates?
++Any required modification necessitates replacing the entire component
+-Code changes are applied manually to the production environment
+-Changes are merged into one monolithic build before deployment
+-Each update patches the existing deployment directly
+
+?Why is DevOps considered a critical component in realizing the benefits of application modernization?
+-It automates code review and syntax validation
+-It centralizes legacy application monitoring in a single dashboard
+-It enforces long-term deployment cycles
++It enables programmable infrastructure that supports speed and resiliency
+
+?What are the three main areas that cloud monitoring assesses?
+-Infrastructure resources and frameworks
+-Software servers and traffic
+-Resources security and storage
++Data, applications, and infrastructure
+
+?What does data encryption do?
+-Stores data in the cloud where it can be accessed even without a key
+-Keeps sensitive data password protected
+-Saves data to the cloud and is accessible to any shared user
++Scrambles data in a way that makes the data illegible
+
+?What is the purpose of cloud directory services?
+-Encrypts user accounts
+-Securely saves user data in a repository
++Securely manage user profiles and their credentials
+-Serves as a data hub for files and folders
+
+?What does a distributed denial-of-service (DDoS) attack do?
++A DDoS attack targets the server in the enterprise by overloading it with traffic from multiple synchronized systems
+-A DDoS attack targets enterprise systems by installing a worm virus
+-A DDoS attack installs malware onto the user’s computer
+-A DDoS attack disconnects a user from the internet
+
+?Which is another element of cloud security?
+-Cloud streaming
++Cloud network security
+-Offline cloud access
+-Device security
+
+?Cloud computing is a key part of an enterprise’s digital transformation strategy. True or false.
++True
+-False
+
+?What are some best practices organizations need to follow in order to protect their cloud resources and systems? Select two.
++Adopt a shared responsibility model
+-Run security monitoring tools on a periodic basis to ensure security threats and breaches are flagged
+-Distribute tasks, workloads, and network traffic
++Active monitoring for security and compliance
+
+?Which of the following are key components of Identity and Access Management (IAM)? Select two.
++Cloud Directory Services
+-Protecting data while it is at rest, in motion, and in use
+-Embedding security through the life cycle of an application
++Audit and Compliance
+
+?Identify some of the standard cloud monitoring best practices from the provided options. Select two.
+-Authenticate users attempting to access their cloud resources
++Track usage and cost of your cloud resources and services
++Leverage end-user experience monitoring solutions to capture the performance of an application from the point of view of its end users
+-Encrypt data before it is sent to the cloud
+
+?What network type is typically limited to a single building or site?
++Local Area Network (LAN)
+-Personal Area Network (PAN)
+-Metropolitan Area Network (MAN)
+-Wide Area Network (WAN)
+
+?Why would you use a VPN?
+-To share an Internet connection to multiple devices
++To encrypt data on a public network
+-To allocate IP addresses to network hosts
+-To translate network addresses into subnets
+
+?Which of the following are valid reasons to choose fiber optic connections for your wired network? (Select two)
++It can offer very fast speeds
+-It is relatively inexpensive
+-It transmits data using existing phone lines
++It can cover long distances
+
+?Which of the following connection types is the slowest?
++ISDN
+-DSL
+-Cellular
+-Cable
+
+?What kind of wireless networks use Wi-Fi and Wi-Fi 6?
++WLAN
+-WPAN
+-WWAN
+-WMAN
+
+?What kind of wireless networks use WiMAX?
+-WPAN
+-WWAN
+-WLAN
++WMAN
+
+?What would you use a shielded twisted pair cable for?
+-To provide power for a hard drive
++To connect a computer to a switch or router
+-To provide power to a printer or scanner
+-To connect a computer to a video display unit, such as a monitor or a TV
+
+?What does a SATA cable do?
+-A SATA cable connects network devices to routers or switches
+-A SATA cable transmits video signals to a monitor
+-A SATA cable connects peripherals such as mice, keyboards, and printers to computers
++A SATA cable connects a motherboard to a hard drive
+
+?What are some advantages of LANs and WLANs? (Select two)
++LANs and WLANs are easier to manage than larger networks
+-LANs and WLANs are portable
+-LANs and WLANs provide global coverage
++LANs and WLANs have high data transmission rates
+
+?Which of the below options is a true statement about wired networks?
++Wired networks have less expensive hardware than wireless networks
+-Wired networks are harder to manage than wireless networks
+-Wired networks can be accessed from anywhere in the network
+-Wired networks require fewer devices and cables than wireless networks
+
+?Who assigns Media Access Control (or MAC) addresses to network devices? (Select two)
+-Internet service providers (ISPs)
++Network administrators
++Device manufacturers
+-Network users
+
+?Which layer of the seven-layer OSI model is responsible for managing the delivery and error checking of data packets?
+-Physical layer
+-Application layer
++Transport layer
+-Network layer
+
+?What joins two separate computer networks so they can communicate with each other and work as a single network?
+-Switch
+-Repeater
++Bridge
+-Gateway
+
+?Which protocol is responsible for sending email?
++Simple Mail Transfer Protocol (SMTP)
+-Domain Name System (DNS)
+-Post Office Protocol version 3 (POP3)
+-Internet Message Access Protocol version 4 (IMAP4)
+
+?What primary actions do network protocols perform?
+-Live streaming online gaming and calls over the internet
+-File transfers web browsing and email
++Security, communication, and network management
+-Act as an endpoint for network communications
+
+?What kind of data transmission flow does a keyboard use?
+-Full-Duplex
++Simplex
+-Packets
+-Half-Duplex
+
+?How is a dynamic IP address different from a static IP address?
+-Dynamic IP addresses are manually assigned
+-Dynamic IP addresses are reserved for localhost use only
++Dynamic IP addresses are automatically assigned
+-Dynamic IP addresses are used to secure an internal network
+
+?What is the difference between half-duplex mode and full-duplex mode?
+-Half-duplex mode allows for simultaneous transmission
+-Half-duplex mode can only send or receive while full-duplex mode can do both
+-There is no difference, they are the same
++Full-duplex mode allows for simultaneous transmission
+
+?What is a de-facto standard?
++A networking standard that results from marketplace domination or practice
+-A networking standard that determines how other standards are made
+-A networking cable that connects modems to the Internet
+-A networking standard developed by an official industry or government body
+
+?What always has an associated protocol and application?
+-A standard
++A port
+-A protocol
+-A model
+
+?Which organization established the world wide web (www) standard?
+-The International Telecommunication Union (ITU)
+-The Defense Advanced Research Projects Agency (DARPA)
++The World Wide Web Consortium (W3C)
+-The Institute of Electronics and Electrical Engineers (IEEE)
+
+?What is the difference between a repeater and a wireless access point (WAP)?
+-A WAP provides multiple connection ports a repeater provides the same ports but also keeps track of MAC addresses
+-A WAP extends wireless signals a repeater acts as a central wireless connection point
+-A WAP connects modems to routers a repeater duplicates modem signals
++A repeater extends wireless signals, a WAP acts as a central wireless connection point
+
+?What does a WANET do?
++It uses wifi from whatever infrastructure to create a wireless mobile LAN
+-It uses long range-radio techniques to create long-distance network access
+-It uses wifi from an ISP-connected device to create a wireless LAN
+-It uses nearby wireless signals to create a small network of a few meters
+
+?How many network protocols are there?
++Thousands
+-Dozens
+-Hundreds
+-Only a few
+
+?What does the Secure Shell (SSH) protocol do?
+-Encrypts file transfers
++Remotely controls another device
+-Monitors the network
+-Authenticates passwords
+
+?What does physical network setup include?
+-Configuring user accounts
+-Running updates
++Connecting the router to the modem and connecting computers to the router
+-Finding the gateway address with ipconfig
+
+?Where is a router’s public IP address listed?
+-Under link-local IPv6 address
+-Under IPv4 address
+-Under subnet mask
++Under default gateway
+
+?What is interference?
+-When a user is out of range
++When a radio or microwave signal slows or breaks a wireless connection
+-When network cables are loose or damaged
+-Malware that affects network connectivity
+
+?What connectivity problem is a user trying to solve when they physically realign devices and antennas for better reception?
++Weak signal strength
+-Loose or damaged cables
+-Equipment malfunction
+-Malware
+
+?What Command Prompt utility shows you the IP address of your default gateway?
+-nslookup
+-tracert
+-ping
++ipconfig
+
+?What is the difference between RAID 0 and RAID 1?
+-Both save parity bits across multiple drives but RAID 1 can withstand 2 disk failures while RAID 0 can only withstand 1 disk failure
+-RAID 0 mirrors data to a second drive RAID 1 spreads data across drives
+-There is no difference
++RAID 0 spreads data across drives, RAID 1 mirrors data to a second drive
+
+?What is RAM?
+-RAM is a local storage drive with no moving parts
+-RAM is a local storage drive with spinning disk and large capacity
+-RAM is a built-in motherboard storage chip that fetches data at low speeds and stores data that will be stored for a long time. The data in RAM memory is retained even when the computer is turned off
++RAM is a storage chip that fetches data at high speeds, and stores data that will only be stored for a short time. The data in RAM memory is not retained when the computer is turned off
+
+?What are boot errors caused by?
+-Adding additional drive space
++Disk corruption, incorrect OS installation, or viruses
+-Wear and tear over time
+-Buffer overrun
+
+?Which of the following statements best describes Active Directory Domain Services?
++Active Directory Domain Services provide encryption, user authentication, centralized data storage, and management of communication and search
+-Active Directory Domain Services provide file and print sharing services for Microsoft networks
+-Active Directory Domain Services provide automated management of local network services and local users groups and computers
+-Active Directory Domain Services provide centralized management of network components such as local area networks and network shares on Microsoft networks
+
+?Which of the following are characteristics of a Storage Area Network, or SAN? (Select two)
++A SAN combines servers, storage systems, switches, software, and services to provide secure, robust data transfers
++A SAN includes simple, centralized management of connections and settings
+-A SAN is attached to a single site
+-A SAN is a local file server that acts as a hard drive for all devices on a local network
+
+?An employee calls the support desk because their desktop monitor suddenly displays a "No Signal" message even though the computer is turned on. You arrive at the workstation and see that the monitor has power, the video cable is connected, and the computer's power light is on. Other users nearby do not have any display issues. You begin to think about whether the video card could be loose or damaged, or if the cable, despite appearing connected, might be faulty. What step of the troubleshooting methodology are you performing?
+-Verify full system functionality
+-Implement the solution
++Establish a theory of probable cause
+-Document findings actions and outcomes
+
+?Maria recently upgraded her home with several smart appliances. Her refrigerator sends her a notification when items are running low, her thermostat automatically adjusts based on the weather forecast, and her washing machine can be started remotely through her phone. All these devices are connected to her home Wi-Fi and can be controlled through a central mobile app. What type of technology is being used to allow these home appliances to communicate and be managed remotely?
+-Cloud storage
+-Bluetooth
++Internet of Things (IoT)
+-Virtual Reality
+
+?While working on several applications at once, you notice your computer suddenly slows down, and some programs crash unexpectedly. Error messages pop up indicating issues related to memory. Which key component of a computer system would you focus on to solve this issue?
+-GPU
++RAM
+-Motherboard
+-CPU
+
+?Maria finishes designing a flyer for her school's charity event using a graphics editing program. She wants to produce physical copies to hand out. After reviewing her work on the screen, she sends the final version to a connected device that produces high-quality pages on paper. Which type of output device is Maria using to produce a physical copy of her digital flyer?
+-Keyboard
+-Scanner
+-Webcam
++Printer
+
+?You are at a coffee shop and decide to pay for your drink using your smartphone. You unlock your phone, hold it near the payment terminal, and the transaction is completed without needing to swipe a card or enter a PIN. The connection only works when the devices are within a few centimeters of each other. Which input/output device interface is being used?
+-USB
+-Wi-Fi
+-Bluetooth
++Near-field communication (NFC)
+
+?You are part of a company's IT team working to modernize its infrastructure. Leadership wants the benefits of cloud computing, such as scalability and resource pooling, but they also want to keep full control over all data and hardware for compliance and security reasons. As a result, your team sets up a cloud environment using virtualization on servers located in the company's own data center. What type of cloud deployment is being used?
++On-premises cloud deployment
+-Hybrid cloud deployment
+-Public cloud deployment
+-Community cloud deployment
+
+?Your computer is loading websites very slowly, but other devices connected to the same network are working just fine with normal speeds. You have confirmed that the internet service itself is functioning properly. You suspect the problem is specific to your computer’s settings or hardware. Which of the following is the likely cause of this issue?
++Incorrect DNS settings
+-A faulty router
+-Network congestion
+-Outdated network drivers
+
+?You are working on a programming assignment and decide to test your code by running it in an integrated development environment. At the same time, you have music playing in the background and a browser open for research. When you open the task manager, you see multiple active items using CPU and memory resources. What operating system component is responsible for managing these active programs and allocating resources such as memory and CPU time?
+-Kernel
+-Registry
+-Services
++Processes
+
+?You are helping your school's science club track data from a series of plant growth experiments. You use a digital tool that lets you organize the data into rows and columns, use formulas to calculate averages, and create charts that show growth comparisons. Which tool are you most likely using?
++Spreadsheet
+-Visual diagramming
+-Word processing
+-Video editor
+
+?You are a software developer working on a complex application. To speed up the development process, you use a tool that automatically writes sections of code based on high-level instructions. What technology are you using to help write sections of code based on high-level instructions?
+-Code debugging
++AI-generated code
+-Manual coding
+-Code compilation
+
+?You are learning object-oriented programming and create a class called Car that describes different types of vehicles. Each Car object has specific characteristics such as color, make, and year. What are the characteristics, such as color, make, and year, in the Car class called in programming?
+-Methods
+-Loops
+-Variables
++Properties
+
+?A smartphone company wants to include a feature that helps users manage daily tasks such as setting reminders, sending messages, and answering questions through voice commands. Which of the following is a common use of artificial intelligence that fits this purpose?
+-AI predictions and suggestions
+-AI chatbot
+-AI-generated content
++AI assistants
+
+?You are building a customer database for an online store. No order can be created without a customer ID, and customer IDs in the orders table must match an existing ID in the customers table. What database feature is used to enforce these rules?
+-Reports
++Constraints
+-Tables
+-Fields
+
+?You are designing a student information system for a college. Each student must be uniquely identified in the database, so you assign each student a distinct ID number. What type of field are you using to identify each record in a database uniquely?
+-Column
++Primary key
+-Attribute
+-Index
+
+?You are trying to access a new web-based scheduling tool. In your current browser some buttons do not work and certain menus do not appear. After switching to a different browser, all features work as expected. What is the term for a browser that fully supports the functions and design of a specific web application?
+-Download manager
+-Browser extension
+-Private browsing
++Compatible browser
+
+?You are using a graphic design program for which you pay a monthly fee. As long as you continue paying, you receive regular updates, cloud storage, and customer support. If you stop paying, you lose access. What type of software license is this?
+-Volume license
+-Open-source license
+-Perpetual license
++Subscription license
+
+?You are designing a database to store information about employees, such as their name, employee ID, department, and email address. What is the term for each individual piece of data within a database record?
+-Tables
++Fields
+-Queries
+-Indexes
+
+?You are upgrading your internet plan and comparing several options. Which unit is used to measure the speed of data transfer over a network connection?
+-GB
+-MB
++Mbps
+-MHz
+
+?You are preparing to give a talk at the school's science fair. You want to create slides that include text, images, and graphs, add animations, and present it in a professional way. What type of software are you using?
+-Visual diagram
+-Word processor
++Presentation
+-Spreadsheet
+
+?You need to connect an older desktop computer to a monitor. The computer's video output port is a 15-pin connector, and the cable connector screws into place on both ends. What type of cable is needed?
+-USB cable
++VGA cable
+-HDMI cable
+-Ethernet cable
+
+?As part of your IT training, your instructor explains: “This core function is handled by the CPU. It executes instructions from software and the operating system, and writes data to memory.” What function is the CPU performing?
+-Storage
++Processing
+-Output
+-Input
+
+?You are updating your resume. After making edits, you click the save button to ensure your changes are preserved and the file can be accessed later. What function is performed when you click the save button?
+-Input
+-Processing
++Storage
+-Output
+
+?Your teacher gives you the octal number 325 and asks you to convert it into its decimal equivalent. What is the correct answer to this conversion?
+-D5
+-11010101
+-192165
++213
+
+?An external hard drive lists its capacity as 2 terabytes. How many gigabytes are in 2 terabytes?
+-1000
+-512
+-2040
++2048
+
+?How many bits are there in one byte?
++8
+-10
+-2
+-100
+
+?An employee's computer has suddenly lost access to the internal shared drive. After reviewing system logs and speaking with the network administrator, you temporarily assign the user to a different group with known access to the shared drive. What step of the troubleshooting process does this action represent?
++Test the theory
+-Document findings/lessons learned, actions, and outcomes
+-Research knowledge base/internet, if applicable
+-Establish an action plan
+
+?A user contacts you with several problems affecting their computer system, including slow performance and frequent error messages. What would be the best course of action to take using the troubleshooting methodology?
+-Run updates on the computer system
+-Ask a coworker or supervisor
+-Attempt to duplicate all of the problems simultaneously
++Approach each problem individually
+
+?A museum offers special glasses: when you look at exhibits, digital images and information appear over the real objects with animations and 3D models. What type of computing device are you using?
++Augmented reality system
+-Gaming console
+-Virtual reality system
+-Laptop
+
+?You connect a small device to your TV that lets you access content from the internet, browse apps, watch videos, listen to music, and view live broadcasts. What type of device are you using?
++Streaming media device
+-Medical device
+-Home automation device
+-Wearable device
+
+?After the initial hardware checks, the system searches for an internal component that contains the operating system, but an error says no bootable device is found. Which component was the system attempting to locate?
+-CPU
++SSD or HDD
+-GPU
+-RAM
+
+?Your computer runs a series of checks before loading the operating system. The instructions that control this startup process are built into the system and cannot be changed or erased during normal use. What type of storage contains these instructions?
+-RAM
++ROM
+-Hard disk drive
+-Flash drive
+
+?An older desktop computer uses a storage device with spinning disks. It is slower than newer storage types but offers a large amount of space at a lower cost. What type of storage device is being used?
+-Optical
++HDD
+-USB flash
+-SSD
+
+?New desktop speakers connect using a 3.5mm analog audio plug, and your computer has color-coded audio ports. Which color should you plug the speaker cable into for proper output?
+-Pink
+-Light blue
++Lime green
+-Purple
+
+?Your friend wants to stream movies from their tablet to a smart TV without cables, and keep using the tablet for other tasks without interrupting the movie. Which method allows this?
+-Mirroring
+-Tethering
++Casting
+-Thunderbolt
+
+?What allows electronic devices such as cell phones and computers to exchange data over short distances using radio waves?
+-Firewire
++Bluetooth
+-Thunderbolt
+-USB
+
+?You use an online environment that provides a coding interface, database access, and automated deployment, and handles the hardware, operating system, and updates so you can focus on code. What type of cloud service model are you using?
++Platform as a Service
+-Infrastructure as a Service
+-Virtual machine
+-Software as a Service
+
+?You recommend an internet service that delivers data using light pulses sent through thin strands of glass or plastic, allowing information to travel long distances with minimal signal loss. What type of internet service is it?
+-Satellite internet
++Fiber optic internet
+-Cellular internet
+-Cable internet
+
+?What numerical label identifies a device’s host network and the location of the device on the host network?
+-MAC address
++IP address
+-Gateway address
+-Subnet mask
+
+?In a small office, a device with multiple Ethernet ports connects all computers in the local network and sends data only to the specific device it is intended for. What type of device is it?
+-WAN
++Switch
+-Modem
+-Router
+
+?A technician must minimize interference from devices operating on the 2.4 GHz band. Speed is important, range is less of a concern. The technician chooses an older Wi-Fi standard that operates in the 5 GHz band. Which wireless standard is it?
++802.11a
+-802.11ac
+-802.11ax
+-802.11g
+
+?In a large, older house with thick walls, some devices are far from the router. You need a Wi-Fi frequency with better range that penetrates walls more effectively, even if it is not the fastest. Which band should these devices use?
+-6GHz
+-5GHz
+-Ethernet
++2.4GHz
+
+?A laptop will handle sensitive client information. A system option scrambles the contents of the hard drive into unreadable code to prevent unauthorized access even if the laptop is lost or stolen. What operating system feature is being described?
+-File compression
+-User interface
++Encryption
+-Disk partitioning
+
+?To check connectivity and view IP configuration details, you open a text-based interface where you type commands directly to interact with the operating system. What operating system component is being used?
+-Control panel
+-Task Manager
+-File explorer
++Console/CLI
+
+?After installing a second hard drive, you open a built-in Windows utility to view all storage devices, initialize the new drive, assign it a drive letter, and format it. Which operating system feature did you most likely use?
+-Device Management
+-Task manager
++Disk management
+-File explorer
+
+?A new printer is ready to use without extra software, and when you connect wireless headphones the sound switches to them automatically. What function of the operating system is responsible for managing this hardware?
+-User authentication
+-File system organization
+-Data compression
++Device Management
+
+?For a group project you create a chart with shapes, arrows, and text labels showing how each part connects. What type of productivity software are you using?
++Visual diagramming software
+-Presentation software
+-Spreadsheet software
+-Word processing software
+
+?For research you need to visit multiple websites, read articles, watch videos, and access online databases. What type of software tool would be most effective?
+-Media editing software
+-Antivirus software
++Web-browsing software
+-File compression software
+
+?Your friend fixed a mistake on their website and says the change is live, but after refreshing you still see the old version. What is the best thing you can do to see the updated content?
+-Update your screen resolution
+-Close all of the browser windows
+-Turn off your computer for 30 seconds and restart
++Clear the cache
+
+?Your web browser offers to store and automatically enter your login details, and lets you review and update saved logins through a built-in feature. What browser feature is being described?
+-Extensions
+-Cookies
++Password management tools
+-Private browsing
+
+?A logistics company analyzes past delivery data, weather, and traffic patterns to estimate when packages will arrive and optimize routes in real time. Which technology is being used?
+-A data backup solution
+-Facial recognition
++AI predictions
+-Web browsing software
+
+?As you type, your word processor analyzes the text and offers real-time suggestions for grammar, word choice, and sentence structure. Which feature of the software are you using?
++AI suggestions
+-Formatting software
+-AI chatbot
+-Media editing software
+
+?You automate renaming files, organizing folders, and launching applications by writing small bits of code that are interpreted and run directly by the operating system. What type of language is ideal for this and does not require compiling into an executable file?
+-Interpreted programming language
++Scripting language
+-Query language
+-Assembly language
+
+?You write detailed instructions using symbolic codes that correspond to machine-level operations, working with memory addresses and CPU registers. What type of language is specific to the computer’s architecture?
++Assembly language
+-Query language
+-Interpreted programming language
+-Compiled programming language
+
+?A program only needs to know whether the user agreed or did not agree to the terms of service. Which fundamental data type is most appropriate?
+-Integer
+-String
+-Float
++Boolean
+
+?A program stores the total count of books a student checks out, as whole numbers without decimal places. Which fundamental data type is most appropriate?
++Integer
+-String
+-Boolean
+-Float
+
+?To store the names of all students, you use a single structure that holds multiple names at once and lets you access each one using an index. What type of programming structure are you using?
+-Constant
+-Function
++Array
+-Loop
+
+?You create a single structure that groups each employee's name, job title, and salary, so it can be accessed and updated as a single unit. What programming concept are you using?
+-Variable
+-Loop
+-Constant
++Object
+
+?Before writing code, you write out each step in plain language using a structured format that resembles programming but does not follow strict syntax rules. What technique are you using?
+-Interpreted language
+-Flowchart
+-Comments
++Pseudocode
+
+?A program first prompts for quantities, then adds the prices, and finally displays the total. What programming concept ensures that instructions are followed in the correct order, one after the other?
+-Comments
++Sequence
+-Loops
+-Pseudocode
+
+?A chatbot gives tracking information if the user asks about order status, and the return policy if they ask about returns. What type of logic component is best suited for choosing options based on one or more variables?
+-Sequence
+-Looping
++Branching
+-Pseudocode
+
+?A free fitness app earns significant revenue by sharing insights from user activity with athletic wear brands, gyms, and health food companies. What business strategy is the company using?
+-Marketing preferences
++Data monetization
+-Data manipulation
+-Information filtering
+
+?A grocery chain collects millions of transactions every day and uses advanced tools to analyze this enormous volume of structured and unstructured data. Which concept best describes this information?
+-Correlated data
++Big data
+-Descriptive data
+-Non-critical data
+
+?A startup's online store is expected to grow from a few dozen products to thousands. Why is a cloud-based solution a better fit than a local server?
+-It uses less memory
+-It has a faster internet connection
+-It requires no training
++It improves scalability
+
+?A mobile game keeps achievements and high scores even after the device is powered off or restarted. What is the term for this ability to retain data?
+-Data encryption
+-Real-time processing
++Data persistence
+-Database import/export
+
+?Before creating a school database, you design a blueprint that defines the fields in each table, their data types, and the relationships between tables. What is the name for this structured design?
+-Field
+-Query
++Schema
+-Record
+
+?A spreadsheet contact list has one person per row and columns such as name, phone number, and address. What term best describes this data?
+-Non-structured data
+-Semi-structured data
+-JSON data
++Structured data
+
+?You want to make copies of just your invoices and receipts so you do not lose them if the originals are deleted or the computer stops working. What option would be best suited for this?
+-System restoration
++File backup
+-System backup
+-File restoration
+
+?A student saves copies of her files to a small, portable storage device that she carries in her backpack and plugs into any computer. Which of the following best describes this backup device?
++Flash drive
+-Backup server
+-Cloud storage service
+-Internal hard drive
+
+?A remote team in different locations needs a backup method that allows everyone to access the latest versions of files quickly. Which backup method best supports these needs?
++Cloud storage service
+-External hard drive
+-SD card
+-USB flash drive
+
+?Which regulation requires companies operating in Europe to protect personal data, obtain consent, and allow customers control over their information?
++GDPR
+-HIPAA
+-CCPA
+-SOX
+
+?Access permissions are assigned based on department and job responsibilities, so users automatically get the correct access. What is this method of access control called?
++Role-based
+-Rule-based
+-Most privilege model
+-Role privilege
+
+?Before accessing the company email, an employee must enter a username and password, which the system checks against its records. What security process verifies the identity of the employee?
+-Accounting
+-Authorization
++Authentication
+-Encryption
+
+?A team member suggests downloading the full version of a paid video editing program for free from a website, without a license key. What does this type of action represent?
+-Phishing
++Software piracy
+-Smishing
+-Snooping
+
+?What security tool protects devices by monitoring and controlling network traffic based on predetermined rules?
+-Password manager
+-Authentication
++Firewall
+-Antivirus software
+
+?When changing your work password, the system displays "recently used passwords cannot be reused." What password best practice is this?
+-Password length
++Password history
+-Password privacy
+-Password complexity
+
+?A technician sees that a new router still uses the factory-set login credentials and immediately creates a unique username and strong password. What password best practice is the technician following?
++Changing default usernames and passwords
+-Two-factor authentication
+-Password expiration
+-Password complexity
+
+?Critical financial data is backed up to external drives stored offsite, and you encrypt all data saved on them. What type of encryption protects information stored on a device?
+-File compression
+-Data-in-transit encryption
++Data-at-rest encryption
+-Two-factor authentication
+
+?Encrypted payroll files look like a random jumble of characters to anyone without the decryption key. What is the encrypted, unreadable form of data called?
+-Plain text
+-Raw data
++Cipher text
+-Source code
+
+?Why is it important to always change the default password on a new Wi-Fi router?
+-To keep the SSID hidden
+-To enable access for guests
+-To enable biometric authentication
++To protect your network from unauthorized access
+
+?A router is configured so that no password is needed and no security features are enabled. What type of wireless network configuration was created?
+-Hidden network
+-Guest network
++Open network
+-WPA2 network
+
+?Of the five essential cloud characteristics, what are measured services?
+-Accessing more resources when you need them and scaling back when you do not
++Paying only what you use or reserve as you go
+-Accessing cloud resources using a simple interface without the requirement of human interaction
+-Resources are accessed via the network through standard mechanisms and platforms
+
+?What are the key drivers for moving to the cloud?
+-Security workload and hardware
+-Cost timelines and risk
++Agility, cost, and optimized server utilization
+-Development exposure and infrastructure
+
+?There are three main cloud service models: SaaS, PaaS, and IaaS. What type of user is associated with the IaaS service model?
+-Developer
+-Any user
++System Admin
+-Testers
+
+?What cloud service provides resources on-demand for customers?
+-CaaS
++IaaS
+-PaaS
+-SaaS
+
+?What is a piece of software that runs above the physical server or host and creates virtual machines?
+-A cloud region
+-An operating system
+-A container
++A hypervisor
+
+?Which of the following is not a characteristic of bare metal servers?
++Is a multi-tenant system shared with other users
+-Dedicated and intended for long term, high performance use
+-Are physical machines
+-Have full access and control because there is no hypervisor required
+
+?In cloud computing, what term is used when IT resources are able to scale up in response to a load and automatically deprovision resources when not needed?
+-Data and AI
+-Modernization
++Cloud scaling
+-Composite cloud
+
+?What is a key attribute of serverless computing?
+-Needs manual configuration for scaling
+-Pays for virtual machines even when idle
+-Needs provisioning of servers and runtimes
++Pay only when invoked and used
+
+?Of the three cloud monitoring categories, what is a characteristic of the infrastructure category?
+-Helps to improve the user experience
++Helps identify minor and large-scale failures
+-Helps track processes, queries, and reliability of database management systems
+-Helps to meet app and user SLAs
+
+?According to the Cloud Security Report by Cybersecurity Insiders, what is the top cloud security concern?
+-Directory services and authentication
+-Audit and compliance
+-Access management and reporting
++Data loss and leakage
+
+?What does confidentiality of data refer to?
+-Unrestricted access for all parties
+-Rules which prevent data from being changed
++Rules which restrict access only to those who need to know
+-Rules which hide data
+
+?Maria has taken her college entry exam and is waiting to get her results via email. By accident, the university sent Maria’s results to Alexander. What part of the CIA Triad has been broken?
+-Data breach
+-Availability
+-Accessibility
++Confidentiality
+
+?Your company’s Marketing team will be taking a group of people on a tour of your facility. The company has sent an email to all employees requiring them to clean all whiteboards and to make sure their desktops are cleared. What is the company trying to protect against?
+-Exposure to login credentials
+-Social engineering
+-Damage to the company’s reputation
++A loss of intellectual property
+
+?What does the acronym PII stand for?
++Personally Identifiable Information
+-Personnel Internal Information
+-Protected identity Information
+-Private Internet Identifier
+
+?David noticed an unattended laptop in a coffee shop and decided to steal it. Which of the following types of cybercrime did he commit?
+-Cyberbullying
++Hardware theft
+-Unauthorized access
+-Identity theft
+
+?Someone was recently caught sifting through your company’s trash looking for confidential information. Which type of security threat is this?
++Dumpster diving
+-Data dump
+-Snooping
+-Data leak
+
+?You’ve started to notice that a co-worker sitting next to you always seems to look your way when you’re trying to enter your username and password to log onto the network. What is this co-worker doing?
++Shoulder surfing
+-Snooping
+-Man-in-the-Middle attack
+-Eavesdropping
+
+?You just installed a new search engine on your computer. Afterwards, whenever you search the Internet, several pop-up windows appear on your screen directing you to buy products. What type of malware is installed on your machine?
+-Spyware
+-Trojan
++Adware
+-Virus
+
+?Your supervisor is extremely busy today and asks you to log into the HR server using her login credentials to retrieve some payroll reports. What should you do?
+-Forward her request to the IT Department
+-Ignore her request and hope she forgets about it
+-She’s a trusted employee and your supervisor so it is acceptable to do as she asks
++Politely decline the request and remind her that it is against the company’s security policy to share login credentials
+
+?Which of the following best describes a Trojan Horse?
+-A type of malware that encrypts your files and makes a demand that ransom be paid
+-A type of malware that inserts ads on top of websites that you visit
+-A type of malware that records your keystrokes
++A type of malware that tricks you into installing software that looks legitimate
+
+?In cybersecurity, what does the CIA in CIA Triad refer to?
++Confidentiality, Integrity, Availability
+-Cybersecurity Investigation Agency
+-Cybersecurity Integration Accessibility
+-Control Integration Availability
+
+?When does raw data become information?
++When it is processed, structured, or presented within a specific context to make it meaningful
+-When it is captured
+-When it is exported to a spreadsheet or report
+-When it has been securely stored in a database and analyzed
+
+?Which type of malware starts itself after identifying system weaknesses and spreads between computers and over networks?
+-Trojan
+-Virus
+-Spyware
++Worm
+
+?What type of malware locks the user out of their files or device, then demands an anonymous online payment to restore access?
+-Virus
+-Trojan
++Ransomware
+-Man-in-the-Middle attack
+
+?Employees at your company are having a difficult time accessing the company’s website. Some employees report slow performance, and some cannot access it all. IT staff investigate and find millions of half-open connections on port 443 from thousands of different IP addresses. Which type of attack is occurring?
+-MAC flooding
++DDoS attack
+-Domain name hijacking
+-Man-in-the-Middle attack
+
+?Which of the following is an example of an effective password policy?
+-A password could be shared with a trusted co-worker such as someone from the IT Department or Help Desk
++Password strength combined with multifactor authentication are essential tools for maintaining security
+-Set the minimum password to 6 characters or more
+-Passwords may be reused or recycled after 6 months
+
+?What is the benefit of the principle of least privilege?
+-It reduces the number of hours that an employee can log into the company’s network
++It improves data security and prevents the spread of malware on your network
+-It lets system administrators monitor all user activity on the company’s network, including logins and system changes
+-It reduces the number of employees who can log into the corporate network
+
+?Which of the following is the correct term used for making a device, operating system, or software application as secure as possible?
++Hardening
+-Fortifying
+-Strengthening
+-Toughening
+
+?Which method would prevent an attacker from connecting to your computer remotely from an Internet connection over an open port?
+-Use cipher text to encrypt your files
+-Use full disk encryption like Microsoft BitLocker
+-Use a VPN (Virtual Private Network) like Norton Secure VPN
++Use a host-based firewall, like Windows Firewall
+
+?Which of the following terms best refers to fixing a known software problem?
++Patch
+-BIOS Update
+-Firmware Update
+-Upgrade
+
+?You are investigating fraudulent activities committed by two employees at your company. You’re asked to provide non-refutable evidence to confirm it. What type of evidence will you provide?
++Non-repudiation
+-Authorization logs
+-Access control
+-Authentication records
+
+?Which of the following authentication methods require more than one authentication process for a logon? (Select two.)
++2FA
+-Biometrics
+-Fingerprint reader
++Multifactor authentication
+-Access badge
+
+?You received an email from your bank alerting you to suspicious activity on your bank account. They inform you that to keep your account safe, you should change your password immediately. They provide you with a link to change your password. Which type of social engineering attack was used against you?
+-Impersonation
++Phishing
+-Session hijacking
+-Identity theft
+
+?Recently, your company experienced a data breach. An investigation confirms that the source was a company executive who was using his mobile phone in a public area. Which of the following might have prevented this breach?
+-A firewall
+-Disabling NFC
++Disabling Bluetooth
+-Multifactor authentication
+
+?Using asymmetric encryption is best suited for which one of the following scenarios?
+-A laptop with a WWAN card installed
+-Efficiency. There is a single key used to encrypt and decrypt data
++Protecting data in transit against eavesdropping and data tampering
+-Protecting data at rest stored on hard drives and removable drives
+
+?Which of the following practices can help you manage your email and reduce spam?
+-Change your password every 6-12 months
++Only subscribe to legitimate email distributions lists
+-Keep your inbox clean and use folders to organize your email by category
+-Don’t use throwaway accounts
+
+?You are assigned a task to secure data on the development machines in the lab. None are connected to any external networks. What can you do to prevent data theft?
+-Use file-level encryption
+-Install a VPN
++Use drive encryption
+-Install a network firewall
+
+?After you have applied an operating system update to your laptop, your sound card is no longer functional. You’ve determined that the sound card driver is no longer compatible and needs an update. Where is the best place to obtain a new driver?
+-The Google Play store
+-The Apple App Store
+-From a torrent site
++From the original equipment manufacturer (OEM)
+
+?Common passwords and phrases are safe for passwords as long as they:
++Commonly used passwords are never safe
+-Are in a language other than your own native language
+-Are easy for you to remember
+-Are at least 12 characters long and include a number and punctuation mark
+
+?Why is it important for organizations to secure their business software?
+-To prevent employees from legally downloading and installing it on their computers
+-To prevent hackers from obtaining the software and selling it on the dark web
+-To ensure that IT staff can install necessary patches to keep it up to date
++To prevent hackers from targeting and launching ransomware, exploits, or other cyberattacks against it
+
+?What does the HTTPS:// at the beginning of a URL mean, as opposed to a URL that begins with HTTP://?
++That any information entered into the site is encrypted
+-That the site is only for computers and not mobile phones
+-That the site is not accessible to certain computers
+-That the site has special high-definition content
+
+?When a public Wi-Fi network requires a password to use it, does that mean it’s generally safe to use it for sensitive activities like online banking?
+-Yes as long as you’re using your mobile phone
+-Yes as long as you are only checking balances and not sending or receiving funds
++No, it is not safe
+-Yes as long as your bank requires multifactor authentication
+
+?Which of the following statements is true regarding browser plugins, toolbars, and extensions?
++Browsers and their associated add-ons should be updated to the newest versions
+-They are completely safe to use
+-They should never be installed on a mobile device
+-They are safe to use only if they come from a website that has HTTP:\\ in the URL
+
+?Your co-worker, Rachelle, has recently discovered that when she starts typing her name into a field in a web browser, her whole name and address appears in their respective boxes. What is causing this to happen?
+-Autorun
+-Autoplay
+-Autopay
++Autofill
+
+?Which of the following best describes the primary reason that hackers target companies?
+-So they can learn more about the non-approved applications installed at the company
++To try to steal sensitive data such as intellectual property, trade secrets and other valuable data to sell on the dark web
+-So they can learn more about multifactor authentication
+-To see if the company’s employees are practicing unsafe browsing habits
+
+?Which technology can help reduce security threats when using an unsecure Wi-Fi network?
+-Using the Bluetooth connection on your mobile phone
+-Using a different public Wi-Fi network that requires a password to log in
+-By rooting or jailbreaking your phone
++Using a virtual private network (VPN)
+
+?Which of the following is a strong password?
+-BlackJack1963
++X5j13$#eCM19
+-ToBeorNotToBe
+-IluvMyCat
+
+?You’ve been messaging online with a stranger for a few weeks, and he asked you for your email address. He’s been friendly and seems trustworthy, so you give it to him. He then cut off all contact with you and now your Inbox is filling up with thousands of emails from companies, and people you don’t know. What happened?
+-Your identity was stolen
+-Your email account was hacked
++The stranger used a phishing attack and social engineering against you to obtain your email address to use for sending spam
+-The stranger is trying to impersonate you online
+
+?Which of the following statements about cookies is true?
+-Cookies can fill up my hard drive and make my computer run slower
+-Cookies do not track my activities on a website
++I can get a cookie from a website I’ve never been to
+-Cookies contain viruses that can damage my computer
+
+?Which of the following characteristics should apply to a CA security certificate?
+-A security certificate should not be required if the website’s URL begins with HTTPS://
+-A security certificate should be hashed with an MD5 algorithm
++A security certificate should be issued from a trusted Certificate of Authority
+-A security certificate should be self-signed
+
+?What is SSL (Secure Socket Layer) used for?
++Preventing the interception and tampering of data
+-Protecting the website from SQL injection attacks
+-Protecting the website from drive-by malware installations
+-Stopping certificate expiration warning messages
+
+?After logging into your computer today, you’ve noticed that every time you try to visit a website, your browser keeps redirecting you to other sites. What is the cause?
+-A hacker is controlling your computer
++Your computer has been infected with malware that is causing the redirects
+-Someone has stolen your identity and is impersonating you on your computer
+-Your computer was hacked and is now part of a botnet
+
+?Which of the following is a risk to rooting or jailbreaking a mobile device?
+-The device is bricked or becomes unusable
+-You won’t be charged for the software you want to install on it
+-All data is deleted from the device
++Data is exposed to hackers
+
+?Which of the following is a genuine Certificate of Authority (root certificate store)?
+-Google Play Store
++Microsoft
+-Apple App Store
+-Adobe
+
+?Which of the following attacks would a hacker use to potentially target the theft of intellectual property?
+-Impersonation
+-Man-in-the-Middle attack
++Dumpster diving
+-Replay attack
+
+?An attacker was easily able to log in to your company's security camera by performing a basic Internet search. He found a setup guide for that particular camera brand and model. Which of the following BEST describes the configurations the attacker exploited?
+-Open permissions
+-Unsecure protocols
++Default settings
+-Weak encryption
+
+?Which of the following is one of the categories used in multifactor authentication?
++Something you have
+-Something you like
+-Something you can do
+-Someone you know
+
+?What does SSL stand for?
+-Secure space layer
+-Special security license
++Secure socket layer
+-Straight socket loop
+
+?Which of the following are elements of the CIA Triad?
+-Control Integrity and Accessibility
++Confidentiality, Integrity, and Availability
+-Control Integrity and Authentication
+-Confidentiality Interest and Accessibility
+
+?In the context of security and information privacy, what does IP stand for?
+-Information Privacy
++Intellectual Property
+-Integrity Protocol
+-Internet Privacy
+
+?Which of the following is a way that a web browser is vulnerable to a breach?
+-Web browsers are impervious to exploitation
++A browser plug-in can be exploited
+-A virus can be sent through the monitor
+-Leaving the browser open after it has become infected
+
+?A financial analyst frequently uses public Wi-Fi networks while working remotely. She needs to ensure her internet traffic is protected from interception. Which encryption method would best secure her data in transit?
++VPN encryption
+-Disk-level encryption
+-File-level encryption
+-Database encryption
+
+?What is personally identifiable information, or PII?
+-Information or data stored online or offline
+-Any information about an employee
+-Historical information about a celebrity published on Wikipedia
++Any data that alone, or in combination with other information, can identify an individual
+
+?What is the purpose of Trojan malware?
+-To secretly record your browsing activities, capture your keystrokes and report back to a command-and-control server
+-To flood a target system with so much traffic that it ceases to function, crashes, or reduces its performance
+-To replicate itself and spread to other computers to form a botnet
++To masquerade as non-malicious software while exploiting a system's weaknesses
+
+?Which of the following best describes a zombie cookie?
+-Cookies are altered to a virus-like state
+-Cookies that emulate users by stealing their personal identity
+-Cookies that emulate users by downloading the victim's information to a virtual machine
++They don't follow normal protocols and are difficult to remove
+
+?What happens to your data when it's encrypted?
+-It is sent through a series of computers to be compressed multiple times
+-It is transferred to a third party, encoded, then sent back
++It is scrambled to retain privacy from third parties
+-It is compressed, renamed, and archived
+
+?There are two types of firewalls. What are they?
+-Digital and electronic
+-Remote and local
++Hardware-based and software-based
+-Internet-based and home-based
+
+?Which of the following webpage addresses indicate that the browsing session is secured by SSL?
+-The web address begins with http.ssl://
++The web address begins with https://
+-The web address begins with http://
+-The web address begins with ssl.http://
+
+?When is data at its least vulnerable?
+-When it's being written
+-When it's in transit
++When it's at rest
+-When it's being transferred on a USB stick
