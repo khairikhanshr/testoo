@@ -1,0 +1,389 @@
+?What does HTML stand for?
++HyperText Markup Language
+-Hyper Transfer Markup Language
+-High Text Machine Language
+-HyperText Making Logic
+
+?What is HTML used for?
++Structuring documents for display in a browser
+-Styling a page with colors and fonts
+-Storing data in a database
+-Running code on the server
+
+?How does a browser get an HTML document?
++From a server over HTTP/HTTPS, or from the local disk
+-Only from the local disk
+-Only by email
+-Only over FTP
+
+?Who are the two participants in HTTP?
++Client and server
+-Browser and CSS
+-Server and database
+-HTML and JavaScript
+
+?Which of these is an HTTP request?
++GET /index.html
+-h1 Hello
+-color: red;
+-console.log()
+
+?What can a server send back in an HTTP response?
++An HTML page, JSON or a status code
+-Only HTML
+-Only images
+-Only CSS
+
+?HTML tags are written inside which brackets?
++Angle brackets
+-Round brackets
+-Square brackets
+-Curly brackets
+
+?A paragraph is written as an opening p tag, the text Hello and a closing tag. How is the closing tag written?
++/p (with a slash before the name)
+-p (without a slash)
+-p/ (with a slash after the name)
+-\p (with a backslash)
+
+?Where is an HTML attribute written?
++Inside the opening tag
+-Inside the closing tag
+-After the closing tag
+-In a separate file
+
+?In the tag a href="about" class="link", what is "about"?
++An attribute value
+-A tag
+-An attribute name
+-A closing tag
+
+?How many heading levels does HTML have?
++6
+-3
+-4
+-5
+
+?Which heading tag defines the main (top-level) heading of a page?
++h1
+-h6
+-head
+-title
+
+?Which tag marks important text, shown in bold?
++strong
+-i
+-em
+-u
+
+?Which tag creates a numbered (ordered) list?
++ol
+-ul
+-li
+-nl
+
+?Which tag creates a list item?
++li
+-ol
+-item
+-list
+
+?Which tag is used to insert a line break?
++br
+-hr
+-p
+-div
+
+?Which tag is an inline container?
++span
+-div
+-section
+-table
+
+?Which img attribute gives the alternative text?
++alt
+-src
+-title
+-href
+
+?Which tag is used to create a paragraph in HTML?
++p
+-br
+-hr
+-li
+
+?Which tag is used to display an image on a web page?
++img
+-image
+-picture-src
+-photo
+
+?Which tag creates a table row?
++tr
+-td
+-th
+-table
+
+?Which HTTP method is meant for requesting (reading) data without changing state?
++GET
+-POST
+-SEND
+-PUSH
+
+?What is the POST method used for?
++Sending data to create or change a resource
+-Only reading data
+-Caching pages
+-Redirecting the user
+
+?Where are GET parameters placed?
++In the URL, as a query string
+-In the request body
+-In a cookie
+-In the Content-Type header
+
+?Where do the parameters of a POST request live?
++In the request body
+-In the URL query string
+-In the browser address bar
+-In the HTML title
+
+?Which HTTP method is idempotent and cacheable?
++GET
+-POST
+-Neither GET nor POST
+-Both GET and POST equally
+
+?In Express, where do you read GET query parameters?
++req.query
+-req.body
+-req.cookies
+-res.json
+
+?In Flask, where do you read GET query parameters?
++request.args
+-request.json
+-req.query
+-request.body
+
+?Which header tells the server how to decode the POST body?
++Content-Type
+-Host
+-Cache-Control
+-ETag
+
+?What type are query-string values always?
++Strings
+-Numbers
+-Booleans
+-Objects
+
+?Which method should be used for an HTML login form?
++POST
+-GET
+-HEAD
+-TRACE
+
+?In a REST API, what does POST /users do?
++Creates a new user
+-Returns the list of users
+-Deletes a user
+-Returns user 42
+
+?Which status code does the example Express server return after a successful POST?
++201
+-200
+-404
+-500
+
+?What does app.use(express.json()) do?
++Parses JSON request bodies into req.body
+-Sends JSON to the client
+-Serves static files
+-Starts the server
+
+?Who sets the length limit for GET URLs?
++Individual browsers and servers
+-The HTTP specification
+-The URI specification
+-The HTML standard
+
+?Which headers let browsers and CDNs cache GET responses automatically?
++Cache-Control and ETag
+-Content-Type and Host
+-Set-Cookie and Cookie
+-Accept and Origin
+
+?What happens when you press F5 right after a POST?
++The browser warns that it will resubmit the form data
+-Nothing happens
+-The page is deleted
+-All cookies are deleted
+
+?Which pattern solves the double-submit problem?
++Post/Redirect/Get
+-MVC
+-Singleton
+-Observer
+
+?Why should GET never be used to change data?
++A link or an image tag can trigger it, which enables CSRF attacks
+-GET is slower than POST
+-GET cannot send parameters
+-Browsers do not support it
+
+?What is a cookie?
++A small key=value piece of text that the browser stores for a site
+-A small program that runs in the browser
+-An image on a web page
+-A server-side database
+
+?How does a server recognize you with a cookie?
++The browser sends the cookie back automatically with every request to that site
+-It checks your screen size
+-It sends you an email
+-You type a password on every page
+
+?Which of these is NOT a typical use of cookies?
++Compiling JavaScript code
+-Keeping you logged in
+-Remembering a shopping cart
+-Saving the site language
+
+?Which HTTP response header does a server use to set a cookie?
++Set-Cookie
+-Get-Cookie
+-Cookie-Send
+-Save-Cookie
+
+?Which request header carries the cookie back to the server?
++Cookie
+-Set-Cookie
+-Accept
+-Origin
+
+?What does the Secure flag do?
++The cookie is sent only over HTTPS
+-The cookie is encrypted on the hard drive
+-The cookie cannot be deleted
+-The cookie is sent only to third-party sites
+
+?What does the HttpOnly flag do?
++JavaScript cannot read the cookie
+-The cookie is sent only over HTTPS
+-The cookie works only with HTTP, not HTTPS
+-The cookie is deleted when the tab closes
+
+?The SameSite flag mainly protects against which attack?
++CSRF
+-XSS
+-DDoS
+-Brute force
+
+?What happens to a session cookie when the browser is closed?
++It disappears
+-It lasts for a year
+-It is sent to the server and saved there forever
+-It becomes a third-party cookie
+
+?Which type of cookie does "Remember me" use?
++Persistent
+-Session
+-Third-party
+-Marketing
+
+?What is a third-party cookie?
++A cookie set by another domain, mostly for ads and tracking
+-A cookie set by the site you are visiting
+-A cookie stored only on the server
+-A cookie that browsers can never block
+
+?Which is NOT one of the cookie types by purpose?
++Decorative
+-Necessary
+-Analytics
+-Marketing
+
+?Which JavaScript property is used to read and write cookies in the browser?
++document.cookie
+-window.cookies
+-document.storage
+-browser.cookie
+
+?How do you delete a cookie in JavaScript?
++Set it again with max-age=0
+-Set its value to null
+-Reload the page
+-Close the tab
+
+?In Express, which method sets a cookie?
++res.cookie()
+-res.send()
+-req.cookie()
+-app.cookie()
+
+?In Flask, how do you read a cookie?
++request.cookies.get('name')
+-request.args.get('name')
+-response.cookie('name')
+-session.read('name')
+
+?What is the size limit of a single cookie?
++About 4 KB
+-About 4 MB
+-About 1 GB
+-There is no limit
+
+?Who invented cookies?
++Lou Montulli at Netscape, 1994
+-Tim Berners-Lee, 1989
+-Google, 2004
+-Microsoft, 2000
+
+?What are the four jobs of the n8n bot workflow?
++Receive, think, remember, reply
+-Log in, pay, ship, close
+-Read, write, delete, update
+-Plan, code, test, deploy
+
+?What is a workflow in n8n?
++A chain of connected steps that runs automatically
+-A single API key
+-A database table
+-A Telegram chat
+
+?What is a node in n8n?
++One step that receives data, does a job and outputs data
+-A user of the bot
+-A saved password
+-A cloud server
+
+?What is a trigger in n8n?
++The first node, which starts the workflow on an event
+-The last node in the workflow
+-A saved credential
+-An error message
+
+?What is a credential in n8n?
++A saved login or API key, stored securely
+-One JSON item
+-A chat message
+-The name of a node
+
+?Where do you create a Telegram bot and get its token?
++From @BotFather in Telegram
+-On n8n.io
+-In MongoDB Atlas
+-In the xAI console
+
+?Why must the bot token be kept secret?
++It works like a password: anyone who has it can control the bot
+-It can be shared publicly, there is no risk
+-It is only the bot's username
+-It expires every minute
+
+?Which three nodes make up the main flow of the bot?
++Telegram Trigger, AI Agent, Send Message
+-Webhook, Code, Email
+-MongoDB, Grok, HTTP Request
+-Start, Stop, Reset
